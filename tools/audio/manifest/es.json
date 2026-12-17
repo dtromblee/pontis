@@ -1,0 +1,2585 @@
+[
+ {
+  "id": "130bf7041910d18c",
+  "text": "querer",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8e55264696feb660",
+  "text": "Quiero un café.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8594a37c39ee0359",
+  "text": "preferir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e8873142a58b41ad",
+  "text": "Prefiero la sopa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e22dee3efa76d0b7",
+  "text": "fonda",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8345de1a5dc53345",
+  "text": "La fonda abre a las ocho.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c4c84722924f85e5",
+  "text": "mesero",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "758700a8316dfecd",
+  "text": "El mesero trae el agua.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f8a1636f531c3959",
+  "text": "cliente",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e7d0acb3270082d8",
+  "text": "lleno",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e9ff0ed48ca45a00",
+  "text": "¡Estoy llena!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5dfe7eab8138e0e1",
+  "text": "mediodía",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5c16165caf7e0359",
+  "text": "poder",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "037036a88932dc8b",
+  "text": "¿Puedo probar?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5c2eaeea1a52ca27",
+  "text": "costar",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "d35668361cd0f160",
+  "text": "¿Cuánto cuesta?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "54167eadcb979d29",
+  "text": "almorzar",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "64163e9817852d78",
+  "text": "probar",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8081862a85db9f3c",
+  "text": "postre",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8fd0a5e9728057ce",
+  "text": "caja",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c84f805acd523f4d",
+  "text": "ahorita",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "de387005c7796969",
+  "text": "Ahorita vuelvo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "66c495e7ca08e4c3",
+  "text": "pedir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "35394fad6894caf6",
+  "text": "Pido la comida corrida.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "56eacd3387834143",
+  "text": "repetir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5cab0a647de9bc6e",
+  "text": "propina",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "23773a11da3b5710",
+  "text": "nieta",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ba47f597500f31ec",
+  "text": "Valeria es la nieta de Chela.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1d9609034b994ae7",
+  "text": "salsa",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ded723fe182986cb",
+  "text": "picante",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ac89321600491a4c",
+  "text": "venir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "de8df8cd00b0d363",
+  "text": "Vengo del mercado.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4f0cb1f4f95ccfae",
+  "text": "tortilla",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f695de76bda32918",
+  "text": "frijol",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "22bddc7e3228eaa7",
+  "text": "Hago frijoles.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b817b95f47b37695",
+  "text": "olla",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "197a0e19eb5ef789",
+  "text": "estufa",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "cc024ffe9021f2ee",
+  "text": "delantal",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ea16fd54f5d28fec",
+  "text": "prender",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "55379d6151b1d242",
+  "text": "conocer",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "dce20b93bc7c764c",
+  "text": "Conozco el mercado.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "fd0d5e9d2210d554",
+  "text": "agradecer",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f3d3a1b5159bcd52",
+  "text": "conducir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e5156b7b305b0004",
+  "text": "aguacate",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "0221a92ec6e79ae2",
+  "text": "cebolla",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bd0d3aedab351190",
+  "text": "limón",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "adccf973de94dda0",
+  "text": "jitomate",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5dfccc78aa984480",
+  "text": "kilo",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e060d0f07de8fe64",
+  "text": "calentar",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bbcca9a8791d4097",
+  "text": "hervir",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4890c96bf6c1b507",
+  "text": "oler",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "882a2ac36276258f",
+  "text": "freír",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1dbc231b242e5943",
+  "text": "receta",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9c98050ebc3ad652",
+  "text": "cocinero",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3ed6f150eda6c57e",
+  "text": "chile",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1fd133bd0510b879",
+  "text": "caliente",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e738a3fa01bbbb44",
+  "text": "comida corrida",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f304fb2c4e4b1fed",
+  "text": "otra vez",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "783fa1288deaacdc",
+  "text": "Quiero abrir la fonda temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "751d98d29aa5358a",
+  "text": "La comida corrida empieza a la una.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "36e82f94a0e224bb",
+  "text": "Abuela, ¿qué prefieres, sopa o arroz?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "a58d0584d95d7f11",
+  "text": "Los clientes quieren agua.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "98dd43236b778561",
+  "text": "Perdón, no entiendo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8a9ffac1aac06366",
+  "text": "La fonda cierra a las seis.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8e51961be31f4978",
+  "text": "El mesero piensa que hay más clientes hoy.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "287b3cc394920a49",
+  "text": "Prefiero trabajar en la fonda.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5e2bfd10668db729",
+  "text": "¡Estoy llena!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "007d7e6f6f583dec",
+  "text": "La fonda está llena a mediodía.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6b1f32216fe69c13",
+  "text": "¿Empezamos?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8044aef2d1ad24ea",
+  "text": "Los meseros quieren comer a las cinco.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3b7fcc67af0a2ad0",
+  "text": "¿Usted quiere la comida corrida?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5bb443e5a7263c59",
+  "text": "Pienso abrir más temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "37f3c7fd382f4088",
+  "text": "Mi abuela cierra la puerta.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "fcb32de8251dc1e0",
+  "text": "¿A qué hora empieza la comida?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9bfa97783b04d347",
+  "text": "¿Cuánto cuesta la comida corrida?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "76b8e1cdee615390",
+  "text": "Cuesta ochenta pesos.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "beab9f938f5ead11",
+  "text": "¿Puedo probar el postre?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "89cd92fea3d50b1b",
+  "text": "Almorzamos a las once.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1d1a58a63b09b932",
+  "text": "Yo almuerzo en la fonda todos los días.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "abb328fa59e28631",
+  "text": "Mateo no puede dormir.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "cbd56b6cd2246a80",
+  "text": "¿Cuánto cuestan los postres?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "0e6839d736a39e47",
+  "text": "No encuentro la llave de la caja.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a11fe5556e1130a5",
+  "text": "Valeria vuelve a la fonda a las tres.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e983617c054c7b08",
+  "text": "Jugamos en la calle después.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "49d40683f6ce0b6b",
+  "text": "Yo juego con el gato de la fonda.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "a00e40da2606b16b",
+  "text": "¿Recuerdas el precio del postre?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "694bf39607b23433",
+  "text": "Hoy podemos cerrar temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "38e979e04f8e4a86",
+  "text": "Pruebo la sopa y está rica.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "90d99e29f05344c2",
+  "text": "¿Puedes jugar conmigo?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "f1ceb864ce275041",
+  "text": "Valeria es mi nieta.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "53961981bde7fc90",
+  "text": "¿Qué pides?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "94731d9f974c8d14",
+  "text": "Yo pido sopa y agua.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "dc848ecd971b0d2c",
+  "text": "La salsa es muy picante.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "d5f94baa9ac508be",
+  "text": "Los clientes piden la cuenta.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2497f7fa1d8ff96b",
+  "text": "¿Me repite, por favor?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "41eb6b6dc31617bd",
+  "text": "Mateo siempre repite el postre.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f1419a3422ea578a",
+  "text": "La propina es para los meseros.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "33487dea79b3ef73",
+  "text": "¿Sigues en la fonda?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "51a624e7140393c0",
+  "text": "Mi nieta siempre pide salsa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "940e5d85fcfa046d",
+  "text": "Repito: la comida corrida cuesta ochenta pesos.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "51d77054a8093533",
+  "text": "Los meseros sirven la sopa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bea135b415f7c2f9",
+  "text": "Sofi pide perdón.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9cae403c766df534",
+  "text": "¿Dejamos propina?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f62f86d64c9728f1",
+  "text": "¡Otra vez salsa picante!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "8de6eaa9c4fa6d78",
+  "text": "No sirven café después de las seis.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "faa201b410bbd557",
+  "text": "¿Vienes a la fonda mañana?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "116f4981f864b068",
+  "text": "Pongo las tortillas en la mesa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5919f83c7c509423",
+  "text": "Salgo a jugar.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "081cb6350ce2de93",
+  "text": "Hago frijoles todos los días.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b67bec7ab33ba62a",
+  "text": "¿Traigo más tortillas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3f126d531be6709d",
+  "text": "Prendo la estufa a las siete.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e922fe1b69b07a6c",
+  "text": "¿Oyes la olla?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "4ea677218e670c56",
+  "text": "Siempre digo la verdad.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c2b132cf00255f17",
+  "text": "Mi abuela tiene un delantal rojo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7c5156e8d6b46361",
+  "text": "Pongo los frijoles en la olla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6c11a02234626b35",
+  "text": "Mateo dice que tiene hambre.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "522fe30617da644d",
+  "text": "¿A qué hora sales?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5c2aa8e535c25bb6",
+  "text": "Traigo mi delantal y mi olla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "345ce342936331f5",
+  "text": "Chela pone la olla en la estufa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "96693506095740a0",
+  "text": "¿Cuánto cuestan las tortillas?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "34fa4c10d5a3ae18",
+  "text": "Conozco el mercado muy bien.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "33bb00de7379f9bd",
+  "text": "No sé cuánto cuesta el kilo de aguacate.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "cc010534300a5cc3",
+  "text": "Le agradezco mucho.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "161d8a153a67301c",
+  "text": "Conduzco al mercado los lunes.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2853974f5b0113d1",
+  "text": "Doy las gracias a todos.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "722f336374a04aa4",
+  "text": "Veo un limón en la mesa.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c2049e351cbbed65",
+  "text": "¿Conoces la fonda de Chela?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "75cd64a3cce74a4b",
+  "text": "Ofrezco agua a los clientes.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1217b16000e75876",
+  "text": "No me gusta la cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "0d6ff924351232e4",
+  "text": "Un kilo de jitomate, por favor.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "601e6bd85ee9a657",
+  "text": "Me parece caro.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "0451c1d51566de4b",
+  "text": "Sé hacer tortillas.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "82c4603fb73faec7",
+  "text": "¿Ves los aguacates?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "01d373d65c678e84",
+  "text": "Agradezco la propina.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "63d9ff7d2bda71ff",
+  "text": "Chela conoce todos los precios del mercado.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4c8e002f158e015d",
+  "text": "¿Cuánto doy de propina?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "43314fbe19a9d5dd",
+  "text": "Caliento las tortillas.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "af067bbb3c663549",
+  "text": "¡El agua hierve!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "2c8803ba07018b53",
+  "text": "La cocina huele a chile.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3e93d16db3cc8a54",
+  "text": "Frío la cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "263972701a97889f",
+  "text": "El cocinero prueba la salsa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3ecc118a85177562",
+  "text": "Mi abuela no tiene receta: todo está en su cabeza.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "630bbc46915793f5",
+  "text": "¿Hierves el agua para el café?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "330c664e5dd3dfb7",
+  "text": "¡Cuidado, la olla está caliente!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "0c1c499959b54e8d",
+  "text": "Los chiles huelen muy bien.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b14fa0fef79e6ef6",
+  "text": "Quiero la receta de la salsa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "796052b2a6fe4482",
+  "text": "Freímos los frijoles con cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4132c5d8df596c7a",
+  "text": "El cocinero calienta la sopa.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "52158147f82dfa4d",
+  "text": "¿Prefieres el café caliente o frío?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8ffb5bf206edebe2",
+  "text": "Una buena cocinera prueba todo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3ea0882533b3c0b2",
+  "text": "La sopa hierve y la cocina huele a cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "277d04576004a1a5",
+  "text": "¿Por qué fríes los chiles?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "ba6ac7d38b348c26",
+  "text": "Mateo, ¿ya estás lleno?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e1f2b95d3458d21f",
+  "text": "Los clientes llegan a mediodía.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "fc935d619a81b861",
+  "text": "Vuelvo a mediodía.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "748e4e5d9cf64e5a",
+  "text": "¿Dónde almuerzas tú?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "0ef904638bd58e0c",
+  "text": "El dinero está en la caja.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b30247501ce55dc1",
+  "text": "¿Puedo jugar ahorita?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "8f0799ebea012579",
+  "text": "La propina no va en la caja.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "964d0fdf810e28cd",
+  "text": "Ahorita vengo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b4cd057f8d39a903",
+  "text": "¿Prendo la estufa?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "178e55abf691b80f",
+  "text": "¿Pones la mesa otra vez?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "55d1c085ba52427c",
+  "text": "Mi nieta sabe hacer tortillas.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bdc5a0c5c5deeb0d",
+  "text": "No encuentro mi delantal.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c2d970ae7e00a5d3",
+  "text": "Mi nieta conduce muy bien.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c638b2c7ede894cb",
+  "text": "¿Cuánto cuesta un aguacate?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e19e09a6de400652",
+  "text": "La salsa lleva limón y cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "25f1e212155bd46f",
+  "text": "Quiero agua con limón.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c5da8da1a99b63e1",
+  "text": "Los jitomates cuestan veinte pesos el kilo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e643b825d8c2dbbb",
+  "text": "¿Es picante el chile?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c2aebf04585030aa",
+  "text": "Caliento las tortillas en la estufa.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "85652fa5fb157001",
+  "text": "Valeria prende la estufa y calienta el agua.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "23d01efe8b44d9d9",
+  "text": "Le agradezco la receta.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "cb8054e77ee11840",
+  "text": "Valeria conduce al mercado y yo cocino.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e48fdd0fd9bcd40e",
+  "text": "Frío el jitomate con cebolla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7c93055616e29dba",
+  "text": "¡Las tortillas están calientes!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "2f46e5e8eaf278ee",
+  "text": "¿Otra vez frijoles?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "56bf596176ff6467",
+  "text": "¿Qué prefieres, sopa o arroz?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3ca07b5960e7dd3f",
+  "text": "¿Puedes venir a las dos?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5522998dccc76e37",
+  "text": "¿Cuánto cuesta el postre?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "af77dfc9ed3a7ef5",
+  "text": "¿Qué pide usted?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "74ea798bbc55efce",
+  "text": "¿De dónde vienes?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "fde41182c0f81567",
+  "text": "¿Sabes hacer tortillas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "45b60502ffcf0597",
+  "text": "Huele muy bien, ¿verdad?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "83da01f0ae7064c6",
+  "text": "quieren",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1bfed32ec4c47dc9",
+  "text": "duerme",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "0f5c5ea2424e1aa8",
+  "text": "pido",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e3e7a6a48950c34f",
+  "text": "vienen",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "13ebf19455e1f5cd",
+  "text": "Aquí todos comen a las dos.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "94a37e965c767089",
+  "text": "Yo abro la fonda y mi abuela cocina.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a793c2debb8fca99",
+  "text": "¡Y yo pruebo el postre!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "9478d90c823ca25c",
+  "text": "Sofi siempre quiere postre.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "10714ed5134aee34",
+  "text": "despertarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "aa868301ce86fac5",
+  "text": "levantarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c617eef8945aeb5f",
+  "text": "bañarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bd70f14588bd2741",
+  "text": "despertador",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e80f59625a2fc09b",
+  "text": "regadera",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "433cc31375bf2ab3",
+  "text": "toalla",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "72c44a6074a6a505",
+  "text": "flojo",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4a7bd55aff8833de",
+  "text": "sonar",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c88d33cd6e912c8c",
+  "text": "vestirse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4089e7179273b2c9",
+  "text": "lavarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "91d66de797f4e508",
+  "text": "cepillarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "d366c0d990e11f67",
+  "text": "peinarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f59955bfae532727",
+  "text": "ponerse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9bc36c38cd82ec7c",
+  "text": "espejo",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "fe9afa41fa52b851",
+  "text": "jabón",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "499b369accd116e5",
+  "text": "chamarra",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2b37431900397d52",
+  "text": "irse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c9e13fdff802e356",
+  "text": "apurarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a849039b8ee9109c",
+  "text": "¡Apúrate!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b2e98baff1e749a7",
+  "text": "quedarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "113f846e458b337a",
+  "text": "tráfico",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9d56f09812cff9b5",
+  "text": "mochila",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f30d62d0dd5f7fc4",
+  "text": "pesero",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b6ad055a202ed616",
+  "text": "uniforme",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3419668aac84ee20",
+  "text": "acostarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a82a60c69c27f084",
+  "text": "dormirse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9193a281760a4f53",
+  "text": "quitarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "79a04fe3267daacd",
+  "text": "divertirse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "22584ea5a633ee7b",
+  "text": "aburrirse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f4b7bc6364f60bcf",
+  "text": "siesta",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7fe0794e7a4c2ac7",
+  "text": "pijama",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "eba3c43f20e4a7f5",
+  "text": "acordarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ea15520e226bde8b",
+  "text": "olvidarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "13310c6980351377",
+  "text": "preocuparse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6a99a0606c74b2de",
+  "text": "sentarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2216d3a342c9986f",
+  "text": "enojarse",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "85249cf72b2ade1e",
+  "text": "normalmente",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b769111b795258d9",
+  "text": "finalmente",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2bb34baaef3a7e72",
+  "text": "madrugada",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "76cc37ec4d2c6601",
+  "text": "rato",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "abb898212014302c",
+  "text": "Esperamos un rato.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a694bb2e66c0f976",
+  "text": "qué flojera",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "13fbeab9bfb89660",
+  "text": "quedarse dormido",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "eb3bad72f9929e9e",
+  "text": "no te preocupes",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f8c3cb62e8a9d8c7",
+  "text": "fin de semana",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "22692626fb542909",
+  "text": "pasado mañana",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "851ecd8351ec427d",
+  "text": "Me despierto a las seis.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "96ce4e0bc469d28b",
+  "text": "Mateo no se levanta.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "81fd21fc6dcddd0f",
+  "text": "¡Cinco minutos más!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e565d31455559b26",
+  "text": "Mi despertador suena a las seis.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "ab67d8622ab9bfce",
+  "text": "¡Qué flojera!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "42f5f58e296eb1a3",
+  "text": "Mateo, eres muy flojo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a4959f0731f7e7f7",
+  "text": "Me baño por la mañana.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "fc2e9996ed3284c0",
+  "text": "¿Dónde está la toalla?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "7719f71083b2041f",
+  "text": "La regadera no tiene agua caliente.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ce8031574b9975fa",
+  "text": "Mateo se levanta muy tarde.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "653fbd6757978758",
+  "text": "Los sábados no me levanto temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f735bc20ed1ad2c8",
+  "text": "Nos despertamos con el despertador.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "4a95016bb4c1e70f",
+  "text": "¿A qué hora te levantas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "01664d435b4aaecb",
+  "text": "Mi mamá se baña primero.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "893d324ab6dc3a35",
+  "text": "Necesito una toalla.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "78f409b5980af5e5",
+  "text": "¡Mateo, suena el despertador!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "d58d66efe3af7b47",
+  "text": "Yo me levanto a las cinco y media.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "72e62ae95c127737",
+  "text": "¿Bañarme ahorita? ¡Qué flojera!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2172be343a3ad0a9",
+  "text": "El despertador suena y Mateo no se despierta.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "983e2b9861286bb6",
+  "text": "La toalla está junto a la regadera.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4681189601caf9c5",
+  "text": "No soy flojo, ¡estoy cansado!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "856ee02d70a4c00c",
+  "text": "Mateo, la regadera está libre.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "d937277a3f38786d",
+  "text": "Mi hermano es muy flojo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e31bb0ab4219d1c5",
+  "text": "Es lunes otra vez. ¡Qué flojera!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6d262a6321be50ce",
+  "text": "Me visto en mi cuarto.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c4176853135b9d38",
+  "text": "Mateo se viste muy rápido.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "1553b1d0300aef9d",
+  "text": "Me lavo la cara con jabón.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "6de3879a2b581cda",
+  "text": "¿Te cepillas los dientes?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "657582a430eb9b0d",
+  "text": "Me peino frente al espejo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "3a63b808f8ba17a0",
+  "text": "No me peino. ¡Así estoy bien!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "dec3436efceef281",
+  "text": "Me pongo la chamarra.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c8673340a185864e",
+  "text": "Hace frío. ¿Te pones la chamarra?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "75b22cad0c78f13c",
+  "text": "Mateo se mira en el espejo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "d3d50caa7c24b194",
+  "text": "Primero me lavo las manos.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "247ed468f3f48840",
+  "text": "Nos lavamos los dientes juntos.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "dfbc4d3b42327378",
+  "text": "¿Dónde está el jabón?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e4874cf6741a3262",
+  "text": "Mi prima se viste de rojo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "f8cf1c97206637c1",
+  "text": "Me cepillo el pelo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ebe1e81483a2b68e",
+  "text": "El espejo del baño es pequeño.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "02b41903da4d7537",
+  "text": "Me visto y me lavo la cara.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9ae47b43a6a8dd16",
+  "text": "Sofi se peina y se cepilla los dientes.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "795e8688a32c2338",
+  "text": "Necesito jabón para lavarme las manos.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "efebf6b10d4fd368",
+  "text": "¿Peinarme? ¿Para qué?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e8780cf8bc1c059a",
+  "text": "Me voy a las siete.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7b0cf54e489bd67a",
+  "text": "¡Apúrate, Mateo!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "692722c2b0f87d22",
+  "text": "Ya me voy.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "aacf14d02812ad26",
+  "text": "Mi mochila está en la mesa.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "7ebadaf5edb6f07a",
+  "text": "Hay mucho tráfico en la ciudad.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f8fc03c98ecc44a8",
+  "text": "Mateo toma el pesero a las siete y media.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "53ab2acce227ee5f",
+  "text": "Hoy me quedo en casa.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "cf7e8f44de4ff08d",
+  "text": "¿Por qué me apuro? ¡Es temprano!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ce003dc90cd7a0d7",
+  "text": "Mi uniforme es azul.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "263fa901a56508e6",
+  "text": "Nos vamos en metro.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "28e4a0349cff4f02",
+  "text": "Mateo no se quiere ir.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "a11e9a62f6af4c6e",
+  "text": "Con este tráfico, llegamos tarde.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "dd8832f9b7f94752",
+  "text": "¿Te quedas a comer?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "4a4018676296cc5a",
+  "text": "No encuentro mi mochila.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "9e4fc845afa84835",
+  "text": "El pesero va lleno.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "62cd18aace526871",
+  "text": "Me voy al trabajo. ¡Adiós!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "3d2a8d54c6363984",
+  "text": "Mateo se pone el uniforme.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "945672114369bac5",
+  "text": "Nos apuramos porque hay tráfico.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5bbf0f8362c23e40",
+  "text": "¿Dónde está mi uniforme?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1309dfe0d7e2b732",
+  "text": "Me acuesto a las nueve.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "faf7942b0121c4ff",
+  "text": "Mateo se acuesta muy tarde.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "3eb3bb218f6c5dfc",
+  "text": "Me duermo en la clase.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a1954696196857e0",
+  "text": "Me quito los zapatos.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "942ed34bfc606d38",
+  "text": "Me pongo la pijama.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c75248a891dfed50",
+  "text": "¿Duermes la siesta?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e6b9942bebb724f9",
+  "text": "Nos divertimos mucho en el parque.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "687fb7567e294d92",
+  "text": "Me aburro en la escuela.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f666e52f6444387e",
+  "text": "Mi abuela duerme la siesta después de comer.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e99de0181003ff39",
+  "text": "¿Te diviertes?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f594aa2e4394ec52",
+  "text": "Mateo se quita la chamarra.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "896e2d92ff7e12e9",
+  "text": "Nunca me aburro.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f55e97cad8123be9",
+  "text": "Me duermo rápido.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "c9d5a80494fde64a",
+  "text": "Mi tía se acuesta temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4248b78c3b1abb91",
+  "text": "Los domingos no me quito la pijama.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "36cc5dc874302a01",
+  "text": "¿A qué hora te acuestas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "13016b48c28c4429",
+  "text": "Mateo se duerme en el pesero.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "a66a6f3e39c30b16",
+  "text": "Si me aburro, duermo una siesta.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8bf20c4a98187c69",
+  "text": "Sofi se pone la pijama a las ocho.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f9027794a2b65a71",
+  "text": "No me acuerdo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "4bd4d4f725bd30d1",
+  "text": "¿Te acuerdas de mi prima?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "0cedd2b26c76cccb",
+  "text": "Siempre me olvido de la mochila.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c21af3d6932cb08e",
+  "text": "Mi mamá se preocupa mucho.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "896751928aabd062",
+  "text": "No te preocupes.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6c7dd4ee469e1656",
+  "text": "Me siento aquí.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "78b1f8c330b2ee60",
+  "text": "Siempre me quedo dormido.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "0d91915a5eac70d3",
+  "text": "Mateo se enoja con el despertador.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "b740e6a64d7eac9b",
+  "text": "¿Por qué te enojas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "27333a2a3b86208c",
+  "text": "Nos sentamos a la mesa.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "0018ec9fa3bd51b6",
+  "text": "Mi papá se queda dormido en el sofá.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e4925429968d7e8b",
+  "text": "No me olvido de nada.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "cb2c58262fd6737f",
+  "text": "No te preocupes, Mateo. Es temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "73f57045b3340550",
+  "text": "¿Dónde me siento?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "ad1986144dc20cc5",
+  "text": "Me acuerdo de todo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "2ce4ae0ebfb70000",
+  "text": "La abuela nunca se enoja.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "cd95bcebfddd6e17",
+  "text": "Mateo se olvida de todo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "752bb1513f303332",
+  "text": "¿Por qué te preocupas?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "236edef72cc05ec9",
+  "text": "Mamá, no te preocupes. Ya me voy.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "d27f408237d5def0",
+  "text": "Yo no me preocupo por nada.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "ba2cb77907c60fe2",
+  "text": "Doña Chela dice \"no se preocupe\" a todos los clientes.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "a4ee7d99c7b76b79",
+  "text": "Normalmente me levanto a las seis.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "3ba3e97e64b7550b",
+  "text": "El fin de semana me levanto a mediodía.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "dbef50b858cb716d",
+  "text": "Pasado mañana me voy a Oaxaca.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "5e8117da98161b9e",
+  "text": "Primero me baño, luego me visto y finalmente desayuno.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "e205701f3537e6e0",
+  "text": "Me acuesto a las dos de la madrugada.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a0c1124294984e7a",
+  "text": "Normalmente Mateo se queda dormido.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "75f297dc2c5076b6",
+  "text": "¿Qué haces el fin de semana?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "8292fb2657570990",
+  "text": "Pasado mañana no hay escuela.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e4c690e968bf2623",
+  "text": "Finalmente se levanta Mateo.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f51a932ebaebfba6",
+  "text": "Mi mamá lee un rato antes de dormir.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "4fe3821261082c4a",
+  "text": "Los fines de semana me divierto con mis amigos.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "8751634b4a44e5af",
+  "text": "A las cuatro de la madrugada todos duermen.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "29354b7770059864",
+  "text": "Normalmente nos sentamos juntos para cenar.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "9e22c9d9d7d711a3",
+  "text": "Pasado mañana es sábado.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "35130c4aff9e2448",
+  "text": "Finalmente es fin de semana.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "54a25125c6ae3bfd",
+  "text": "Me quedo un rato más.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1260032a848745da",
+  "text": "Finalmente me acuesto.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "511ce1450de9f9c0",
+  "text": "Mateo se duerme a la una de la madrugada.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "ec1803ffc99ad3b9",
+  "text": "¿Te lavas la cara?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "365c425df2c7d8c9",
+  "text": "¿Te quedas a comer?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "f3068e75dc7aab64",
+  "text": "¿Te acuerdas de mí?",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "32d5b3e1d51f330a",
+  "text": "¿Qué haces el fin de semana?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7818568d417f2ba3",
+  "text": "se levantan",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "a975e9b7a9cd9cfd",
+  "text": "me visto",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "43a5469bc88be903",
+  "text": "te acuestas",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "c1f0493ad4073e1d",
+  "text": "se enoja",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "1f7d2bb759fca3da",
+  "text": "En mi casa, todos se levantan temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "49df7cef942c757b",
+  "text": "Todos… menos Mateo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "18a6b3772995655c",
+  "text": "¡Mateo, son las siete! ¡Apúrate!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ }
+]

@@ -1,0 +1,1355 @@
+id: es-s1u02
+lang: es
+
+macros:
+  SHOWER: "{shower|take a shower|have a shower|bathe|take a bath|have a bath}"
+  SHOWERS: "{showers|takes a shower|has a shower|bathes|takes a bath|has a bath}"
+  MOM: "{mom|mum|mother|mama|mommy}"
+  ALARM: "{alarm clock|alarm}"
+  BACKPACK: "{backpack|bag|schoolbag|school bag|rucksack|book bag}"
+  MINIBUS: "{minibus|pesero|bus|microbus}"
+  WEEKEND: "{on the weekend|on weekends|at the weekend|at weekends|over the weekend}"
+  PJS: "{pajamas|pyjamas|PJs}"
+
+tips: |
+  ## Reflexive verbs
+
+  When you do something to yourself, Spanish adds a **reflexive pronoun** that matches the
+  subject: *me levanto* is literally "I raise myself", meaning "I get up".
+
+  | levantarse | |
+  |---|---|
+  | yo **me** levanto | nosotros **nos** levantamos |
+  | tú **te** levantas | vosotros **os** levantáis |
+  | él, ella, usted **se** levanta | ellos, ustedes **se** levantan |
+
+  The pronoun goes **before** the conjugated verb, or is **attached** to an infinitive. Both
+  of these are perfect:
+
+  - *Mateo no **se** quiere ir.*
+  - *Mateo no quiere ir**se**.*
+
+  Stem changes carry over from the last skill: *me desp**ie**rto, me v**i**sto, me ac**ue**sto,
+  me d**ue**rmo, me s**ie**nto, me div**ie**rto, me ac**ue**rdo*.
+
+  ::: tip Body parts and clothes
+  Spanish uses **the article**, not a possessive, because the reflexive pronoun already says
+  whose it is: *Me lavo **la** cara. Me pongo **la** chamarra. Me cepillo **los** dientes.*
+  "Me lavo mi cara" sounds clumsy to native ears.
+  :::
+
+  ## Reflexive changes the meaning
+
+  | plain | reflexive |
+  |---|---|
+  | ir: to go | **irse**: to leave, to go off |
+  | dormir: to sleep | **dormirse**: to fall asleep |
+  | quedar: to be located, to arrange to meet | **quedarse**: to stay |
+  | poner: to put | **ponerse**: to put on (clothes) |
+  | acordar: to agree | **acordarse de**: to remember |
+  | olvidar algo | **olvidarse de** algo: to forget something (both are fine) |
+
+  **Quedarse dormido** is to fall asleep without meaning to, or to oversleep.
+
+  ## Saying when
+
+  - **primero**, **luego**, **después**, **finalmente**: first, then, afterwards, finally
+  - **normalmente**, siempre, a veces, casi nunca, nunca
+  - por la mañana, por la tarde, por la noche; **de la madrugada** (the hours after midnight)
+  - **el fin de semana**, los fines de semana; **pasado mañana** (the day after tomorrow)
+  - **un rato**: a while
+
+  ## Mexico notes
+
+  - **Bañarse** is the everyday word for showering in Mexico (Spain: *ducharse*), and the
+    shower is **la regadera**.
+  - **¡Apúrate!** means "hurry up!" (Spain: *¡date prisa!*). **Enojarse** is "to get angry"
+    (Spain: *enfadarse*). A **chamarra** is a jacket, and it's **la pijama**.
+  - A **pesero** is a small minibus, a Mexico City institution. The name comes from the old
+    one-peso fare.
+  - **¡Qué flojera!** is "ugh, I can't be bothered". Mateo says it a lot.
+
+scene:
+  - { speaker: sofi, t: "En mi casa, todos se levantan temprano.", en: "In my house, everyone gets up early." }
+  - { speaker: sofi, t: "Todos… menos Mateo.", en: "Everyone… except Mateo." }
+  - { speaker: mateo, t: "¡Cinco minutos más!", en: "Five more minutes!" }
+  - { speaker: valeria, t: "¡Mateo, son las siete! ¡Apúrate!", en: "Mateo, it's seven! Hurry up!" }
+
+words:
+  # batch 1: waking up
+  - { lemma: despertarse, part: verb, en: [to wake up], batch: 1, forms: [despierto, despiertas, despierta, despertamos, despiertan, despertarme, despertarte, despertarnos], table: "me despierto · te despiertas · se despierta · nos despertamos · se despiertan" }
+  - { lemma: levantarse, part: verb, en: [to get up], batch: 1, forms: [levanto, levantas, levanta, levantamos, levantan, levantarme, levantarte, levantarnos], table: "me levanto · te levantas · se levanta · nos levantamos · se levantan" }
+  - { lemma: bañarse, part: verb, en: [to shower, to bathe], batch: 1, forms: [baño, bañas, baña, bañamos, bañan, bañarme, bañarte, bañarnos], region: "Mexico; Spain: ducharse for a shower" }
+  - { lemma: despertador, part: noun, gender: m, en: [alarm clock], batch: 1, forms: [despertadores] }
+  - { lemma: regadera, part: noun, gender: f, en: [shower], batch: 1, forms: [regaderas], region: "Mexico; Spain: ducha" }
+  - { lemma: toalla, part: noun, gender: f, en: [towel], batch: 1, forms: [toallas] }
+  - { lemma: flojo, part: adj, en: [lazy], batch: 1, forms: [floja, flojos, flojas] }
+  - { lemma: sonar, part: verb, en: [to ring, to go off], batch: 1, table: "sueno · suenas · suena · sonamos · suenan" }
+  # batch 2: getting ready
+  - { lemma: vestirse, part: verb, en: [to get dressed], batch: 2, forms: [visto, vistes, viste, vestimos, visten, vestirme, vestirte, vestirnos], table: "me visto · te vistes · se viste · nos vestimos · se visten" }
+  - { lemma: lavarse, part: verb, en: [to wash (oneself)], batch: 2, forms: [lavo, lavas, lava, lavamos, lavan, lavarme, lavarte, lavarnos] }
+  - { lemma: cepillarse, part: verb, en: [to brush (teeth, hair)], batch: 2, forms: [cepillo, cepillas, cepilla, cepillamos, cepillan, cepillarme, cepillarte] }
+  - { lemma: peinarse, part: verb, en: [to comb one's hair], batch: 2, forms: [peino, peinas, peina, peinamos, peinan, peinarme, peinarte] }
+  - { lemma: ponerse, part: verb, en: [to put on (clothes)], batch: 2, forms: [ponerme, ponerte, ponernos], table: "me pongo · te pones · se pone · nos ponemos · se ponen" }
+  - { lemma: espejo, part: noun, gender: m, en: [mirror], batch: 2, forms: [espejos] }
+  - { lemma: jabón, part: noun, gender: m, en: [soap], batch: 2, forms: [jabones] }
+  - { lemma: chamarra, part: noun, gender: f, en: [jacket], batch: 2, forms: [chamarras], region: "Mexico; Spain: chaqueta" }
+  # batch 3: out the door
+  - { lemma: irse, part: verb, en: [to leave, to go away], batch: 3, forms: [irme, irte, irnos], table: "me voy · te vas · se va · nos vamos · se van" }
+  - { lemma: apurarse, part: verb, en: [to hurry], batch: 3, forms: [apuro, apuras, apura, apuramos, apuran, apúrate, apurarme, apurarte], region: "Latin America; Spain: darse prisa", example: "¡Apúrate!", exampleEn: "Hurry up!" }
+  - { lemma: quedarse, part: verb, en: [to stay], batch: 3, forms: [quedarme, quedarte, quedarnos], table: "me quedo · te quedas · se queda · nos quedamos · se quedan" }
+  - { lemma: tráfico, part: noun, gender: m, en: [traffic], batch: 3 }
+  - { lemma: mochila, part: noun, gender: f, en: [backpack], batch: 3, forms: [mochilas] }
+  - { lemma: pesero, part: noun, gender: m, en: [minibus], batch: 3, forms: [peseros], region: "Mexico City", mem: "Named for the one-peso fare it used to charge." }
+  - { lemma: uniforme, part: noun, gender: m, en: [uniform], batch: 3, forms: [uniformes] }
+  # batch 4: evening
+  - { lemma: acostarse, part: verb, en: [to go to bed], batch: 4, forms: [acuesto, acuestas, acuesta, acostamos, acuestan, acostarme, acostarte, acostarnos], table: "me acuesto · te acuestas · se acuesta · nos acostamos · se acuestan" }
+  - { lemma: dormirse, part: verb, en: [to fall asleep], batch: 4, forms: [dormirme, dormirte, dormirnos], table: "me duermo · te duermes · se duerme · nos dormimos · se duermen" }
+  - { lemma: quitarse, part: verb, en: [to take off (clothes)], batch: 4, forms: [quito, quitas, quita, quitamos, quitan, quitarme, quitarte] }
+  - { lemma: divertirse, part: verb, en: [to have fun], batch: 4, forms: [divierto, diviertes, divierte, divertimos, divierten, divertirme, divertirte, divertirnos], table: "me divierto · te diviertes · se divierte · nos divertimos · se divierten" }
+  - { lemma: aburrirse, part: verb, en: [to get bored], batch: 4, forms: [aburro, aburres, aburre, aburrimos, aburren, aburrirme, aburrirte] }
+  - { lemma: siesta, part: noun, gender: f, en: [nap], batch: 4, forms: [siestas] }
+  - { lemma: pijama, part: noun, gender: f, en: [pajamas], batch: 4, forms: [pijamas], region: "Mexico: la pijama; Spain: el pijama" }
+  # batch 5: mind and mood
+  - { lemma: acordarse, part: verb, en: [to remember], batch: 5, forms: [acuerdo, acuerdas, acuerda, acordamos, acuerdan, acordarme, acordarte], table: "me acuerdo · te acuerdas · se acuerda · nos acordamos · se acuerdan" }
+  - { lemma: olvidarse, part: verb, en: [to forget], batch: 5, forms: [olvido, olvidas, olvida, olvidamos, olvidan, olvidarme, olvidarte, olvidarnos] }
+  - { lemma: preocuparse, part: verb, en: [to worry], batch: 5, forms: [preocupo, preocupas, preocupa, preocupamos, preocupan, preocuparme, preocuparte, preocuparnos] }
+  - { lemma: sentarse, part: verb, en: [to sit down], batch: 5, forms: [sientas, sienta, sentamos, sientan, sentarme, sentarte, sentarnos], table: "me siento · te sientas · se sienta · nos sentamos · se sientan" }
+  - { lemma: enojarse, part: verb, en: [to get angry], batch: 5, forms: [enojo, enojas, enoja, enojamos, enojan, enojarme, enojarte], region: "Latin America; Spain: enfadarse" }
+  # batch 6: saying when
+  - { lemma: normalmente, part: adv, en: [normally, usually], batch: 6 }
+  - { lemma: finalmente, part: adv, en: [finally], batch: 6 }
+  - { lemma: madrugada, part: noun, gender: f, en: [early morning (after midnight)], batch: 6, forms: [madrugadas] }
+  - { lemma: rato, part: noun, gender: m, en: [a while], batch: 6, forms: [ratos], example: "Esperamos un rato.", exampleEn: "We wait for a while." }
+
+chunks:
+  - { lemma: qué flojera, en: ["ugh, can't be bothered"], batch: 1, pairable: false }
+  - { lemma: quedarse dormido, en: [to oversleep, to fall asleep], batch: 5, forms: ["me quedo dormido", "me quedo dormida", "te quedas dormido", "te quedas dormida", "se queda dormido", "se queda dormida", "nos quedamos dormidos", "se quedan dormidos"] }
+  - { lemma: no te preocupes, en: ["don't worry"], batch: 5, forms: ["no se preocupe", "no se preocupen"] }
+  - { lemma: fin de semana, en: [weekend], batch: 6, forms: ["fines de semana"] }
+  - { lemma: pasado mañana, en: [the day after tomorrow], batch: 6 }
+
+items:
+  # ---------------------------------------------------------------- batch 1
+  - id: b1-01
+    speaker: sofi
+    batch: 1
+    t: Me despierto a las seis.
+    en: I wake up at six.
+    acceptT: ["(Yo) me despierto a las seis."]
+    acceptEn: ["I {wake up|awake|wake} at {six|six o'clock|6:00|6 am|6 a.m.}."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+    cloze: despierto
+    clozeWrong: [desperto, despierta]
+    wrongT: ["Me desperto a las seis.", "Se despierto a las seis."]
+
+  - id: b1-02
+    speaker: sofi
+    batch: 1
+    t: Mateo no se levanta.
+    en: Mateo doesn't get up.
+    acceptEn: ["Mateo {does not get|is not getting|will not get} up.", "Mateo {does not|will not} get out of bed."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: se
+    clozeWrong: [me, te]
+    wrongT: ["Mateo no me levanta.", "Mateo no se levantan."]
+    why: "Mateo is él, so the pronoun is se."
+
+  - id: b1-03
+    speaker: mateo
+    batch: 1
+    t: ¡Cinco minutos más!
+    en: Five more minutes!
+    acceptEn: ["Five more minutes!", "Five minutes more!", "Just five more minutes!"]
+
+  - id: b1-04
+    speaker: sofi
+    batch: 1
+    t: Mi despertador suena a las seis.
+    en: My alarm clock goes off at six.
+    acceptEn: ["My $ALARM {goes off|rings|sounds|is going off|is ringing} at {six|six o'clock|6:00|6 am|6 a.m.}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    why: "Sonar (to ring, to sound) is another o→ue verb: suena."
+
+  - id: b1-05
+    speaker: mateo
+    batch: 1
+    t: ¡Qué flojera!
+    en: Ugh, I can't be bothered!
+    acceptT: ["¡Qué flojera!"]
+    acceptEn: ["[Ugh|Oh|Man] I {cannot|can't} be bothered!", "[Ugh|Oh|Man] I {do not|don't} feel like it!", "What a drag!", "{So|I'm so|I feel so|How} lazy!", "I {really |}{do not|don't} want to!"]
+    why: "Flojera is laziness. ¡Qué flojera! is the very Mexican 'ugh, I really don't feel like it'."
+
+  - id: b1-06
+    speaker: valeria
+    batch: 1
+    t: Mateo, eres muy flojo.
+    en: Mateo, you're very lazy.
+    acceptT: ["Mateo, {eres|estás} muy flojo.", "Mateo, (tú) eres muy flojo."]
+    acceptEn: ["Mateo, you are {very|really|so} lazy."]
+    wrongT: ["Mateo, eres muy floja.", "Mateo, es muy flojos."]
+
+  - id: b1-07
+    speaker: sofi
+    batch: 1
+    t: Me baño por la mañana.
+    en: I shower in the morning.
+    lemmas: [bañarse]
+    acceptT: ["(Yo) me {baño|ducho} por la mañana.", "Por la mañana (yo) me {baño|ducho}."]
+    acceptEn: ["I $SHOWER in the morning.", "In the morning I $SHOWER."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: baño
+    clozeWrong: [baña, bañas]
+    why: "In Mexico, bañarse is the everyday word for taking a shower. In Spain you'd say ducharse."
+
+  - id: b1-08
+    speaker: sofi
+    batch: 1
+    t: ¿Dónde está la toalla?
+    en: Where is the towel?
+    acceptEn: ["Where is the towel?", "Where is my towel?"]
+    wrongT: ["¿Dónde es la toalla?", "¿Dónde está el toalla?"]
+
+  - id: b1-09
+    speaker: valeria
+    batch: 1
+    t: La regadera no tiene agua caliente.
+    en: The shower has no hot water.
+    acceptT: ["La regadera no tiene agua caliente.", "No hay agua caliente en la regadera."]
+    acceptEn: ["The shower {has no|does not have|does not have any} hot water.", "There is no hot water in the shower."]
+    minLevel: 1
+
+  - id: b1-10
+    speaker: sofi
+    batch: 1
+    t: Mateo se levanta muy tarde.
+    en: Mateo gets up very late.
+    acceptEn: ["Mateo {gets up|wakes up|is getting up} {very|really|super} late."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: levanta
+    clozeWrong: [levanto, levantan]
+
+  - id: b1-11
+    speaker: mateo
+    batch: 1
+    t: Los sábados no me levanto temprano.
+    en: On Saturdays I don't get up early.
+    acceptT: ["Los sábados (yo) no me levanto temprano.", "(Yo) no me levanto temprano los sábados."]
+    acceptEn: ["On Saturdays I {do not|don't} get up early.", "I {do not|don't} get up early on Saturdays.", "Saturdays I {do not|don't} get up early."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b1-12
+    speaker: sofi
+    batch: 1
+    t: Nos despertamos con el despertador.
+    en: We wake up with the alarm clock.
+    acceptT: ["(Nosotros) nos despertamos con el despertador."]
+    acceptEn: ["We wake up {with|to} the $ALARM.", "The $ALARM wakes us up."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+    cloze: despertamos
+    clozeWrong: [despiertamos, despiertan]
+    why: "Nosotros keeps the e: nos despertamos."
+
+  - id: b1-13
+    speaker: valeria
+    batch: 1
+    t: ¿A qué hora te levantas?
+    en: What time do you get up?
+    acceptT: ["¿A qué hora {te levantas|se levanta|se levanta usted|se levantan|os levantáis}?"]
+    acceptEn: ["{What time|At what time|When} do you get up?"]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: te
+    clozeWrong: [me, nos]
+
+  - id: b1-14
+    speaker: sofi
+    batch: 1
+    t: Mi mamá se baña primero.
+    en: My mom showers first.
+    acceptT: ["Mi mamá se {baña|ducha} primero.", "Mi mamá primero se {baña|ducha}."]
+    acceptEn: ["My $MOM $SHOWERS first.", "My $MOM is the first to shower."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b1-15
+    speaker: mateo
+    batch: 1
+    t: Necesito una toalla.
+    en: I need a towel.
+    acceptT: ["(Yo) necesito una toalla."]
+    acceptEn: ["I need a towel."]
+
+  - id: b1-16
+    speaker: sofi
+    batch: 1
+    t: ¡Mateo, suena el despertador!
+    en: Mateo, the alarm clock is going off!
+    acceptT: ["¡Mateo, suena el despertador!", "¡Mateo, el despertador suena!", "¡Mateo, está sonando el despertador!"]
+    acceptEn: ["Mateo, the $ALARM is {going off|ringing}!", "Mateo, your $ALARM is {going off|ringing}!", "Mateo, the $ALARM {goes off|rings}!"]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  - id: b1-17
+    speaker: valeria
+    batch: 1
+    t: Yo me levanto a las cinco y media.
+    en: I get up at five thirty.
+    acceptT: ["(Yo) me levanto a las cinco y media."]
+    acceptEn: ["I get up at {five thirty|half past five|5:30|half five}.", "I get up at {5:30 am|5:30 a.m.}."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b1-18
+    speaker: mateo
+    batch: 1
+    t: ¿Bañarme ahorita? ¡Qué flojera!
+    en: Shower right now? Ugh, I can't be bothered!
+    acceptEn: ["{Shower|Take a shower|Have a shower} {right now|now}? [Ugh|Oh] I {cannot|can't} be bothered!", "{Shower|Take a shower|Have a shower} {right now|now}? [Ugh|Oh] I {do not|don't} feel like it!", "{Shower|Take a shower|Have a shower} {right now|now}? What a drag!"]
+    grammar: ["es:g:reflexive-verbs"]
+    why: "The pronoun attaches to the infinitive: bañarme."
+    minLevel: 1
+
+  - id: b1-19
+    speaker: sofi
+    batch: 1
+    t: El despertador suena y Mateo no se despierta.
+    en: The alarm clock goes off and Mateo doesn't wake up.
+    acceptEn: ["The $ALARM {goes off|rings} and Mateo {does not|doesn't} wake up.", "The $ALARM {goes off|rings}, but Mateo {does not|doesn't} wake up."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue", "es:g:present-stem-e-ie"]
+    cloze: despierta
+    clozeWrong: [desperta, despierto]
+
+  - id: b1-20
+    speaker: valeria
+    batch: 1
+    t: La toalla está junto a la regadera.
+    en: The towel is next to the shower.
+    acceptT: ["La toalla está {junto a|al lado de} la regadera."]
+    acceptEn: ["The towel is {next to|beside|by} the shower."]
+    wrongT: ["La toalla es junto a la regadera.", "La toalla está junto la regadera."]
+
+  - id: b1-21
+    speaker: mateo
+    batch: 1
+    t: No soy flojo, ¡estoy cansado!
+    en: I'm not lazy, I'm tired!
+    acceptT: ["(Yo) no soy flojo, ¡estoy cansado!"]
+    acceptEn: ["I am not lazy{,|;} I am tired!", "I am not lazy{,|;} I am just tired!"]
+    wrongT: ["No estoy flojo, ¡soy cansado!", "No soy flojo, ¡soy cansado!"]
+    why: "Ser for what someone is like (flojo), estar for how they are right now (cansado)."
+
+  - id: b1-22
+    speaker: sofi
+    batch: 1
+    t: Mateo, la regadera está libre.
+    en: Mateo, the shower is free.
+    acceptEn: ["Mateo, the shower is {free|available|empty}."]
+
+  - id: b1-23
+    speaker: sofi
+    batch: 1
+    t: Mi hermano es muy flojo.
+    en: My brother is very lazy.
+    acceptEn: ["My brother is {very|really|so|super} lazy."]
+    wrongT: ["Mi hermano es muy floja.", "Mi hermano son muy flojo."]
+
+  - id: b1-24
+    speaker: mateo
+    batch: 1
+    t: Es lunes otra vez. ¡Qué flojera!
+    en: It's Monday again. Ugh, I can't be bothered!
+    acceptEn: ["It is Monday again. [Ugh|Oh|Man] I {cannot|can't} be bothered!", "It is Monday again. What a drag!", "It is Monday again. [Ugh|Oh|Man] I {do not|don't} feel like it!"]
+    minLevel: 1
+
+  # ---------------------------------------------------------------- batch 2
+  - id: b2-01
+    speaker: sofi
+    batch: 2
+    t: Me visto en mi cuarto.
+    en: I get dressed in my room.
+    acceptT: ["(Yo) me visto en mi cuarto."]
+    acceptEn: ["I {get dressed|dress|am getting dressed} in my {room|bedroom}."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-i"]
+    cloze: visto
+    clozeWrong: [vesto, viste]
+    wrongT: ["Me vesto en mi cuarto.", "Se visto en mi cuarto."]
+
+  - id: b2-02
+    speaker: sofi
+    batch: 2
+    t: Mateo se viste muy rápido.
+    en: Mateo gets dressed very fast.
+    acceptEn: ["Mateo {gets dressed|dresses|is getting dressed} {very|really|super} {fast|quickly}."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-i"]
+
+  - id: b2-03
+    speaker: sofi
+    batch: 2
+    t: Me lavo la cara con jabón.
+    en: I wash my face with soap.
+    acceptT: ["(Yo) me lavo la cara con jabón."]
+    acceptEn: ["I {wash|am washing} my face with soap."]
+    grammar: ["es:g:reflexive-verbs"]
+    wrongT: ["Me lavo mi cara con jabón.", "Lavo me la cara con jabón."]
+    why: "With body parts, Spanish uses the article: me lavo la cara, literally 'I wash myself the face'."
+
+  - id: b2-04
+    speaker: valeria
+    batch: 2
+    t: ¿Te cepillas los dientes?
+    en: Are you brushing your teeth?
+    acceptT: ["¿{Te cepillas|Se cepilla|Se cepilla usted|Se cepillan|Os cepilláis|Te lavas|Se lava} los dientes?"]
+    acceptEn: ["{Are you brushing|Do you brush} your teeth?"]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: cepillas
+    clozeWrong: [cepilla, cepillo]
+
+  - id: b2-05
+    speaker: sofi
+    batch: 2
+    t: Me peino frente al espejo.
+    en: I comb my hair in front of the mirror.
+    acceptT: ["(Yo) me peino [el pelo|el cabello] {frente al|delante del|enfrente del} espejo."]
+    acceptEn: ["I {comb|brush|do|fix} my hair in front of the mirror."]
+    grammar: ["es:g:reflexive-verbs"]
+    why: "Peinarse is to comb or do your hair. No need to add 'el pelo'."
+
+  - id: b2-06
+    speaker: mateo
+    batch: 2
+    t: No me peino. ¡Así estoy bien!
+    en: I don't comb my hair. I'm fine like this!
+    acceptEn: ["I {do not|don't} {comb|brush|do} my hair. I am {fine|good|okay|alright|all right} {like this|this way|as I am}!", "I {do not|don't} {comb|brush|do} my hair. I look {fine|good} {like this|this way}!"]
+    grammar: ["es:g:reflexive-verbs"]
+    minLevel: 1
+
+  - id: b2-07
+    speaker: sofi
+    batch: 2
+    t: Me pongo la chamarra.
+    en: I put on my jacket.
+    acceptT: ["(Yo) me pongo la {chamarra|chaqueta}."]
+    acceptEn: ["I {put on|am putting on} {my|the} jacket.", "I {put|am putting} {my|the} jacket on."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-yo-go"]
+    lemmas: [ponerse]
+    cloze: pongo
+    clozeWrong: [pono, pone]
+    why: "With clothes, Spanish uses the article: me pongo la chamarra. Chamarra is Mexican; in Spain, chaqueta."
+
+  - id: b2-08
+    speaker: valeria
+    batch: 2
+    t: Hace frío. ¿Te pones la chamarra?
+    en: It's cold. Are you putting on your jacket?
+    acceptT: ["Hace frío. ¿{Te pones|Se pone|Se pone usted|Se ponen|Os ponéis} la {chamarra|chaqueta}?"]
+    acceptEn: ["It is cold. {Are you putting on|Will you put on|Do you put on|Are you going to put on} {your|the|a} jacket?", "It is cold. {Are you putting|Will you put} {your|the|a} jacket on?"]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [ponerse, frío]
+    minLevel: 1
+
+  - id: b2-09
+    speaker: sofi
+    batch: 2
+    t: Mateo se mira en el espejo.
+    en: Mateo looks at himself in the mirror.
+    acceptEn: ["Mateo {looks at himself|is looking at himself|checks himself out} in the mirror."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b2-10
+    speaker: sofi
+    batch: 2
+    t: Primero me lavo las manos.
+    en: First I wash my hands.
+    acceptT: ["Primero (yo) me lavo las manos.", "(Yo) me lavo las manos primero."]
+    acceptEn: ["First I wash my hands.", "I wash my hands first."]
+    grammar: ["es:g:reflexive-verbs", "es:g:time-expressions"]
+    cloze: lavo
+    clozeWrong: [lava, lavas]
+
+  - id: b2-11
+    speaker: sofi
+    batch: 2
+    t: Nos lavamos los dientes juntos.
+    en: We brush our teeth together.
+    acceptT: ["(Nosotros) nos {lavamos|cepillamos} los dientes juntos."]
+    acceptEn: ["We {brush|wash|clean} our teeth together."]
+    grammar: ["es:g:reflexive-verbs"]
+    why: "Lavarse los dientes and cepillarse los dientes both mean to brush your teeth."
+
+  - id: b2-12
+    speaker: mateo
+    batch: 2
+    t: ¿Dónde está el jabón?
+    en: Where is the soap?
+    acceptEn: ["Where is the soap?"]
+    wrongT: ["¿Dónde es el jabón?", "¿Dónde está la jabón?"]
+
+  - id: b2-13
+    speaker: sofi
+    batch: 2
+    t: Mi prima se viste de rojo.
+    en: My cousin dresses in red.
+    acceptEn: ["My cousin {dresses|is dressed|is dressing|wears|is wearing} {in red|red}."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-i"]
+    why: "Vestirse de + color is to dress in that color."
+    minLevel: 1
+
+  - id: b2-14
+    speaker: valeria
+    batch: 2
+    t: Me cepillo el pelo.
+    en: I brush my hair.
+    acceptT: ["(Yo) me cepillo el {pelo|cabello}."]
+    acceptEn: ["I {brush|am brushing} my hair."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: cepillo
+    clozeWrong: [cepilla, cepillas]
+
+  - id: b2-15
+    speaker: sofi
+    batch: 2
+    t: El espejo del baño es pequeño.
+    en: The bathroom mirror is small.
+    acceptT: ["El espejo del baño es {pequeño|chico}."]
+    acceptEn: ["The bathroom mirror is {small|little|tiny}.", "The mirror in the bathroom is {small|little|tiny}."]
+    lemmas: [baño]
+
+  - id: b2-16
+    speaker: mateo
+    batch: 2
+    t: Me visto y me lavo la cara.
+    en: I get dressed and wash my face.
+    acceptT: ["(Yo) me visto y me lavo la cara."]
+    acceptEn: ["I get dressed and (I) wash my face.", "I dress and (I) wash my face."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b2-17
+    speaker: valeria
+    batch: 2
+    t: Sofi se peina y se cepilla los dientes.
+    en: Sofi combs her hair and brushes her teeth.
+    acceptT: ["Sofi se peina y se {cepilla|lava} los dientes."]
+    acceptEn: ["Sofi {combs|brushes|does} her hair and {brushes|cleans} her teeth."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b2-18
+    speaker: sofi
+    batch: 2
+    t: Necesito jabón para lavarme las manos.
+    en: I need soap to wash my hands.
+    acceptT: ["(Yo) necesito jabón para lavarme las manos."]
+    acceptEn: ["I need (some) soap to wash my hands.", "I need (some) soap {for washing|so I can wash} my hands."]
+    grammar: ["es:g:reflexive-verbs"]
+    why: "After para, the pronoun attaches to the infinitive: para lavarme."
+
+  - id: b2-19
+    speaker: mateo
+    batch: 2
+    t: ¿Peinarme? ¿Para qué?
+    en: Comb my hair? What for?
+    acceptEn: ["{Comb|Brush|Do} my hair? What for?", "{Comb|Brush|Do} my hair? Why?", "{Comb|Brush|Do} my hair? What is the point?"]
+    grammar: ["es:g:reflexive-verbs"]
+
+  # ---------------------------------------------------------------- batch 3
+  - id: b3-01
+    speaker: valeria
+    batch: 3
+    t: Me voy a las siete.
+    en: I'm leaving at seven.
+    acceptT: ["(Yo) me voy a las siete."]
+    acceptEn: ["I {am leaving|leave|will leave|am going|go} at {seven|seven o'clock|7:00|7 am|7 a.m.}.", "I am off at {seven|7}."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [irse]
+    wrongT: ["Voy a las siete me.", "Se voy a las siete."]
+    why: "Ir is to go somewhere; irse is to leave, to go off."
+
+  - id: b3-02
+    speaker: sofi
+    batch: 3
+    t: ¡Apúrate, Mateo!
+    en: Hurry up, Mateo!
+    acceptT: ["¡{Apúrate|Apúrese|Date prisa|Rápido}, Mateo!", "¡Mateo, {apúrate|apúrese|date prisa}!"]
+    acceptEn: ["Hurry (up), Mateo!", "Mateo, hurry (up)!", "Come on, Mateo, hurry (up)!"]
+    why: "Apúrate is how Mexicans say 'hurry up'. In Spain: ¡date prisa! (It's a command; you'll learn those properly later.)"
+
+  - id: b3-03
+    speaker: mateo
+    batch: 3
+    t: Ya me voy.
+    en: I'm leaving now.
+    acceptT: ["Ya me voy.", "Me voy ya."]
+    acceptEn: ["I am {leaving|going|off} (now).", "I am on my way.", "I am heading out (now)."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [irse]
+
+  - id: b3-04
+    speaker: sofi
+    batch: 3
+    t: Mi mochila está en la mesa.
+    en: My backpack is on the table.
+    acceptEn: ["My $BACKPACK is on the table."]
+    wrongT: ["Mi mochila es en la mesa.", "Mi mochila está en el mesa."]
+
+  - id: b3-05
+    speaker: valeria
+    batch: 3
+    t: Hay mucho tráfico en la ciudad.
+    en: There's a lot of traffic in the city.
+    acceptEn: ["There is {a lot of|lots of|so much|heavy|loads of} traffic in the city.", "The city has {a lot of|lots of|so much} traffic."]
+
+  - id: b3-06
+    speaker: sofi
+    batch: 3
+    t: Mateo toma el pesero a las siete y media.
+    en: Mateo takes the minibus at seven thirty.
+    acceptEn: ["Mateo {takes|catches|gets} the $MINIBUS at {seven thirty|half past seven|7:30|half seven}."]
+    why: "A pesero is a small minibus, a Mexico City institution. The name comes from the old one-peso fare."
+    minLevel: 1
+
+  - id: b3-07
+    speaker: sofi
+    batch: 3
+    t: Hoy me quedo en casa.
+    en: Today I'm staying home.
+    acceptT: ["Hoy (yo) me quedo en (la) casa.", "(Yo) me quedo en (la) casa hoy."]
+    acceptEn: ["Today I {am staying|stay|will stay|am remaining|remain} {home|at home|in the house}.", "I {am staying|stay|will stay|am remaining|remain} {home|at home} today."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [quedarse]
+    cloze: quedo
+    clozeWrong: [queda, quedas]
+    why: "Quedar is to be located or to arrange to meet; quedarse is to stay."
+
+  - id: b3-08
+    speaker: mateo
+    batch: 3
+    t: ¿Por qué me apuro? ¡Es temprano!
+    en: Why am I hurrying? It's early!
+    acceptT: ["¿Por qué me apuro? ¡Es temprano!", "¿Por qué me doy prisa? ¡Es temprano!"]
+    acceptEn: ["Why {am I hurrying|do I hurry|should I hurry|would I hurry|am I rushing|should I rush}? It is early!"]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: apuro
+    clozeWrong: [apura, apuras]
+
+  - id: b3-09
+    speaker: sofi
+    batch: 3
+    t: Mi uniforme es azul.
+    en: My uniform is blue.
+    acceptEn: ["My uniform is blue."]
+    wrongT: ["Mi uniforme está azul.", "Mi uniforme es azula."]
+
+  - id: b3-10
+    speaker: valeria
+    batch: 3
+    t: Nos vamos en metro.
+    en: We're going by metro.
+    acceptT: ["(Nosotros) nos vamos en (el) metro."]
+    acceptEn: ["We {are going|go|are leaving|leave|will go} {by|on the} {metro|subway|underground|tube}.", "We are taking the {metro|subway|underground|tube}."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [irse]
+    why: "En + a means of transport: en metro, en pesero, en coche."
+
+  - id: b3-11
+    speaker: sofi
+    batch: 3
+    t: Mateo no se quiere ir.
+    en: Mateo doesn't want to leave.
+    acceptT: ["Mateo no {se quiere ir|quiere irse}."]
+    acceptEn: ["Mateo {does not want|doesn't want} to {leave|go}."]
+    grammar: ["es:g:reflexive-meaning", "es:g:reflexive-verbs"]
+    lemmas: [irse]
+    altT: ["Mateo no quiere irse."]
+    wrongT: ["Mateo no quiere se ir.", "Mateo se no quiere ir."]
+    why: "The pronoun goes before the conjugated verb (se quiere ir) or on the end of the infinitive (quiere irse). Both are perfect; it can't sit in between."
+
+  - id: b3-12
+    speaker: valeria
+    batch: 3
+    t: Con este tráfico, llegamos tarde.
+    en: With this traffic, we'll be late.
+    acceptEn: ["With (all) this traffic{,|} we {will be|are going to be|will arrive|will get there|are going to arrive|arrive|get there|are arriving} late."]
+    why: "Spanish often uses the present for a near, certain future: llegamos tarde = we'll arrive late."
+    minLevel: 1
+
+  - id: b3-13
+    speaker: sofi
+    batch: 3
+    t: ¿Te quedas a comer?
+    en: Are you staying for lunch?
+    acceptT: ["¿{Te quedas|Se queda|Se queda usted|Se quedan|Os quedáis} a comer?"]
+    acceptEn: ["Are you staying {for lunch|to eat|for the meal|to have lunch}?", "{Will|Do} you stay {for lunch|to eat}?"]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [quedarse]
+
+  - id: b3-14
+    speaker: mateo
+    batch: 3
+    t: No encuentro mi mochila.
+    en: I can't find my backpack.
+    acceptT: ["(Yo) no encuentro mi mochila."]
+    acceptEn: ["I {cannot|do not} find my $BACKPACK."]
+    lemmas: [encontrar]
+
+  - id: b3-15
+    speaker: sofi
+    batch: 3
+    t: El pesero va lleno.
+    en: The minibus is full.
+    acceptEn: ["The $MINIBUS is {full|packed}.", "The $MINIBUS is running full."]
+    why: "Ir + adjective often describes how something travels: el pesero va lleno."
+
+  - id: b3-16
+    speaker: valeria
+    batch: 3
+    t: Me voy al trabajo. ¡Adiós!
+    en: I'm off to work. Bye!
+    acceptT: ["Me voy al trabajo. ¡{Adiós|Chao|Bye}!"]
+    acceptEn: ["I am {off|leaving|going} {to work|for work}. {Bye|Goodbye|See you}!"]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [irse]
+
+  - id: b3-17
+    speaker: sofi
+    batch: 3
+    t: Mateo se pone el uniforme.
+    en: Mateo puts on his uniform.
+    acceptEn: ["Mateo {puts on|is putting on} his uniform.", "Mateo {puts|is putting} his uniform on."]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [ponerse]
+
+  - id: b3-18
+    speaker: valeria
+    batch: 3
+    t: Nos apuramos porque hay tráfico.
+    en: We hurry because there's traffic.
+    acceptT: ["(Nosotros) nos apuramos porque hay tráfico.", "(Nosotros) nos damos prisa porque hay tráfico."]
+    acceptEn: ["We {hurry|are hurrying|rush|are rushing} because there is traffic."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b3-19
+    speaker: mateo
+    batch: 3
+    t: ¿Dónde está mi uniforme?
+    en: Where is my uniform?
+    acceptEn: ["Where is my uniform?"]
+    wrongT: ["¿Dónde es mi uniforme?", "¿Dónde están mi uniforme?"]
+
+  # ---------------------------------------------------------------- batch 4
+  - id: b4-01
+    speaker: sofi
+    batch: 4
+    t: Me acuesto a las nueve.
+    en: I go to bed at nine.
+    acceptT: ["(Yo) me acuesto a las nueve."]
+    acceptEn: ["I go to bed at {nine|nine o'clock|9:00|9 pm|9 p.m.}."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue"]
+    cloze: acuesto
+    clozeWrong: [acosto, acuesta]
+    wrongT: ["Me acosto a las nueve.", "Me acuesta a las nueve."]
+
+  - id: b4-02
+    speaker: sofi
+    batch: 4
+    t: Mateo se acuesta muy tarde.
+    en: Mateo goes to bed very late.
+    acceptEn: ["Mateo goes to bed {very|really|super} late."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue"]
+
+  - id: b4-03
+    speaker: mateo
+    batch: 4
+    t: Me duermo en la clase.
+    en: I fall asleep in class.
+    acceptT: ["(Yo) me duermo en (la) clase."]
+    acceptEn: ["I {fall asleep|am falling asleep|doze off|nod off} in class."]
+    grammar: ["es:g:reflexive-meaning", "es:g:present-stem-o-ue"]
+    lemmas: [dormirse]
+    why: "Dormir is to sleep; dormirse is to fall asleep."
+
+  - id: b4-04
+    speaker: sofi
+    batch: 4
+    t: Me quito los zapatos.
+    en: I take off my shoes.
+    acceptT: ["(Yo) me quito los zapatos."]
+    acceptEn: ["I {take|am taking} {off my shoes|my shoes off}."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: quito
+    clozeWrong: [quita, quitas]
+
+  - id: b4-05
+    speaker: sofi
+    batch: 4
+    t: Me pongo la pijama.
+    en: I put on my pajamas.
+    acceptT: ["(Yo) me pongo {la|el} pijama."]
+    acceptEn: ["I {put on|am putting on} my $PJS.", "I {put|am putting} my $PJS on."]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [ponerse]
+    why: "In Mexico it's la pijama; in Spain, el pijama."
+
+  - id: b4-06
+    speaker: valeria
+    batch: 4
+    t: ¿Duermes la siesta?
+    en: Do you take a nap?
+    acceptT: ["¿{Duermes|Duerme|Duerme usted|Duermen|Dormís} la siesta?", "¿{Tomas|Toma|Toman|Echas|Echa} (una|la) siesta?"]
+    acceptEn: ["Do you {take|have} {a nap|naps|a siesta|siestas}?", "Are you taking a nap?", "Do you nap?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    why: "Dormir la siesta is the classic phrase. In Mexico you'll also hear tomar una siesta."
+
+  - id: b4-07
+    speaker: sofi
+    batch: 4
+    t: Nos divertimos mucho en el parque.
+    en: We have a lot of fun in the park.
+    acceptT: ["(Nosotros) nos divertimos mucho en el parque."]
+    acceptEn: ["We have {a lot of|lots of|so much|great|loads of} fun {in|at} the park.", "We have a {great|good|really good|wonderful} time {in|at} the park.", "We {really |}enjoy ourselves {in|at} the park.", "We enjoy ourselves {a lot|very much} {in|at} the park."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+    cloze: divertimos
+    clozeWrong: [diviertimos, divierten]
+
+  - id: b4-08
+    speaker: mateo
+    batch: 4
+    t: Me aburro en la escuela.
+    en: I get bored at school.
+    acceptT: ["(Yo) me aburro en la escuela."]
+    acceptEn: ["I {get|am|feel} bored {at|in} school."]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: aburro
+    clozeWrong: [aburre, aburres]
+
+  - id: b4-09
+    speaker: sofi
+    batch: 4
+    t: Mi abuela duerme la siesta después de comer.
+    en: My grandma takes a nap after eating.
+    acceptEn: ["My {grandma|grandmother|granny} {takes|has} a {nap|siesta} after {eating|lunch|she eats|the meal}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    minLevel: 1
+
+  - id: b4-10
+    speaker: valeria
+    batch: 4
+    t: ¿Te diviertes?
+    en: Are you having fun?
+    acceptT: ["¿{Te diviertes|Se divierte|Se divierte usted|Se divierten|Os divertís}?"]
+    acceptEn: ["Are you having {fun|a good time}?", "Are you enjoying {yourself|yourselves}?", "Do you have fun?"]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+
+  - id: b4-11
+    speaker: sofi
+    batch: 4
+    t: Mateo se quita la chamarra.
+    en: Mateo takes off his jacket.
+    acceptEn: ["Mateo {takes|is taking} {off his jacket|his jacket off}."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b4-12
+    speaker: mateo
+    batch: 4
+    t: Nunca me aburro.
+    en: I never get bored.
+    acceptT: ["(Yo) nunca me aburro.", "(Yo) no me aburro nunca."]
+    acceptEn: ["I never get bored.", "I am never bored."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b4-13
+    speaker: sofi
+    batch: 4
+    t: Me duermo rápido.
+    en: I fall asleep quickly.
+    acceptT: ["(Yo) me duermo rápido.", "(Yo) me duermo rápidamente."]
+    acceptEn: ["I fall asleep {quickly|fast|right away}."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [dormirse]
+
+  - id: b4-14
+    speaker: valeria
+    batch: 4
+    t: Mi tía se acuesta temprano.
+    en: My aunt goes to bed early.
+    acceptEn: ["My aunt goes to bed early."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b4-15
+    speaker: sofi
+    batch: 4
+    t: Los domingos no me quito la pijama.
+    en: On Sundays I don't take off my pajamas.
+    acceptT: ["Los domingos (yo) no me quito {la|el} pijama.", "(Yo) no me quito {la|el} pijama los domingos."]
+    acceptEn: ["On Sundays I {do not|don't} take {off my $PJS|my $PJS off}.", "I {do not|don't} take {off my $PJS|my $PJS off} on Sundays.", "On Sundays I stay in my $PJS."]
+    grammar: ["es:g:reflexive-verbs"]
+    minLevel: 1
+
+  - id: b4-16
+    speaker: mateo
+    batch: 4
+    t: ¿A qué hora te acuestas?
+    en: What time do you go to bed?
+    acceptT: ["¿A qué hora {te acuestas|se acuesta|se acuesta usted|se acuestan|os acostáis}?"]
+    acceptEn: ["{What time|At what time|When} do you go to bed?"]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue"]
+
+  - id: b4-17
+    speaker: sofi
+    batch: 4
+    t: Mateo se duerme en el pesero.
+    en: Mateo falls asleep on the minibus.
+    acceptEn: ["Mateo {falls asleep|dozes off|nods off|is falling asleep} {on|in} the $MINIBUS."]
+    grammar: ["es:g:reflexive-meaning", "es:g:present-stem-o-ue"]
+    lemmas: [dormirse]
+
+  - id: b4-18
+    speaker: valeria
+    batch: 4
+    t: Si me aburro, duermo una siesta.
+    en: If I get bored, I take a nap.
+    acceptT: ["Si (yo) me aburro, duermo una siesta.", "Si (yo) me aburro, {duermo|tomo|hago|echo} (una|la) siesta.", "Duermo una siesta si me aburro."]
+    acceptEn: ["If I get bored{,|} I {take|have} a {nap|siesta}.", "When I get bored{,|} I {take|have} a {nap|siesta}.", "I {take|have} a {nap|siesta} {if|when} I get bored."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue"]
+    minLevel: 1
+
+  - id: b4-19
+    speaker: valeria
+    batch: 4
+    t: Sofi se pone la pijama a las ocho.
+    en: Sofi puts on her pajamas at eight.
+    acceptT: ["Sofi se pone {la|el} pijama a las ocho."]
+    acceptEn: ["Sofi {puts on|is putting on} her $PJS at {eight|eight o'clock|8:00|8 pm|8 p.m.}.", "Sofi {puts|is putting} her $PJS on at {eight|eight o'clock|8:00|8 pm|8 p.m.}."]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [ponerse]
+
+  # ---------------------------------------------------------------- batch 5
+  - id: b5-01
+    speaker: mateo
+    batch: 5
+    t: No me acuerdo.
+    en: I don't remember.
+    lemmas: [acordarse]
+    acceptT: ["(Yo) no me acuerdo.", "(Yo) no (lo) recuerdo."]
+    acceptEn: ["I {do not|don't} remember.", "I {cannot|can't} remember."]
+    grammar: ["es:g:reflexive-meaning"]
+    cloze: acuerdo
+    clozeWrong: [acordo, acuerda]
+    why: "Acordarse (de) and recordar both mean to remember. Acordarse is reflexive and takes de: me acuerdo de ti."
+
+  - id: b5-02
+    speaker: sofi
+    batch: 5
+    t: ¿Te acuerdas de mi prima?
+    en: Do you remember my cousin?
+    acceptT: ["¿{Te acuerdas|Se acuerda|Se acuerda usted|Se acuerdan|Os acordáis} de mi prima?", "¿{Recuerdas|Recuerda} a mi prima?"]
+    acceptEn: ["Do you remember my cousin?"]
+    grammar: ["es:g:reflexive-meaning"]
+    wrongT: ["¿Te acuerdas mi prima?", "¿Te acordas de mi prima?"]
+
+  - id: b5-03
+    speaker: valeria
+    batch: 5
+    t: Siempre me olvido de la mochila.
+    en: I always forget my backpack.
+    acceptT: ["(Yo) siempre me olvido de la mochila.", "(Yo) siempre olvido la mochila."]
+    acceptEn: ["I always forget {my|the} $BACKPACK."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [olvidarse]
+    why: "Olvidar algo and olvidarse de algo both mean to forget something."
+
+  - id: b5-04
+    speaker: sofi
+    batch: 5
+    t: Mi mamá se preocupa mucho.
+    en: My mom worries a lot.
+    acceptEn: ["My $MOM worries {a lot|so much|too much|very much}."]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [preocuparse]
+
+  - id: b5-05
+    speaker: valeria
+    batch: 5
+    t: No te preocupes.
+    en: Don't worry.
+    acceptT: ["No te preocupes.", "No se preocupe.", "No se preocupen.", "No os preocupéis."]
+    acceptEn: ["{Do not|Don't} worry.", "No worries."]
+    why: "This uses the subjunctive, which you'll meet properly later. For now, keep it as a set phrase. With usted: no se preocupe."
+
+  - id: b5-06
+    speaker: sofi
+    batch: 5
+    t: Me siento aquí.
+    en: I'll sit here.
+    acceptT: ["(Yo) me siento aquí."]
+    acceptEn: ["I {sit|am sitting|will sit} (down) here.", "I am going to sit (down) here."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+    lemmas: [sentarse]
+    why: "Me siento can mean 'I sit down' (sentarse) or 'I feel' (sentirse). Here, aquí makes it clear."
+
+  - id: b5-07
+    speaker: mateo
+    batch: 5
+    t: Siempre me quedo dormido.
+    en: I always oversleep.
+    acceptT: ["(Yo) siempre me quedo dormido.", "(Yo) me quedo dormido siempre."]
+    acceptEn: ["I always {oversleep|sleep in|fall asleep}."]
+    grammar: ["es:g:reflexive-meaning"]
+    why: "Quedarse dormido is to fall asleep without meaning to, or to oversleep. Mateo's specialty."
+
+  - id: b5-08
+    speaker: sofi
+    batch: 5
+    t: Mateo se enoja con el despertador.
+    en: Mateo gets angry at the alarm clock.
+    acceptT: ["Mateo se {enoja|enfada} con el despertador."]
+    acceptEn: ["Mateo gets {angry|mad|annoyed|cross} {at|with} the $ALARM."]
+    grammar: ["es:g:reflexive-verbs"]
+    why: "Enojarse is Mexico's everyday 'to get angry'. In Spain they say enfadarse. Note con: angry with."
+
+  - id: b5-09
+    speaker: valeria
+    batch: 5
+    t: ¿Por qué te enojas?
+    en: Why are you getting angry?
+    acceptT: ["¿Por qué {te enojas|se enoja|se enoja usted|se enojan|os enojáis|te enfadas|se enfada}?"]
+    acceptEn: ["Why {are you getting|do you get} {angry|mad|upset}?", "Why are you {angry|mad|upset}?"]
+    grammar: ["es:g:reflexive-verbs"]
+    cloze: enojas
+    clozeWrong: [enoja, enojo]
+
+  - id: b5-10
+    speaker: sofi
+    batch: 5
+    t: Nos sentamos a la mesa.
+    en: We sit down at the table.
+    acceptT: ["(Nosotros) nos sentamos a la mesa."]
+    acceptEn: ["We sit (down) at the table."]
+    grammar: ["es:g:reflexive-verbs", "es:g:present-stem-e-ie"]
+    cloze: sentamos
+    clozeWrong: [sientamos, sientan]
+
+  - id: b5-11
+    speaker: sofi
+    batch: 5
+    t: Mi papá se queda dormido en el sofá.
+    en: My dad falls asleep on the couch.
+    acceptEn: ["My {dad|father|papa|daddy} {falls asleep|dozes off|nods off} on the {couch|sofa}."]
+    grammar: ["es:g:reflexive-meaning"]
+    minLevel: 1
+
+  - id: b5-12
+    speaker: mateo
+    batch: 5
+    t: No me olvido de nada.
+    en: I don't forget anything.
+    acceptT: ["(Yo) no me olvido de nada.", "(Yo) no olvido nada."]
+    acceptEn: ["I {do not|don't} forget anything.", "I never forget anything.", "I forget nothing."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [olvidarse]
+    why: "Spanish uses a double negative: no… nada."
+
+  - id: b5-13
+    speaker: valeria
+    batch: 5
+    t: No te preocupes, Mateo. Es temprano.
+    en: Don't worry, Mateo. It's early.
+    acceptT: ["No te preocupes, Mateo. Es temprano."]
+    acceptEn: ["{Do not|Don't} worry, Mateo. It is early.", "No worries, Mateo. It is early."]
+
+  - id: b5-14
+    speaker: sofi
+    batch: 5
+    t: ¿Dónde me siento?
+    en: Where do I sit?
+    acceptT: ["¿Dónde me siento (yo)?"]
+    acceptEn: ["Where {do|should|shall|can} I sit (down)?"]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [sentarse]
+
+  - id: b5-15
+    speaker: mateo
+    batch: 5
+    t: Me acuerdo de todo.
+    en: I remember everything.
+    lemmas: [acordarse]
+    acceptT: ["(Yo) me acuerdo de todo.", "(Yo) recuerdo todo.", "(Yo) lo recuerdo todo."]
+    acceptEn: ["I remember everything."]
+    grammar: ["es:g:reflexive-meaning"]
+
+  - id: b5-16
+    speaker: sofi
+    batch: 5
+    t: La abuela nunca se enoja.
+    en: Grandma never gets angry.
+    acceptT: ["La abuela {nunca se enoja|no se enoja nunca|nunca se enfada}."]
+    acceptEn: ["{Grandma|Grandmother|Granny|The grandmother} never gets {angry|mad|annoyed}."]
+    grammar: ["es:g:reflexive-verbs"]
+
+  - id: b5-17
+    speaker: sofi
+    batch: 5
+    t: Mateo se olvida de todo.
+    en: Mateo forgets everything.
+    acceptT: ["Mateo se olvida de todo.", "Mateo (lo) olvida todo."]
+    acceptEn: ["Mateo forgets everything."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [olvidarse]
+
+  - id: b5-18
+    speaker: valeria
+    batch: 5
+    t: ¿Por qué te preocupas?
+    en: Why are you worried?
+    acceptT: ["¿Por qué {te preocupas|se preocupa|se preocupa usted|se preocupan|os preocupáis}?"]
+    acceptEn: ["Why {are you worried|are you worrying|do you worry}?"]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [preocuparse]
+
+  - id: b5-19
+    speaker: mateo
+    batch: 5
+    t: Mamá, no te preocupes. Ya me voy.
+    en: Mom, don't worry. I'm leaving now.
+    acceptEn: ["$MOM, {do not|don't} worry. I am {leaving|going|off} (now).", "$MOM, no worries. I am {leaving|going|off} (now).", "$MOM, {do not|don't} worry. I am on my way."]
+    grammar: ["es:g:reflexive-meaning"]
+    lemmas: [irse]
+
+  - id: b5-20
+    speaker: mateo
+    batch: 5
+    t: Yo no me preocupo por nada.
+    en: I don't worry about anything.
+    acceptT: ["(Yo) no me preocupo por nada."]
+    acceptEn: ["I {do not|don't} worry about anything.", "I never worry about anything.", "I worry about nothing."]
+    grammar: ["es:g:reflexive-verbs"]
+    lemmas: [preocuparse]
+    cloze: preocupo
+    clozeWrong: [preocupa, preocupas]
+    why: "Preocuparse por: to worry about. And again the double negative: no… nada."
+
+  - id: b5-21
+    speaker: sofi
+    batch: 5
+    t: Doña Chela dice "no se preocupe" a todos los clientes.
+    en: Doña Chela says "don't worry" to all the customers.
+    acceptEn: ["Doña Chela says \"{do not|don't} worry\" to {all the|all her|all of the|every} {customers|clients|customer|client}."]
+    minLevel: 2
+    why: "Chela uses usted with customers, so it's no se preocupe, not no te preocupes."
+
+  # ---------------------------------------------------------------- batch 6
+  - id: b6-01
+    speaker: sofi
+    batch: 6
+    t: Normalmente me levanto a las seis.
+    en: Normally I get up at six.
+    acceptT: ["Normalmente (yo) me levanto a las seis.", "(Yo) normalmente me levanto a las seis.", "(Yo) me levanto normalmente a las seis."]
+    acceptEn: ["{Normally|Usually|Generally} I get up at {six|six o'clock|6:00|6 am|6 a.m.}.", "I {normally|usually|generally} get up at {six|six o'clock|6:00|6 am|6 a.m.}."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+
+  - id: b6-02
+    speaker: mateo
+    batch: 6
+    t: El fin de semana me levanto a mediodía.
+    en: On the weekend I get up at noon.
+    acceptT: ["El fin de semana (yo) me levanto a mediodía.", "Los fines de semana (yo) me levanto a mediodía."]
+    acceptEn: ["$WEEKEND I get up at {noon|midday|12|12:00|12 pm|12 p.m.}.", "I get up at {noon|midday|12|12:00|12 pm|12 p.m.} $WEEKEND."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+
+  - id: b6-03
+    speaker: valeria
+    batch: 6
+    t: Pasado mañana me voy a Oaxaca.
+    en: The day after tomorrow I'm leaving for Oaxaca.
+    acceptT: ["Pasado mañana (yo) me voy a Oaxaca.", "(Yo) me voy a Oaxaca pasado mañana."]
+    acceptEn: ["The day after tomorrow{,|} I {am leaving for|am going to|am off to|leave for|will leave for|will go to} Oaxaca.", "I {am leaving for|am going to|am off to|leave for|will leave for} Oaxaca the day after tomorrow."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-meaning"]
+    lemmas: [irse]
+    minLevel: 1
+
+  - id: b6-04
+    speaker: sofi
+    batch: 6
+    t: Primero me baño, luego me visto y finalmente desayuno.
+    en: First I shower, then I get dressed, and finally I have breakfast.
+    lemmas: [bañarse]
+    acceptT: ["Primero me {baño|ducho}, {luego|después} me visto y {finalmente|por último|al final} desayuno."]
+    acceptEn: ["First I $SHOWER, {then|next|after that} I {get dressed|dress}{,|} and {finally|lastly|then} I {have|eat} breakfast."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+    minLevel: 2
+
+  - id: b6-05
+    speaker: mateo
+    batch: 6
+    t: Me acuesto a las dos de la madrugada.
+    en: I go to bed at two in the morning.
+    acceptT: ["(Yo) me acuesto a las dos de la madrugada."]
+    acceptEn: ["I go to bed at {two|2|2:00} in the morning.", "I go to bed at {2 am|2 a.m.|two am}."]
+    grammar: ["es:g:time-expressions"]
+    why: "De la madrugada is for the small hours, after midnight and before dawn."
+
+  - id: b6-06
+    speaker: valeria
+    batch: 6
+    t: Esperamos un rato.
+    en: We wait for a while.
+    acceptT: ["(Nosotros) esperamos un rato."]
+    acceptEn: ["We {wait|are waiting|will wait} {for a while|for a bit|for a little while|a while|a bit}.", "Let's wait {for a while|for a bit|a while|a bit}."]
+    grammar: ["es:g:time-expressions"]
+    why: "Un rato is a while: an unspecified stretch of time. Very common in Mexico."
+
+  - id: b6-07
+    speaker: sofi
+    batch: 6
+    t: Normalmente Mateo se queda dormido.
+    en: Mateo normally oversleeps.
+    acceptT: ["Normalmente Mateo se queda dormido.", "Mateo normalmente se queda dormido."]
+    acceptEn: ["Mateo {normally|usually} {oversleeps|sleeps in}.", "{Normally|Usually} Mateo {oversleeps|sleeps in}."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-meaning"]
+
+  - id: b6-08
+    speaker: sofi
+    batch: 6
+    t: ¿Qué haces el fin de semana?
+    en: What do you do on the weekend?
+    acceptT: ["¿Qué {haces|hace|hace usted|hacen|hacéis} el fin de semana?", "¿Qué {haces|hace|hacen} los fines de semana?"]
+    acceptEn: ["What {do you do|are you doing} $WEEKEND?", "What are you doing this weekend?"]
+    grammar: ["es:g:time-expressions"]
+
+  - id: b6-09
+    speaker: mateo
+    batch: 6
+    t: Pasado mañana no hay escuela.
+    en: There's no school the day after tomorrow.
+    acceptT: ["Pasado mañana no hay escuela.", "No hay escuela pasado mañana."]
+    acceptEn: ["There is no school the day after tomorrow.", "The day after tomorrow{,|} there is no school."]
+    grammar: ["es:g:time-expressions"]
+
+  - id: b6-10
+    speaker: valeria
+    batch: 6
+    t: Finalmente se levanta Mateo.
+    en: Mateo finally gets up.
+    acceptT: ["{Finalmente|Por fin|Al fin} se levanta Mateo.", "{Finalmente|Por fin|Al fin} Mateo se levanta.", "Mateo {finalmente|por fin|al fin} se levanta.", "Mateo se levanta {finalmente|por fin|al fin}."]
+    acceptEn: ["Mateo finally gets up.", "{Finally|At last} Mateo gets up."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+
+  - id: b6-11
+    speaker: sofi
+    batch: 6
+    t: Mi mamá lee un rato antes de dormir.
+    en: My mom reads for a while before sleeping.
+    acceptEn: ["My $MOM reads {for a while|for a bit|a while|a bit|for a little while} before {sleeping|going to sleep|going to bed|bed|bedtime}."]
+    grammar: ["es:g:time-expressions"]
+    minLevel: 1
+
+  - id: b6-12
+    speaker: mateo
+    batch: 6
+    t: Los fines de semana me divierto con mis amigos.
+    en: On weekends I have fun with my friends.
+    acceptT: ["Los fines de semana (yo) me divierto con mis amigos.", "(Yo) me divierto con mis amigos los fines de semana."]
+    acceptEn: ["$WEEKEND I have fun with my friends.", "I have fun with my friends $WEEKEND."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+    minLevel: 1
+
+  - id: b6-13
+    speaker: valeria
+    batch: 6
+    t: A las cuatro de la madrugada todos duermen.
+    en: At four in the morning everyone is asleep.
+    acceptT: ["A las cuatro de la madrugada todos duermen.", "Todos duermen a las cuatro de la madrugada."]
+    acceptEn: ["At {four|4|4:00} in the morning{,|} {everyone|everybody} is {asleep|sleeping}.", "At {4 am|4 a.m.} {everyone|everybody} is {asleep|sleeping}.", "{Everyone|Everybody} is {asleep|sleeping} at {four|4} in the morning."]
+    grammar: ["es:g:time-expressions"]
+    minLevel: 1
+
+  - id: b6-14
+    speaker: sofi
+    batch: 6
+    t: Normalmente nos sentamos juntos para cenar.
+    en: We normally sit together for dinner.
+    acceptT: ["Normalmente nos sentamos juntos para cenar.", "(Nosotros) normalmente nos sentamos juntos para cenar."]
+    acceptEn: ["We {normally|usually} sit (down) together {for dinner|to have dinner|to eat dinner|for supper}.", "{Normally|Usually} we sit (down) together {for dinner|to have dinner|for supper}."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+
+  - id: b6-15
+    speaker: sofi
+    batch: 6
+    t: Pasado mañana es sábado.
+    en: The day after tomorrow is Saturday.
+    acceptEn: ["The day after tomorrow is Saturday.", "It is Saturday the day after tomorrow."]
+    grammar: ["es:g:time-expressions"]
+
+  - id: b6-16
+    speaker: mateo
+    batch: 6
+    t: Finalmente es fin de semana.
+    en: It's finally the weekend.
+    acceptT: ["Finalmente es fin de semana.", "Por fin es fin de semana.", "¡Por fin es fin de semana!"]
+    acceptEn: ["It is finally (the) weekend.", "{Finally|At last}{,|} it is (the) weekend."]
+    grammar: ["es:g:time-expressions"]
+
+  - id: b6-17
+    speaker: valeria
+    batch: 6
+    t: Me quedo un rato más.
+    en: I'll stay a little longer.
+    acceptT: ["(Yo) me quedo un rato más."]
+    acceptEn: ["I {will stay|am staying|stay} a {little|bit} {longer|more}.", "I {will stay|am staying|stay} (for) a (little) while {longer|more}."]
+    grammar: ["es:g:reflexive-meaning", "es:g:time-expressions"]
+    lemmas: [quedarse]
+
+  - id: b6-18
+    speaker: sofi
+    batch: 6
+    t: Finalmente me acuesto.
+    en: Finally I go to bed.
+    acceptT: ["Finalmente me acuesto.", "Por fin me acuesto.", "Me acuesto finalmente."]
+    acceptEn: ["{Finally|At last}{,|} I go to bed.", "I finally go to bed."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-verbs"]
+
+  - id: b6-19
+    speaker: sofi
+    batch: 6
+    t: Mateo se duerme a la una de la madrugada.
+    en: Mateo falls asleep at one in the morning.
+    acceptT: ["Mateo se duerme a la una de la madrugada."]
+    acceptEn: ["Mateo falls asleep at {one|1|1:00} in the morning.", "Mateo falls asleep at {1 am|1 a.m.|one am}."]
+    grammar: ["es:g:time-expressions", "es:g:reflexive-meaning"]
+    lemmas: [dormirse]
+
+drills:
+  - { id: c1, type: chat, batch: 1, speaker: valeria, prompt: "¿A qué hora te levantas?", promptEn: "What time do you get up?", options: ["Me levanto a las seis.", "Te levantas a las seis.", "Se levanta a las seis."], answer: 0, explain: "She asks about you (te levantas); you answer with me levanto.", grammar: ["es:g:reflexive-verbs"] }
+  - { id: c2, type: chat, batch: 2, speaker: sofi, prompt: "¿Te lavas la cara?", promptEn: "Are you washing your face?", options: ["Sí, me lavo la cara.", "Sí, te lavo la cara.", "Sí, me lavo mi cara."], answer: 0, explain: "Answer with me, and use la with body parts, not mi.", grammar: ["es:g:reflexive-verbs"] }
+  - { id: c3, type: chat, batch: 3, speaker: valeria, prompt: "¿Te quedas a comer?", promptEn: "Are you staying for lunch?", options: ["No, ya me voy.", "No, ya te vas.", "No, ya se va."], answer: 0, explain: "You're the one leaving: me voy.", grammar: ["es:g:reflexive-meaning"] }
+  - { id: c4, type: chat, batch: 4, speaker: mateo, prompt: "¿Te diviertes?", promptEn: "Are you having fun?", options: ["¡Sí, me divierto mucho!", "¡Sí, te diviertes mucho!", "¡Sí, me divertimos mucho!"], answer: 0, explain: "Yo form: me divierto (e→ie).", grammar: ["es:g:reflexive-verbs"] }
+  - { id: c5, type: chat, batch: 5, speaker: sofi, prompt: "¿Te acuerdas de mí?", promptEn: "Do you remember me?", options: ["¡Claro que me acuerdo!", "¡Claro que te acuerdas!", "¡Claro que se acuerda!"], answer: 0, explain: "Yo form: me acuerdo.", grammar: ["es:g:reflexive-meaning"], lemmas: [acordarse] }
+  - { id: c6, type: chat, batch: 6, speaker: valeria, prompt: "¿Qué haces el fin de semana?", promptEn: "What do you do on the weekend?", options: ["Normalmente me levanto tarde.", "Normalmente te levantas tarde.", "Normalmente se levantan tarde."], answer: 0, explain: "You're talking about yourself: me levanto.", grammar: ["es:g:time-expressions"] }
+
+  - { id: f1, type: form, batch: 1, sentence: "Yo me ___ a las seis.", en: "I wake up at six.", answer: despierto, wrong: [desperto, despierta], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f2, type: form, batch: 1, sentence: "Mateo no se ___.", en: "Mateo doesn't get up.", answer: levanta, wrong: [levanto, levantan], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f3, type: form, batch: 1, sentence: "___ levanto temprano.", en: "I get up early.", answer: Me, wrong: [Te, Se], accept: [me], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f4, type: form, batch: 2, sentence: "Nosotros nos ___ rápido.", en: "We get dressed quickly.", answer: vestimos, wrong: [vistimos, visten], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f5, type: form, batch: 2, sentence: "Yo me ___ la cara.", en: "I wash my face.", answer: lavo, wrong: [lava, lavas], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f6, type: form, batch: 3, sentence: "¿Tú te ___ en casa hoy?", en: "Are you staying home today?", answer: quedas, wrong: [queda, quedo], grammar: ["es:g:reflexive-meaning"], lemmas: [quedarse] }
+  - { id: f7, type: form, batch: 3, sentence: "Mateo no ___ quiere ir.", en: "Mateo doesn't want to leave.", answer: se, wrong: [me, te], grammar: ["es:g:reflexive-meaning"], lemmas: [irse] }
+  - { id: f8, type: form, batch: 4, sentence: "Yo me ___ a las nueve.", en: "I go to bed at nine.", answer: acuesto, wrong: [acosto, acuesta], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f9, type: form, batch: 4, sentence: "Ellos se ___ mucho.", en: "They have a lot of fun.", answer: divierten, wrong: [diverten, divertimos], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f10, type: form, batch: 5, sentence: "Nosotros nos ___ a la mesa.", en: "We sit down at the table.", answer: sentamos, wrong: [sientamos, sientan], grammar: ["es:g:reflexive-verbs"] }
+  - { id: f11, type: form, batch: 5, sentence: "¿Tú te ___ de mí?", en: "Do you remember me?", answer: acuerdas, wrong: [acordas, acuerdo], grammar: ["es:g:reflexive-meaning"] }
+
+  - { id: t1, type: transform, batch: 1, minLevel: 1, instruction: "Rewrite with yo.", from: "Mateo se levanta tarde.", to: ["(Yo) me levanto tarde."], grammar: ["es:g:reflexive-verbs"] }
+  - { id: t2, type: transform, batch: 2, minLevel: 1, instruction: "Rewrite with nosotros.", from: "Me visto rápido.", to: ["(Nosotros) nos vestimos rápido."], grammar: ["es:g:reflexive-verbs"] }
+  - { id: t3, type: transform, batch: 3, minLevel: 2, instruction: "Move the pronoun to the end of the infinitive.", from: "Mateo no se quiere ir.", to: ["Mateo no quiere irse."], grammar: ["es:g:reflexive-meaning"], lemmas: [irse] }
+  - { id: t4, type: transform, batch: 4, minLevel: 1, instruction: "Rewrite with tú.", from: "Me acuesto a las nueve.", to: ["(Tú) te acuestas a las nueve."], grammar: ["es:g:reflexive-verbs"] }
+  - { id: t5, type: transform, batch: 4, minLevel: 2, instruction: "Rewrite with yo.", from: "Sofi se divierte en el parque.", to: ["(Yo) me divierto en el parque."], grammar: ["es:g:reflexive-verbs"] }
+  - { id: t6, type: transform, batch: 5, minLevel: 2, instruction: "Rewrite with ellos.", from: "Me acuerdo de todo.", to: ["(Ellos) se acuerdan de todo."], grammar: ["es:g:reflexive-meaning"], lemmas: [acordarse] }
+
+  - { id: e1, type: spot-error, batch: 1, minLevel: 1, sentence: "Yo *se* levanto a las seis.", fix: "Yo me levanto a las seis.", explain: "With yo, the pronoun is me.", grammar: ["es:g:reflexive-verbs"] }
+  - { id: e2, type: spot-error, batch: 2, minLevel: 1, sentence: "Me lavo *mi* cara.", fix: "Me lavo la cara.", explain: "With body parts, use the article: la cara.", grammar: ["es:g:reflexive-verbs"] }
+  - { id: e3, type: spot-error, batch: 3, minLevel: 2, sentence: "Mateo no *me* quiere ir.", fix: "Mateo no se quiere ir.", explain: "Mateo is él, so the pronoun is se.", grammar: ["es:g:reflexive-meaning"], lemmas: [irse] }
+  - { id: e4, type: spot-error, batch: 4, minLevel: 1, sentence: "Me *acosto* a las nueve.", fix: "Me acuesto a las nueve.", explain: "Acostarse is o→ue: me acuesto.", grammar: ["es:g:reflexive-verbs"] }
+  - { id: e5, type: spot-error, batch: 5, minLevel: 1, sentence: "Nosotros nos *sientamos* a la mesa.", fix: "Nosotros nos sentamos a la mesa.", explain: "Nosotros keeps the e: sentamos.", grammar: ["es:g:reflexive-verbs"] }
+
+  - { id: m1, type: minimal-pair, batch: 1, say: "se levantan", options: ["se levanta", "se levantan"], answer: 1 }
+  - { id: m2, type: minimal-pair, batch: 2, say: "me visto", options: ["me visto", "se viste"], answer: 0 }
+  - { id: m3, type: minimal-pair, batch: 4, say: "te acuestas", options: ["te acuestas", "se acuesta"], answer: 0 }
+  - { id: m4, type: minimal-pair, batch: 5, say: "se enoja", options: ["se enoja", "se enojan"], answer: 0 }
+
+  - { id: r1, type: register, batch: 3, instruction: "Your 16-year-old cousin is dawdling. What do you say?", options: ["¡Apúrate!", "¿Se apura usted, por favor?", "Le agradezco mucho."], answer: 0, explain: "With family your own age, use tú: ¡apúrate! Usted would sound sarcastic here." }
+  - { id: r2, type: register, batch: 5, instruction: "Doña Chela is worried about the rent. How do you reassure her politely?", options: ["No se preocupe.", "No te preocupes, ¿eh?", "¡Qué flojera!"], answer: 0, explain: "With usted, it's no se preocupe." }

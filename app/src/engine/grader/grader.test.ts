@@ -45,6 +45,32 @@ describe('normalize', () => {
     expect(normalizeForCompare('I have two cats', 'en')).toBe(normalizeForCompare('I have 2 cats', 'en'));
     expect(normalizeForCompare("I can't", 'en')).toBe(normalizeForCompare('I can not', 'en'));
   });
+  it('folds Spanish number words to digits but keeps articles', () => {
+    expect(normalizeForCompare('Me levanto a las seis', 'es')).toBe('me levanto a las 6');
+    expect(normalizeForCompare('Tengo treinta y cinco años', 'es')).toBe('tengo 35 años');
+    expect(normalizeForCompare('veintidós', 'es')).toBe('22');
+    expect(normalizeForCompare('cuarenta y una mesas', 'es')).toBe('41 mesas');
+    expect(normalizeForCompare('dos y tres', 'es')).toBe('2 y 3');
+    expect(normalizeForCompare('una toalla', 'es')).not.toBe(normalizeForCompare('un toalla', 'es'));
+  });
+  it('folds French number words, including 70–99 and Belgian forms', () => {
+    const n = (s: string) => normalizeForCompare(s, 'fr');
+    expect(n('dix-sept')).toBe('17');
+    expect(n('vingt et un')).toBe('21');
+    expect(n('soixante-dix')).toBe('70');
+    expect(n('soixante et onze')).toBe('71');
+    expect(n('soixante-douze')).toBe('72');
+    expect(n('soixante-dix-neuf')).toBe('79');
+    expect(n('quatre-vingts')).toBe('80');
+    expect(n('quatre-vingt-un')).toBe('81');
+    expect(n('quatre-vingt-dix')).toBe('90');
+    expect(n('quatre-vingt-onze')).toBe('91');
+    expect(n('quatre-vingt-dix-sept')).toBe('97');
+    expect(n('septante-deux')).toBe('72');
+    expect(n('nonante et un')).toBe('91');
+    expect(n('quatre chats')).toBe('4 chats');
+    expect(n('un chat')).not.toBe(n('une chat'));
+  });
 });
 
 describe('osaDistance', () => {
@@ -99,6 +125,31 @@ describe('grade (Spanish)', () => {
   });
 });
 
+describe('grade (digits)', () => {
+  it('accepts digits for number words in Spanish answers', () => {
+    const a = compileAnswers(['Me despierto a las seis.'], 'es');
+    expect(grade('me despierto a las 6', a, { lang: 'es' }).verdict).toBe('correct');
+  });
+});
+
+describe('grade (Spanish diacritic tildes)', () => {
+  const ctx: GraderContext = { lang: 'es', realWords: new Set(['que', 'qué', 'esta', 'está', 'el', 'él', 'hablo', 'habló', 'levantes', 'levantas']) };
+  it('nudges a missing diacritic tilde instead of failing it', () => {
+    expect(grade('a que hora te levantas', compileAnswers(['¿A qué hora te levantas?'], 'es'), ctx).verdict).toBe('accent');
+    expect(grade('el es mi hermano', compileAnswers(['Él es mi hermano.'], 'es'), ctx).verdict).toBe('accent');
+  });
+  it('still fails accents that change the word', () => {
+    expect(grade('la casa esta aqui', compileAnswers(['La casa está aquí.'], 'es'), ctx).verdict).toBe('wrong');
+    expect(grade('ayer hablo con ella', compileAnswers(['Ayer habló con ella.'], 'es'), ctx).verdict).toBe('wrong');
+  });
+  it('does not call a real word a typo', () => {
+    expect(grade('a qué hora te levantes', compileAnswers(['¿A qué hora te levantas?'], 'es'), ctx).verdict).toBe('wrong');
+  });
+  it('fails diacritic slips too when strict accents is on', () => {
+    expect(grade('a que hora te levantas', compileAnswers(['¿A qué hora te levantas?'], 'es'), { ...ctx, strictAccents: true }).verdict).toBe('wrong');
+  });
+});
+
 describe('grade (French)', () => {
   it('rejects a/à and ou/où confusions', () => {
     const a = compileAnswers(['Il va à Lyon.'], 'fr');
@@ -129,5 +180,9 @@ describe('grade (English)', () => {
   it('forgives English typos on long words', () => {
     const a = compileAnswers(['The restaurant is closed.'], 'en');
     expect(grade('the restuarant is closed', a, en).verdict).toBe('typo');
+  });
+  it('ignores accents and tildes on names in English answers', () => {
+    const a = compileAnswers(['Doña Chela makes café.'], 'en');
+    expect(grade('Dona Chela makes cafe', a, en).verdict).toBe('correct');
   });
 });

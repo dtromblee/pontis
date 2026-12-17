@@ -54,12 +54,23 @@ export function compileAnswers(patterns: string[], lang: GradeLang, cap = 4000):
 
 type Op = { kind: 'eq' | 'accent' | 'typo' | 'sub' | 'ins' | 'del'; e?: string; g?: string };
 
+// Spanish "tilde diacrítica": the accent tells apart two words that sound the same (qué/que, él/el).
+// Leaving it off is a spelling slip, so it gets the accent nudge, not a fail. Accents that move the
+// stress (está/esta, habló/hablo, papá/papa) make a different word and stay errors.
+const ES_DIACRITIC = new Set([
+  'él', 'tú', 'mí', 'té', 'sé', 'dé', 'sí', 'más', 'qué', 'cómo', 'dónde', 'cuándo', 'quién', 'quiénes',
+  'cuál', 'cuáles', 'cuánto', 'cuánta', 'cuántos', 'cuántas', 'adónde', 'sólo', 'aún',
+  'éste', 'ésta', 'éstos', 'éstas', 'ése', 'ésa', 'ésos', 'ésas', 'aquél', 'aquélla', 'aquéllos', 'aquéllas'
+]);
+
 function tokenRelation(expected: string, got: string, ctx: GraderContext): 'eq' | 'accent' | 'typo' | 'sub' {
   if (expected === got) return 'eq';
   const isReal = (w: string) => ctx.realWords?.has(w) ?? false;
   if (stripAccents(expected) === stripAccents(got)) {
+    if (ctx.strictAccents) return 'sub';
+    if (ctx.lang === 'es' && (ES_DIACRITIC.has(expected) || ES_DIACRITIC.has(got))) return 'accent';
     // a different real word that only differs by accents (esta/está, hablo/habló, a/à) is an error
-    if (ctx.strictAccents || isReal(got)) return 'sub';
+    if (isReal(got)) return 'sub';
     return 'accent';
   }
   const len = expected.length;
