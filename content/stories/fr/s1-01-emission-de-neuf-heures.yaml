@@ -1,0 +1,70 @@
+# Story 1 (unlocks after La routine). Margaux narrates; Chloé is up at six, Théo at eleven.
+id: fr-s1-st01
+lang: fr
+title: L'émission de neuf heures
+titleEn: The Nine O'Clock Show
+section: s1
+unlockAfter: fr-s1u02
+cefr: A2
+characters: [margaux, chloe, theo]
+steps:
+  - line: { speaker: margaux, t: "Dans notre immeuble, Chloé se lève toujours à six heures.", en: "In our building, Chloé always gets up at six." }
+  - line: { speaker: margaux, t: "Elle se douche, elle s'habille et elle boit un café.", en: "She showers, gets dressed and drinks a coffee." }
+  - line: { speaker: margaux, t: "Théo, lui, se lève à onze heures. Le dimanche, à midi.", en: "Théo gets up at eleven. On Sundays, at noon." }
+  - line: { speaker: margaux, t: "Mais aujourd'hui, Théo a une émission spéciale à la radio, à neuf heures.", en: "But today Théo has a special show on the radio, at nine.", hints: { "spéciale": "special" } }
+  - challenge:
+      kind: mcq
+      prompt: "What's different about today?"
+      options: ["Théo has a show at nine.", "Chloé is going back to Montréal.", "The bookshop is closed."]
+      answer: 0
+  - line: { speaker: margaux, t: "Il est huit heures. Le réveil de Théo ne sonne pas.", en: "It's eight o'clock. Théo's alarm doesn't go off." }
+  - line: { speaker: chloe, t: "Bon matin, Théo ! Tu es debout ?", en: "Good morning, Théo! Are you up?", hints: { "Bon matin": "good morning (Québec)" } }
+  - line: { speaker: theo, t: "Mmm… Quelle heure il est ?", en: "Mmm… What time is it?", hints: { "Mmm": "mmm" } }
+  - line: { speaker: chloe, t: "Il est huit heures ! Ton émission commence dans une heure !", en: "It's eight! Your show starts in an hour!" }
+  - line: { speaker: theo, t: "Quoi ? Mon réveil… Je ne comprends pas !", en: "What? My alarm… I don't understand!" }
+  - line: { speaker: chloe, t: "Ton réveil n'est pas branché, Théo.", en: "Your alarm clock isn't plugged in, Théo.", hints: { "branché": "plugged in" }, lemmas: [brancher] }
+  - challenge:
+      kind: mcq
+      prompt: "Why didn't Théo's alarm go off?"
+      options: ["It's broken.", "It isn't plugged in.", "Chloé switched it off."]
+      answer: 1
+  - challenge:
+      kind: what-next
+      prompt: "What does Théo do now?"
+      options: ["He goes back to sleep.", "He gets ready at top speed.", "He calls the radio to cancel."]
+      answer: 1
+  - line: { speaker: margaux, t: "Théo se lève, se douche en deux minutes et se brosse les dents.", en: "Théo gets up, showers in two minutes and brushes his teeth.", hints: { "dents": "teeth" }, lemmas: [brosser] }
+  - line: { speaker: theo, t: "Mon pull ! Où est mon pull ?", en: "My sweater! Where's my sweater?" }
+  - line: { speaker: chloe, t: "Sur la chaise. Dépêche-toi ! Le funiculaire part dans dix minutes !", en: "On the chair. Hurry up! The funicular leaves in ten minutes!", hints: { "chaise": "chair" } }
+  - line: { speaker: theo, t: "Et mon petit déjeuner ?", en: "And my breakfast?" }
+  - line: { speaker: chloe, t: "Voilà, une tartine. Tu manges dans le funiculaire.", en: "Here, a slice of bread with jam. You can eat on the funicular." }
+  - challenge:
+      kind: tap-heard
+      line: 12
+      words: ["part", "dix"]
+      distractors: ["pars", "six", "deux"]
+  - line: { speaker: margaux, t: "À neuf heures moins deux, Théo arrive à la radio.", en: "At two minutes to nine, Théo arrives at the radio station." }
+  - line: { speaker: theo, t: "Bonjour Lyon ! Ici Théo, sur Radio Les Pentes. Il est neuf heures !", en: "Good morning, Lyon! This is Théo on Radio Les Pentes. It's nine o'clock!", hints: { "Pentes": "(the station's name: 'The Slopes')" } }
+  - line: { speaker: margaux, t: "L'émission est super. Mais à dix heures, où est Chloé ?", en: "The show is great. But at ten, where's Chloé?" }
+  - challenge:
+      kind: what-next
+      prompt: "Where do you think Chloé is?"
+      options: ["Asleep on the sofa at the station.", "On the funicular home.", "At the bookshop with Hélène."]
+      answer: 0
+  - line: { speaker: theo, t: "Chut… Regardez. Chloé dort sur le canapé.", en: "Shh… Look. Chloé is asleep on the sofa.", hints: { "Chut": "shh", "canapé": "sofa" } }
+  - line: { speaker: chloe, t: "Mmm… Encore cinq minutes…", en: "Mmm… Five more minutes…", hints: { "Mmm": "mmm" } }
+  - line: { speaker: theo, t: "Tu vois ? C'est pour ça que je me lève à onze heures !", en: "See? That's why I get up at eleven!" }
+  - challenge:
+      kind: mcq
+      prompt: "Who is sleepy at the end of the story?"
+      options: ["Théo", "Chloé", "Margaux"]
+      answer: 1
+      explain: "Chloé got up at six. By ten, it's her turn to ask for «encore cinq minutes»."
+  - challenge:
+      kind: match
+      pairs:
+        - ["le réveil", "alarm clock"]
+        - ["debout", "up (out of bed)"]
+        - ["le pull", "sweater"]
+        - ["une tartine", "slice of bread with butter or jam"]
+        - ["Dépêche-toi !", "Hurry up!"]

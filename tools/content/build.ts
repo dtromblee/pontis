@@ -545,7 +545,7 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
       if ('line' in st) {
         const l = st.line;
         if (!speakers.has(l.speaker)) err(`${w}: unknown speaker ${l.speaker}`);
-        const { tokens, kcs } = tagTokens(l.t, { skillId: '__story__', prereq, prefer: [], hints: l.hints, where: `${w} line ${lineIdx}`, batch: 99, warnUnknown: true });
+        const { tokens, kcs } = tagTokens(l.t, { skillId: '__story__', prereq, prefer: l.lemmas, hints: l.hints, where: `${w} line ${lineIdx}`, batch: 99, warnUnknown: true });
         // stories may stretch a little, but every unknown word needs a hint
         for (const k of kcs) {
           if (!allowed(k, '__story__', 99, prereq)) {
@@ -558,6 +558,21 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
       }
       const c = st.challenge;
       if ((c.kind === 'mcq' || c.kind === 'what-next') && c.answer >= c.options.length) err(`${w}: challenge answer out of range`);
+      if (c.kind === 'tap-heard') {
+        const target = story.steps.filter((x) => 'line' in x)[c.line];
+        if (!target || !('line' in target)) err(`${w}: tap-heard points at line ${c.line}, which does not exist`);
+        else if (c.line >= lineIdx) err(`${w}: tap-heard replays line ${c.line} before the learner has heard it`);
+        else {
+          const toks = target.line.t.toLocaleLowerCase(lang).split(/[^\p{L}\p{N}'’-]+/u).filter(Boolean);
+          let at = -1;
+          for (const word of c.words) {
+            const i = toks.indexOf(word.toLocaleLowerCase(lang), at + 1);
+            if (i < 0) { err(`${w}: tap-heard word "${word}" is not in line ${c.line} (in order): "${target.line.t}"`); break; }
+            at = i;
+          }
+          for (const d of c.distractors) if (toks.includes(d.toLocaleLowerCase(lang))) err(`${w}: tap-heard distractor "${d}" occurs in the line itself`);
+        }
+      }
       return { challenge: c };
     });
     stories.push({ ...story, compiled: { ...story, steps } });

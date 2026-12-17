@@ -2581,5 +2581,138 @@
   "voice": "es-US:unassigned",
   "pitch": 0,
   "locale": "es-US"
+ },
+ {
+  "id": "635ca23aef784ec9",
+  "text": "Son las seis y media. En mi casa, todos se levantan temprano.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "9e1930e82865f2c0",
+  "text": "Mi mamá se baña. Valeria hace café. Yo me visto y me peino.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "2da2c2499412b439",
+  "text": "Y Mateo… Mateo duerme.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "062ae383914dad78",
+  "text": "Suena el despertador. Una vez. Dos veces. Tres veces.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "81a0821c39be32ee",
+  "text": "Mateo, son las siete menos cuarto. ¡Levántate!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "bfb7fba1a1406ef4",
+  "text": "No puedo. Tengo mucho sueño.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "366d65853540e37f",
+  "text": "El pesero no espera, ¿eh?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "6b97a3bda213e335",
+  "text": "Qué flojera… Prefiero dormir.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "b6a833bdbace03b9",
+  "text": "Valeria, tengo una idea.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "d2a6ed2e378727cd",
+  "text": "¡Mateo! ¡Mi mamá hace chilaquiles!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "65a1674e0581ee57",
+  "text": "En un segundo, Mateo se levanta, se lava la cara y se pone el uniforme.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "13a10ee48773a251",
+  "text": "¡Buenos días a todos! ¿Dónde están los chilaquiles?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "02f173d20da2873f",
+  "text": "¿Chilaquiles? No hay chilaquiles. Hay frijoles y tortillas.",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "65f975dc2706979e",
+  "text": "¡Sofi! ¡No es justo!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "7e538d3780a97f52",
+  "text": "Ya son las siete. ¡Apúrate, Mateo! ¡El pesero!",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "757b5394657d8641",
+  "text": "Mateo come rápido, se pone la chamarra y toma su mochila.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
+ },
+ {
+  "id": "afa05759a6241d87",
+  "text": "¡Ya me voy! ¡Adiós!",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "16618f083338608a",
+  "text": "Mateo… ¿y los zapatos?",
+  "voice": "es-US:unassigned",
+  "pitch": 0,
+  "locale": "es-US"
+ },
+ {
+  "id": "e29c4920367bfb33",
+  "text": "Todos los días es igual. Mañana, el despertador soy yo.",
+  "voice": "es-US:unassigned",
+  "pitch": 4,
+  "locale": "es-US"
  }
 ]

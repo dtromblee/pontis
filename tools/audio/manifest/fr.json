@@ -2525,5 +2525,152 @@
   "voice": "fr-FR:unassigned",
   "pitch": 0,
   "locale": "fr-FR"
+ },
+ {
+  "id": "bdc2485c3754fd94",
+  "text": "Dans notre immeuble, Chloé se lève toujours à six heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e6914fa7729003f4",
+  "text": "Elle se douche, elle s'habille et elle boit un café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0183253af2cdc149",
+  "text": "Théo, lui, se lève à onze heures. Le dimanche, à midi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "cb047ac69e755c6e",
+  "text": "Mais aujourd'hui, Théo a une émission spéciale à la radio, à neuf heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "62177d1832190177",
+  "text": "Il est huit heures. Le réveil de Théo ne sonne pas.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "324dfd9a7fa7c4a0",
+  "text": "Bon matin, Théo ! Tu es debout ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "d96bc845eb5ab5d9",
+  "text": "Mmm… Quelle heure il est ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "34564d9c7ddeff2b",
+  "text": "Il est huit heures ! Ton émission commence dans une heure !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "02dd3c7efeb724c2",
+  "text": "Quoi ? Mon réveil… Je ne comprends pas !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a64f33a08bc1adfe",
+  "text": "Ton réveil n'est pas branché, Théo.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "609c26369373ec03",
+  "text": "Théo se lève, se douche en deux minutes et se brosse les dents.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3ce2f9e35abd49cd",
+  "text": "Mon pull ! Où est mon pull ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "258fa90d338cf2d8",
+  "text": "Sur la chaise. Dépêche-toi ! Le funiculaire part dans dix minutes !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "4b00535cba047a29",
+  "text": "Et mon petit déjeuner ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "20ae8bfbeb70401e",
+  "text": "Voilà, une tartine. Tu manges dans le funiculaire.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "9db0ed54d0fc6a29",
+  "text": "À neuf heures moins deux, Théo arrive à la radio.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e7963cede87aaed7",
+  "text": "Bonjour Lyon ! Ici Théo, sur Radio Les Pentes. Il est neuf heures !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "300c3a140b580ada",
+  "text": "L'émission est super. Mais à dix heures, où est Chloé ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0f494d970ab7a99a",
+  "text": "Chut… Regardez. Chloé dort sur le canapé.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "625e19e87921c4d2",
+  "text": "Mmm… Encore cinq minutes…",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "28fcef6b9a0e03ed",
+  "text": "Tu vois ? C'est pour ça que je me lève à onze heures !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
  }
 ]

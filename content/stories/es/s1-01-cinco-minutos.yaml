@@ -1,0 +1,69 @@
+# Story 1 (unlocks after La rutina). Sofi narrates; Mateo will not get up.
+id: es-s1-st01
+lang: es
+title: Cinco minutos más
+titleEn: Five More Minutes
+section: s1
+unlockAfter: es-s1u02
+cefr: A2
+characters: [sofi, mateo, valeria]
+steps:
+  - line: { speaker: sofi, t: "Son las seis y media. En mi casa, todos se levantan temprano.", en: "It's six thirty. In my house, everyone gets up early.", lemmas: [levantarse] }
+  - line: { speaker: sofi, t: "Mi mamá se baña. Valeria hace café. Yo me visto y me peino.", en: "My mom showers. Valeria makes coffee. I get dressed and comb my hair.", lemmas: [vestirse] }
+  - line: { speaker: sofi, t: "Y Mateo… Mateo duerme.", en: "And Mateo… Mateo sleeps." }
+  - line: { speaker: sofi, t: "Suena el despertador. Una vez. Dos veces. Tres veces.", en: "The alarm goes off. Once. Twice. Three times." }
+  - line: { speaker: mateo, t: "¡Cinco minutos más!", en: "Five more minutes!" }
+  - challenge:
+      kind: mcq
+      prompt: "Who is still in bed?"
+      options: ["Sofi", "Mateo", "Valeria"]
+      answer: 1
+  - line: { speaker: valeria, t: "Mateo, son las siete menos cuarto. ¡Levántate!", en: "Mateo, it's a quarter to seven. Get up!", hints: { "Levántate": "get up! (command)" } }
+  - line: { speaker: mateo, t: "No puedo. Tengo mucho sueño.", en: "I can't. I'm really sleepy.", hints: { "sueño": "sleepiness (tener sueño: to be sleepy)" } }
+  - line: { speaker: valeria, t: "El pesero no espera, ¿eh?", en: "The minibus doesn't wait, you know.", hints: { "eh": "you know, eh" } }
+  - line: { speaker: mateo, t: "Qué flojera… Prefiero dormir.", en: "Ugh, I can't be bothered… I'd rather sleep." }
+  - challenge:
+      kind: tap-heard
+      line: 6
+      words: ["puedo", "sueño"]
+      distractors: ["puede", "sueno", "quiero"]
+  - challenge:
+      kind: what-next
+      prompt: "Valeria gives up and goes back to the kitchen. What does Sofi do?"
+      options: ["She goes back to bed too.", "She has an idea.", "She calls her mom at work."]
+      answer: 1
+  - line: { speaker: sofi, t: "Valeria, tengo una idea.", en: "Valeria, I have an idea." }
+  - line: { speaker: sofi, t: "¡Mateo! ¡Mi mamá hace chilaquiles!", en: "Mateo! Mom's making chilaquiles!", hints: { "chilaquiles": "chilaquiles (fried tortilla pieces in salsa)" } }
+  - line: { speaker: sofi, t: "En un segundo, Mateo se levanta, se lava la cara y se pone el uniforme.", en: "In one second, Mateo gets up, washes his face and puts on his uniform.", lemmas: [levantarse, lavarse] }
+  - line: { speaker: mateo, t: "¡Buenos días a todos! ¿Dónde están los chilaquiles?", en: "Good morning, everyone! Where are the chilaquiles?", hints: { "chilaquiles": "chilaquiles" } }
+  - challenge:
+      kind: mcq
+      prompt: "How does Sofi get Mateo out of bed?"
+      options: ["She puts the alarm clock next to his ear.", "She says their mom is making chilaquiles.", "She takes away his pillow."]
+      answer: 1
+      explain: "«¡Mi mamá hace chilaquiles!» Mateo's stomach wakes up before he does."
+  - line: { speaker: valeria, t: "¿Chilaquiles? No hay chilaquiles. Hay frijoles y tortillas.", en: "Chilaquiles? There are no chilaquiles. There are beans and tortillas.", hints: { "chilaquiles": "chilaquiles" } }
+  - line: { speaker: mateo, t: "¡Sofi! ¡No es justo!", en: "Sofi! That's not fair!", hints: { "justo": "fair" } }
+  - line: { speaker: sofi, t: "Ya son las siete. ¡Apúrate, Mateo! ¡El pesero!", en: "It's already seven. Hurry up, Mateo! The minibus!" }
+  - challenge:
+      kind: mcq
+      prompt: "Why does Mateo say «¡No es justo!»?"
+      options: ["There are no chilaquiles.", "The minibus has left.", "Sofi took his backpack."]
+      answer: 0
+  - line: { speaker: sofi, t: "Mateo come rápido, se pone la chamarra y toma su mochila.", en: "Mateo eats fast, puts on his jacket and grabs his backpack." }
+  - line: { speaker: mateo, t: "¡Ya me voy! ¡Adiós!", en: "I'm off! Bye!" }
+  - line: { speaker: valeria, t: "Mateo… ¿y los zapatos?", en: "Mateo… and your shoes?", hints: { "zapatos": "shoes" } }
+  - challenge:
+      kind: what-next
+      prompt: "What is Mateo wearing on his feet?"
+      options: ["His school shoes.", "Socks, probably.", "Valeria's shoes."]
+      answer: 1
+  - line: { speaker: sofi, t: "Todos los días es igual. Mañana, el despertador soy yo.", en: "Every day it's the same. Tomorrow, I'm the alarm clock.", hints: { "igual": "the same" } }
+  - challenge:
+      kind: match
+      pairs:
+        - ["el despertador", "alarm clock"]
+        - ["la mochila", "backpack"]
+        - ["la chamarra", "jacket"]
+        - ["el pesero", "minibus"]
+        - ["qué flojera", "ugh, can't be bothered"]

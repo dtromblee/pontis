@@ -296,7 +296,9 @@ export const StoryLine = z.object({
   speaker: z.string(),
   t: z.string(),
   en: z.string(),
-  hints: z.record(z.string(), z.string()).default({})
+  hints: z.record(z.string(), z.string()).default({}),
+  /** lemma ids to prefer when a form is ambiguous (as on items) */
+  lemmas: z.array(z.string()).default([])
 });
 
 export const StoryChallenge = z.discriminatedUnion('kind', [
