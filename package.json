@@ -1,0 +1,44 @@
+{
+  "name": "pontis",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Spanish and French course from mid-beginner to advanced intermediate, built on what tree-era Duolingo did well.",
+  "scripts": {
+    "dev": "vite --config app/vite.config.ts",
+    "build": "pnpm content:build && vite build --config app/vite.config.ts",
+    "preview": "vite preview --config app/vite.config.ts",
+    "test": "vitest run --config app/vite.config.ts",
+    "typecheck": "tsc -p app/tsconfig.json --noEmit && tsc -p tools/tsconfig.json --noEmit",
+    "content:check": "tsx tools/content/validate.ts",
+    "content:build": "tsx tools/content/build.ts",
+    "content:coverage": "tsx tools/content/coverage.ts",
+    "audio:generate": "tsx tools/audio/generate.ts",
+    "playtest:simulate": "tsx tools/playtest/simulate.ts",
+    "playtest:cli": "tsx tools/playtest/cli.ts",
+    "playtest:snapshot": "tsx tools/playtest/snapshot.ts",
+    "playtest:gate": "tsx tools/playtest/gate.ts"
+  },
+  "dependencies": {
+    "dexie": "^4.4.7",
+    "motion": "^15.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ts-fsrs": "^6.0.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}

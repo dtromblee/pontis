@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.venv/
+tools/nlp/.cache/
+playtests/out/
+*.log
+.DS_Store
+app/public/content/
