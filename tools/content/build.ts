@@ -12,6 +12,7 @@
  *    "also correct" options are really accepted
  *  - every taught word is recycled in several sentences
  */
+import { contextGloss } from './glosses';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -304,6 +305,10 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
 
   /* 2. tokenizer with KC tagging */
   const isWord = (w: string) => lex.forms.has(w);
+  const glossLex = {
+    isVerb: (w: string) => lex.candidates(w, lang).some((c) => lex.entries.get(c)?.pos === 'verb' && !['el', 'la', 'le', 'de'].includes(c)) &&
+      !lex.candidates(w, lang).some((c) => ['noun', 'adj', 'det', 'num'].includes(lex.entries.get(c)?.pos ?? ''))
+  };
   const tagTokens = (
     text: string, ctx: { skillId: string; prereq: Set<string>; prefer: string[]; hints: Record<string, string>; where: string; batch: number; warnUnknown: boolean }
   ): { tokens: CompiledToken[]; kcs: KcId[] } => {
@@ -382,6 +387,21 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
       tok.g = hint ?? (t ? t.word.en[0] : shortGloss(lex.entries.get(pick)?.en));
       tok.l = pick.replace(/#.*$/, '');
       if (!kcs.includes(kc)) kcs.push(kc);
+    });
+    // function words: contextual glosses instead of dictionary senses
+    tokens.forEach((tok, i) => {
+      if (tok.p || !tok.k || tok.span || covered.has(i)) return;
+      if (ctx.hints[tok.s] ?? ctx.hints[tok.s.toLowerCase()]) return;
+      const r = contextGloss(lang, tokens, i, glossLex);
+      if (!r) return;
+      tok.g = r.g;
+      if (r.l) tok.l = r.l;
+      if (r.k && lex.entries.has(r.k.split(':w:')[1]!) && tok.k !== r.k) {
+        const old = tok.k;
+        tok.k = r.k;
+        if (!tokens.some((t) => t.k === old)) { const at = kcs.indexOf(old); if (at >= 0) kcs.splice(at, 1); }
+        if (!kcs.includes(r.k)) kcs.push(r.k);
+      }
     });
     // phrase hints: "por favor": "please"
     for (const [phrase, gloss] of Object.entries(ctx.hints)) {
