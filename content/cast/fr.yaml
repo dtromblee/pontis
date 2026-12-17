@@ -24,6 +24,7 @@ arc:
     The archives reveal who drew the map and why. A live radio debate, a letter
     to the mairie, and a finale during the Fête des Lumières. Hypotheticals,
     conditionnel passé, reported speech, nuance and register.
+names: [Gnafron, Lyon, Fourvière, Croix-Rousse, Montréal, Paris, Marseille, Dakar, Bruxelles, Saône, Rhône]
 characters:
   - id: helene
     name: Hélène Garnier

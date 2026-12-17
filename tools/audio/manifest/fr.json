@@ -1,0 +1,1276 @@
+[
+ {
+  "id": "599c5238cbc35059",
+  "text": "venir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8e4d824aa85d3bfe",
+  "text": "Tu viens avec moi ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ab74c206e7699a60",
+  "text": "tenir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "081e9be1565b3f3f",
+  "text": "Je tiens la librairie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "058d7dc5d3c46346",
+  "text": "librairie",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2ae7b30e5de84878",
+  "text": "client",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0a3b7cc13756c97a",
+  "text": "caisse",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "94e2f68c0640db90",
+  "text": "ouvert",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "135b0c94c7e20692",
+  "text": "fermé",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a92a675103dfe06c",
+  "text": "horaire",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8b2bdde1e5cac952",
+  "text": "prendre",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "002cfb7f6bf873ba",
+  "text": "Je prends un café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "808c132e8eaf8e2e",
+  "text": "comprendre",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9c3242a8917280df",
+  "text": "apprendre",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ffd6f623e2226f34",
+  "text": "gâteau",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "19ce726a06a4db66",
+  "text": "tarte",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a789d9a1d5b00b40",
+  "text": "plateau",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8f40210af51ac8fd",
+  "text": "commande",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "44f4c4221344c0f7",
+  "text": "mettre",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "729b8703e3ba4806",
+  "text": "boire",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "38de9dcd57a2f0b5",
+  "text": "voir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "649bd1c77b53b939",
+  "text": "vitrine",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c7b6767d26c0f241",
+  "text": "rayon",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6d9ba46d9b44130e",
+  "text": "bouteille",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ceaca858ed70bd24",
+  "text": "serveur",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "89bd4f585c8f4ac2",
+  "text": "pouvoir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d825b42c743ef2de",
+  "text": "vouloir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "fe7ec628f40efabf",
+  "text": "devoir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "913c49135953f97f",
+  "text": "radio",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "57f410f66869f694",
+  "text": "émission",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f3ffb0b93dafb0a2",
+  "text": "micro",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7a9f5dc8711a4a7e",
+  "text": "pause",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "62a1fc02858708cc",
+  "text": "savoir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "13baca797a87e016",
+  "text": "connaître",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5972f0be304c6648",
+  "text": "quartier",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5e70920b69a262ef",
+  "text": "auteur",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6c0c679bcf2d3238",
+  "text": "roman",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e991ed43d8fc8e00",
+  "text": "neveu",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "baba535e61de16f4",
+  "text": "nièce",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d21bcdbb11247abc",
+  "text": "finir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "dd4d90df5e6d112f",
+  "text": "choisir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3bb7b01ed6a2ec1c",
+  "text": "partir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4932b53ec23e324d",
+  "text": "sortir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "eb4b5eb1d7e39f11",
+  "text": "réussir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d9768242be06f43b",
+  "text": "ranger",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "47a87ab77111508e",
+  "text": "carton",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0761e5247fbcf305",
+  "text": "livraison",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ff39ae1003817f5b",
+  "text": "midi",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bb6418aea0363bcb",
+  "text": "chocolat chaud",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4968e9b03cb5ff0c",
+  "text": "en retard",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f9cb59612ac31e51",
+  "text": "Bonjour ! Vous venez d'où ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d0f0a11862dbd2a8",
+  "text": "Je tiens la librairie et le café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a60d4e430ca6341d",
+  "text": "Les clients viennent à neuf heures et demie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f1de50c75781b88d",
+  "text": "La librairie est fermée le lundi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5eb9f852aac9607b",
+  "text": "Tu viens avec moi ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "549e51720a839c16",
+  "text": "Le café est ouvert le dimanche.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "766e56999620170a",
+  "text": "Tu tiens la caisse ce matin ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "adcdd049305abc1d",
+  "text": "Les clients viennent souvent le samedi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "59dfa4b527d248ae",
+  "text": "Nos horaires sont sur la porte.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d86a571d34d62531",
+  "text": "Tiens, voilà Gnafron !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f61e4dc9332f0d13",
+  "text": "Chloé vient de Montréal.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4e9e02545099a40b",
+  "text": "Nous tenons beaucoup à nos clients.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1ba5189c834f0994",
+  "text": "Vous venez demain ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f3a08ee468a23f76",
+  "text": "Désolée, la caisse est fermée.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a0f9c85cdd675b29",
+  "text": "Les clients ne viennent pas le lundi ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "21631a54c25bb128",
+  "text": "C'est ouvert ! Entrez !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6629e03827047a6b",
+  "text": "Ma tante tient la librairie depuis longtemps.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "038fbb387b282a90",
+  "text": "Les horaires du café sont différents.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "70aef18755e9a82e",
+  "text": "La librairie est ouverte, mais le café est fermé.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3db287d7bf4ab518",
+  "text": "Quels sont les horaires de la librairie ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "17ca66dfb0951fb1",
+  "text": "Qu'est-ce que vous prenez ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1d21d3467a16561b",
+  "text": "Je prends un chocolat chaud.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "526dc8d2717a4ec4",
+  "text": "Je ne comprends pas.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "be8a654d01d59599",
+  "text": "Théo prend les commandes.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "65fd3e2e7421033d",
+  "text": "Tu prends un gâteau ou une tarte ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "cd0b5fb97444bb91",
+  "text": "Les clients prennent souvent la tarte aux pommes.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7e8fb3e54e94b66c",
+  "text": "Vous comprenez la question ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4ba24f5118e6a0b2",
+  "text": "J'apprends l'anglais à l'école.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2950211a22fffdce",
+  "text": "Le plateau est sur la table.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4cf917c5b6a68e77",
+  "text": "On prend un café ensemble ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5cbfe8574bee70ed",
+  "text": "Margaux apprend très vite.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b39cceab606a5778",
+  "text": "Je ne comprends pas cette commande.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "33a8fa582a70c6c3",
+  "text": "Vous prenez le chocolat chaud avec un gâteau ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9cf0f6eae463f645",
+  "text": "Les enfants apprennent à lire.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5013e04644da8442",
+  "text": "Une tarte et deux chocolats chauds, s'il vous plaît.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "87f507cad9eeb74c",
+  "text": "Nous comprenons tout.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "87bcdd830745101d",
+  "text": "Les commandes sont sur le plateau.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "659db641e49562fd",
+  "text": "Elle prend une tarte, et moi un gâteau.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ad32abb4e8b3711d",
+  "text": "Margaux prend le plateau.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c036d61aaea8cacd",
+  "text": "Je mets les nouveaux livres dans la vitrine.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bb7612f8cde8663e",
+  "text": "Tu bois un café ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1e7760645b50f18c",
+  "text": "Je vois Gnafron dans la vitrine !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "476273d75969bdcc",
+  "text": "Les livres pour enfants sont dans ce rayon.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7c155b5701c0672f",
+  "text": "Ils boivent beaucoup de café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f3c0ec5c1a487e7b",
+  "text": "Nous buvons le thé à quatre heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "fd4562b60c95ce21",
+  "text": "Tu mets ton manteau ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "990cd285ddcc49b6",
+  "text": "Le serveur met les tasses sur la table.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6d713418eea96122",
+  "text": "On voit Fourvière d'ici.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "25bd1bcf5ca45c3f",
+  "text": "Une bouteille d'eau, s'il vous plaît.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a68fc1b48f03cf67",
+  "text": "Vous voyez le chat ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2be1af4af18a47fc",
+  "text": "La serveuse du café voit tout.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ab70ffc9b79e6b22",
+  "text": "Où est-ce que je mets les bouteilles ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "937100bb27af6e9b",
+  "text": "Les serveurs mettent la musique trop fort.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ff4c9923313d48a0",
+  "text": "Je ne vois pas mes livres.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "cd7599ee5127c8d1",
+  "text": "Vous buvez quelque chose ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bc6bb8fd76a81547",
+  "text": "On met les bouteilles à côté de la caisse.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d31e906d1f031972",
+  "text": "La nouvelle serveuse ne boit pas de café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6619eb349aa10aea",
+  "text": "Gnafron dort dans la vitrine.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3f51d950f86438cb",
+  "text": "Où est le rayon des livres pour enfants ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "94ae89f02f1aa68f",
+  "text": "Tu peux m'aider ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "aa148b15b1d0d808",
+  "text": "Je veux ouvrir à neuf heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0d21853e0e15f498",
+  "text": "Je dois aller à la radio.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f0bb26435e576516",
+  "text": "Je peux parler dans le micro ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0cda0afdcf46a52d",
+  "text": "Vous voulez un café ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ca6ea916a7e85444",
+  "text": "On doit faire une pause.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "196ec2a448dcf73d",
+  "text": "Théo est encore en retard.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c74b34763e0269ac",
+  "text": "Les enfants ne peuvent pas entrer ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e152a7e6edae3943",
+  "text": "L'émission commence à onze heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "cddb768d605e3e72",
+  "text": "Vous devez être fatigué.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f8e0bdd5dc1e0648",
+  "text": "Ils veulent parler à la radio.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3a93a8817f22812e",
+  "text": "Je veux faire la radio avec Théo !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "81a77a6999fd2aa1",
+  "text": "Nous pouvons faire une pause à quatre heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0f073ab397f60d47",
+  "text": "Désolé, je suis en retard !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e2289bef5c0f0006",
+  "text": "Vous devez payer à la caisse.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "689f1d760e40ec3c",
+  "text": "On ne peut pas parler pendant l'émission.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e1691822f554f7ff",
+  "text": "Je peux pas, je suis en retard.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8ab9937a703e26c6",
+  "text": "Le micro de la radio est sur la table.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3aec25ef341f79d5",
+  "text": "Pendant la pause, je veux un gâteau.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3c273e2194563222",
+  "text": "Théo met le micro dans la vitrine.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ee48e166d958497f",
+  "text": "Vous écoutez l'émission de Théo ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6e35217bf9875a24",
+  "text": "Vous connaissez le quartier ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "34ea6e687821d465",
+  "text": "Je ne sais pas.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3bf52848ca93034b",
+  "text": "Tu sais nager ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "cce72a9d49c71f34",
+  "text": "Théo est mon neveu.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e792442c40febc11",
+  "text": "Je connais cet auteur.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "daf6bd4c562a95f5",
+  "text": "Vous savez où est la gare ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b214515625089701",
+  "text": "Tu connais ce roman ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3cbe5b21ea8e7db8",
+  "text": "J'ai une nièce à Paris.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "39a39d60909acbc9",
+  "text": "On connaît tout le monde dans le quartier.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9ecf00bac5bf765d",
+  "text": "Je sais que vous aimez les romans.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "29cb1d32afc0fd88",
+  "text": "Tu connais Théo ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ddd14f35ecf45ad4",
+  "text": "Ils savent où est la librairie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "41cd420fec28d035",
+  "text": "Nous connaissons bien cet auteur : il habite dans le quartier.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4bfaae232535f4f8",
+  "text": "Je sais pas !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2ab98b92f5029de2",
+  "text": "Tu connais un bon roman ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0f0ccf986bedfa92",
+  "text": "Mon neveu sait faire un très bon café.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e62e1819b382a39e",
+  "text": "Ma nièce connaît tous les auteurs de la librairie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "801d101e16829cf9",
+  "text": "Mon cousin Théo a un neveu ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "5b908b11ecb6823c",
+  "text": "Ma nièce sait parler anglais.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "60ab8df0df410523",
+  "text": "Nous finissons à sept heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d21ddd386a718711",
+  "text": "Je pars à midi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "78c369e9878c795f",
+  "text": "Je choisis un livre.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a8e26aa1ee062649",
+  "text": "La livraison arrive à midi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e699c5615087a215",
+  "text": "On range les cartons ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e1d63d89287209e2",
+  "text": "Vous sortez ce soir ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a61ea0066b8ec40f",
+  "text": "Je finis mes devoirs.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e6c4592836782de4",
+  "text": "Ils partent en vacances demain.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "24b31cebb695ef92",
+  "text": "Je réussis toujours cette tarte.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "809068cc892e2b20",
+  "text": "Tu sors le chat ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "568d98f0666aa807",
+  "text": "Les clients choisissent leurs livres.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ed64ccd25ec57e51",
+  "text": "Nous rangeons le rayon des romans.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1bc7deeb6c18308d",
+  "text": "Tu pars déjà ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "91632ddc46f2733e",
+  "text": "Le carton de livres est sous la table.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ca13208b58d2eef7",
+  "text": "On finit et on sort ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c8abc0165eddf37d",
+  "text": "La livraison de livres est en retard.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "50866ca1985d166a",
+  "text": "Tu réussis toujours tes examens.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a1629309717380e8",
+  "text": "Je ferme à midi le samedi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ddf1ab7874c8c9f4",
+  "text": "Après la livraison, on range tout.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6840b0db0480369d",
+  "text": "Je sors avec mes amis à midi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "06caa104754609af",
+  "text": "Vous choisissez quel gâteau ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f05ae1b8515c4fda",
+  "text": "Margaux réussit bien à l'école.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b2cf5733d2364867",
+  "text": "Je mets les livres dans les cartons.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "356816e1c237dcae",
+  "text": "Vous venez d'où ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "934682952c500d6c",
+  "text": "ils viennent",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "711bb6d33934c56c",
+  "text": "elle prend",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "dccd044e7f526edd",
+  "text": "ils boivent",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0f6e3ae372be0108",
+  "text": "elle peut",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6dcba762c4b77e1d",
+  "text": "ils finissent",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7f4cedf9067c8f37",
+  "text": "Bonjour ! Bienvenue au Chat qui Lit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "08306df7102d7221",
+  "text": "Moi, je tiens la librairie. Mon neveu Théo fait la radio.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "96a001c341aaf5b2",
+  "text": "Salut ! Tu veux un café ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "57cbdb0e612c03fa",
+  "text": "Et moi, je peux venir aussi ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ }
+]

@@ -150,12 +150,28 @@ describe('grade (Spanish diacritic tildes)', () => {
   });
 });
 
+describe('grade (French slips)', () => {
+  const ctx: GraderContext = { lang: 'fr', realWords: new Set(['a', 'à', 'ou', 'où', 'parle', 'parlé', 'la', 'là']) };
+  it('reads a dropped apostrophe as an elision', () => {
+    expect(normalizeForCompare("qu est ce que tu fais", 'fr')).toBe(normalizeForCompare("Qu'est-ce que tu fais ?", 'fr'));
+    expect(normalizeForCompare('tu peux m aider', 'fr')).toBe(normalizeForCompare("Tu peux m'aider ?", 'fr'));
+  });
+  it('nudges a/à and ou/où instead of failing them', () => {
+    expect(grade('il vient a midi', compileAnswers(['Il vient à midi.'], 'fr'), ctx).verdict).toBe('accent');
+    expect(grade('tu sais ou est la gare', compileAnswers(['Tu sais où est la gare ?'], 'fr'), ctx).verdict).toBe('accent');
+  });
+  it('still fails accents that change the sound and the tense', () => {
+    expect(grade("j'ai parle", compileAnswers(["J'ai parlé."], 'fr'), ctx).verdict).toBe('wrong');
+  });
+});
+
 describe('grade (French)', () => {
-  it('rejects a/à and ou/où confusions', () => {
+  it('rejects a/à and ou/où confusions in strict-accents mode', () => {
+    const strict = { ...fr, strictAccents: true };
     const a = compileAnswers(['Il va à Lyon.'], 'fr');
-    expect(grade('il va a lyon', a, fr).verdict).toBe('wrong');
+    expect(grade('il va a lyon', a, strict).verdict).toBe('wrong');
     const b = compileAnswers(['Où est la gare ?'], 'fr');
-    expect(grade('ou est la gare', b, fr).verdict).toBe('wrong');
+    expect(grade('ou est la gare', b, strict).verdict).toBe('wrong');
   });
   it('accepts all three question styles when listed, regardless of spacing before ?', () => {
     const a = compileAnswers(['{Tu viens ?|Est-ce que tu viens ?|Viens-tu ?}'], 'fr');

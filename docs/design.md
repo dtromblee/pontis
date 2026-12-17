@@ -59,7 +59,8 @@ It should also borrow the best exercise and progression ideas from other apps. T
 - Answers are written in compact alternation syntax, e.g. `(Yo) {he comido|comí} [una|la] manzana`, and expanded with a cap.
 - Normalization: case, punctuation, apostrophe styles, optional ¿¡, spacing, French « » and spaced punctuation.
 - Spanish: pro-drop is accepted. Both languages accept tú/usted/ustedes/vosotros and tu/vous wherever the English is ambiguous. French accepts inversion, est-ce que and intonation questions.
-- A missing accent is accepted with a nudge, **except** on meaning-changing minimal pairs (si/sí, esta/está, tu/tú, a/à, ou/où, du/dû). A "strict accents" setting turns the nudge into an error.
+- A missing accent is accepted with a nudge when the accent doesn't change the sound: diacritic pairs such as qué/que, él/el, sí/si, à/a, où/ou, sûr/sur, plus any accent where the accentless form isn't a real word. It is an **error** when the accent changes the sound and so makes a different word (está/esta, habló/hablo, parlé/parle). A "strict accents" setting turns every nudge into an error. *(Revised during M1: the first draft failed si/sí and a/à outright, which punished keyboard slips, not grammar.)*
+- Number words and digits are interchangeable in all three languages (*a las 6*, *soixante-dix-sept* = 77). Articles (un/una/une) never fold, so gender errors still count. A dropped French apostrophe (*qu est ce que*) still counts as the elision.
 - Typos: Damerau-Levenshtein distance ≤1 on words of 5+ letters, but never when the result is another real form in the lexicon (comí vs comió).
 - The wrong-answer panel shows the closest accepted answer with the difference highlighted, the "Why?" note, and a "Report: my answer should be accepted" button.
 

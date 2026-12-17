@@ -45,7 +45,10 @@ export const chunkKc = (lang: Lang, lemma: string) =>
 /* ---------------------------------------------------------------- display tokens */
 
 /** Split a sentence into display tokens: words, punctuation, French elisions. */
-export function displayTokens(text: string, lang: Lang): { s: string; p?: boolean; j?: boolean }[] {
+// French pronoun suffixes joined by hyphens: voulez-vous, est-ce, a-t-il, donne-le-moi
+const FR_HYPHEN_SUFFIX = /^(.*?\p{L})(-t)?-(je|tu|il|elle|on|nous|vous|ils|elles|ce|moi|toi|le|la|les|lui|leur|y|en|ci|là)$/iu;
+
+export function displayTokens(text: string, lang: Lang, isWord?: (w: string) => boolean): { s: string; p?: boolean; j?: boolean }[] {
   const out: { s: string; p?: boolean; j?: boolean }[] = [];
   const re = /([\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*['’]?)|([^\s\p{L}\p{N}]+)/gu;
   let m: RegExpExecArray | null;
@@ -55,7 +58,20 @@ export function displayTokens(text: string, lang: Lang): { s: string; p?: boolea
     if (lang === 'fr') {
       // l'homme → l' + homme ; aujourd'hui stays whole
       const el = /^((?:jusqu|lorsqu|puisqu|quoiqu|[jldnsmtc]|qu)')(\p{L}.*)$/iu.exec(w);
-      if (el && w.toLowerCase() !== "aujourd'hui") { out.push({ s: el[1]!, j: true }); w = el[2]!; }
+      // s'il / s'ils elide si, not se: keep them whole (they are lexicon entries)
+      if (el && w.toLowerCase() !== "aujourd'hui" && !/^s'ils?$/i.test(w)) { out.push({ s: el[1]!, j: true }); w = el[2]!; }
+      // peel pronoun suffixes off the right unless the whole compound is a word (rendez-vous, celui-ci)
+      const suffixes: string[] = [];
+      let m2: RegExpExecArray | null;
+      while (w.includes('-') && !(isWord?.(w.toLowerCase()) ?? false) && (m2 = FR_HYPHEN_SUFFIX.exec(w))) {
+        suffixes.unshift(`${m2[2] ?? ''}-${m2[3]}`);
+        w = m2[1]!;
+      }
+      if (suffixes.length) {
+        out.push({ s: w, j: true });
+        suffixes.forEach((sf, k) => out.push(k < suffixes.length - 1 ? { s: sf, j: true } : { s: sf }));
+        continue;
+      }
     }
     out.push({ s: w });
   }
@@ -95,6 +111,14 @@ class Lexicon {
     for (const f of [bare, ...e.forms]) this.addForm(f, e.id);
   }
 
+  dropForm(f: string, id: string) {
+    const k = f.toLowerCase();
+    const e = this.entries.get(id);
+    if (e) e.forms = e.forms.filter((x) => x.toLowerCase() !== k);
+    const s = this.forms.get(k);
+    if (s) { s.delete(id); if (!s.size) this.forms.delete(k); }
+  }
+
   addForm(f: string, id: string) {
     const k = f.toLowerCase();
     let s = this.forms.get(k);
@@ -104,6 +128,7 @@ class Lexicon {
 
   candidates(surface: string, lang: Lang): string[] {
     let k = surface.toLowerCase().replace(/’/g, "'");
+    if (lang === 'fr') k = k.replace(/^(-t)?-/, '');
     if (lang === 'fr' && ELISIONS[k]) k = ELISIONS[k]!;
     return [...(this.forms.get(k) ?? [])];
   }
@@ -111,9 +136,19 @@ class Lexicon {
 
 function applyOverrides(lang: Lang, lex: Lexicon) {
   const f = path.join(ROOT, 'content', 'lexicon', lang, 'overrides.yaml');
+  // French verb tables from the generator include compound tenses, so "ai", "a", "suis" turn up as
+  // forms of partir, passer, sortir… Only avoir and être own their forms.
+  if (lang === 'fr') {
+    const aux = new Set<string>(['avoir', 'être']);
+    for (const id of ['avoir', 'être']) for (const fm of lex.entries.get(id)?.forms ?? []) aux.add(fm.toLowerCase());
+    for (const e of lex.entries.values()) {
+      if (e.pos !== 'verb' || e.id === 'avoir' || e.id === 'être') continue;
+      for (const fm of [...e.forms]) if (aux.has(fm.toLowerCase()) && fm.toLowerCase() !== e.id) lex.dropForm(fm, e.id);
+    }
+  }
   if (!fs.existsSync(f)) return;
   const o = (readYaml(f) ?? {}) as {
-    known?: string[]; forms?: Record<string, string[]>;
+    known?: string[]; forms?: Record<string, string[]>; dropForms?: Record<string, string[]>;
     add?: { id: string; pos: Pos; en: string[]; gender?: string; forms?: string[] }[];
   };
   // core words the frequency sources lost (e.g. Spanish "a", "sí"): assumed known
@@ -133,6 +168,11 @@ function applyOverrides(lang: Lang, lex: Lexicon) {
       if (!e.forms.includes(fm)) e.forms.push(fm);
       lex.addForm(fm, id);
     }
+  }
+  // generator noise: forms that belong to another word (souvenir ← "de", nièce ← "neveu")
+  for (const [id, forms] of Object.entries(o.dropForms ?? {})) {
+    if (!lex.entries.has(id)) throw new ContentError(`overrides.yaml (${lang}): dropForms lemma "${id}" is not in the lexicon`);
+    for (const fm of forms) lex.dropForm(fm, id);
   }
 }
 
@@ -204,10 +244,13 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
   const order = courseOrder(inv);
   const planById = new Map(order.map((o) => [o.plan.id, o]));
   const grammarIds = new Set(inv.grammar.map((g) => g.id));
+  // A1 grammar is the course's entry assumption: allowed (and reviewable) everywhere
+  const entryGrammar = inv.grammar.filter((g) => g.cefr === 'A1').map((g) => g.id);
   const speakers = new Set(cast.characters.map((c) => c.id));
   const textOnly = new Set(cast.characters.filter((c) => c.textOnly).map((c) => c.id));
   const properNouns = new Set<string>();
   for (const c of cast.characters) for (const part of [c.name, c.shortName ?? '']) for (const w of part.split(/[\s"“”]+/)) if (w) properNouns.add(w);
+  for (const n of cast.names) for (const w of n.split(/\s+/)) if (w) properNouns.add(w);
   const clips = new Map<string, Clip>();
 
   const loaded = loadSkills(lang);
@@ -260,10 +303,11 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
   };
 
   /* 2. tokenizer with KC tagging */
+  const isWord = (w: string) => lex.forms.has(w);
   const tagTokens = (
     text: string, ctx: { skillId: string; prereq: Set<string>; prefer: string[]; hints: Record<string, string>; where: string; batch: number; warnUnknown: boolean }
   ): { tokens: CompiledToken[]; kcs: KcId[] } => {
-    const raw = displayTokens(text, lang);
+    const raw = displayTokens(text, lang, isWord);
     const tokens: CompiledToken[] = raw.map((r) => ({ ...r }));
     const kcs: KcId[] = [];
     // taught chunks first: their words are covered by the chunk's KC
@@ -272,7 +316,7 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
       if (!t.chunk) continue;
       const surfaces = [t.word.lemma, t.word.show, ...t.word.forms].filter(Boolean) as string[];
       for (const sf of surfaces) {
-        const words = displayTokens(sf, lang).filter((x) => !x.p).map((x) => x.s.toLowerCase());
+        const words = displayTokens(sf, lang, isWord).filter((x) => !x.p).map((x) => x.s.toLowerCase());
         for (let i = 0; i + words.length <= tokens.length; i++) {
           if (!words.every((w, j) => !tokens[i + j]!.p && tokens[i + j]!.s.toLowerCase() === w)) continue;
           if (!allowed(kc, ctx.skillId, ctx.batch, ctx.prereq)) {
@@ -342,7 +386,7 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
     // phrase hints: "por favor": "please"
     for (const [phrase, gloss] of Object.entries(ctx.hints)) {
       if (!phrase.includes(' ')) continue;
-      const words = displayTokens(phrase, lang).map((t) => t.s.toLowerCase());
+      const words = displayTokens(phrase, lang, isWord).map((t) => t.s.toLowerCase());
       for (let i = 0; i + words.length <= tokens.length; i++) {
         if (words.every((w, j) => tokens[i + j]!.s.toLowerCase() === w)) { tokens[i]!.span = words.length; tokens[i]!.g = gloss; break; }
       }
@@ -370,7 +414,7 @@ export function buildLang(lang: Lang, report: Report): LangBuild {
     const sk = a.skill;
     const where = (x: string) => `${sk.id}/${x}`;
     const prereq = prerequisites(order, sk.id);
-    const allowedGrammar = new Set<string>(o.plan.grammar);
+    const allowedGrammar = new Set<string>([...entryGrammar, ...o.plan.grammar]);
     for (const p of prereq) for (const g of planById.get(p)?.plan.grammar ?? []) allowedGrammar.add(g);
     const batches = Math.max(1, ...sk.words.map((w) => w.batch), ...sk.chunks.map((w) => w.batch));
     if (!sk.tips.trim()) err(`${sk.id}: Tips & Notes are empty`);

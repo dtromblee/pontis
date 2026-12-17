@@ -1,0 +1,1420 @@
+id: fr-s1u01
+lang: fr
+
+macros:
+  BOOKSHOP: "{bookshop|bookstore|book shop|book store}"
+  TILL: "{till|register|cash register|checkout|cash desk}"
+  HOOD: "{neighborhood|neighbourhood|area|district|quarter}"
+  SHOW: "{show|program|programme|broadcast}"
+  WINDOW: "{window|shop window|display window|display}"
+  CUSTOMERS: "{customers|clients}"
+  HAVE: "{have|take|get}"
+
+tips: |
+  ## Verbs with two or three stems
+
+  The irregular verbs you use most change their stem between the singular and **ils/elles**.
+  The three singular forms sound the same; the plural adds a consonant you can hear.
+
+  | | venir | prendre | mettre | boire | voir |
+  |---|---|---|---|---|---|
+  | je | viens | prends | mets | bois | vois |
+  | tu | viens | prends | mets | bois | vois |
+  | il, elle, on | vient | prend | met | boit | voit |
+  | nous | venons | prenons | mettons | **buvons** | voyons |
+  | vous | venez | prenez | mettez | **buvez** | voyez |
+  | ils, elles | **viennent** | **prennent** | mettent | **boivent** | voient |
+
+  - Like **venir**: *tenir* (to hold, to run a shop), *revenir*, *devenir*.
+  - Like **prendre**: *apprendre* (to learn), *comprendre* (to understand).
+
+  ::: tip Listen for the plural
+  *Il vient* ends in a nasal vowel, like *vin*. *Ils viennent* ends in a clear **n**: "vyenn".
+  The same goes for *prend* / *prennent*, and *boit* / *boivent* adds a **v**. The **-ent**
+  ending itself is always silent.
+  :::
+
+  ## pouvoir, vouloir, devoir
+
+  These three are followed by an **infinitive**: *je peux venir*, *je veux partir*, *je dois payer*.
+
+  | | pouvoir | vouloir | devoir |
+  |---|---|---|---|
+  | je | peux | veux | dois |
+  | tu | peux | veux | dois |
+  | il, elle, on | peut | veut | doit |
+  | nous | pouvons | voulons | devons |
+  | vous | pouvez | voulez | devez |
+  | ils, elles | peuvent | veulent | doivent |
+
+  **Devoir** is "must" in both senses: obligation (*vous devez payer*) and a guess
+  (*vous devez être fatigué*, "you must be tired").
+
+  ## savoir or connaître?
+
+  Both mean "to know".
+
+  - **savoir**: facts, information, and how to do something. It is followed by *que*, *où*,
+    *si*, or an infinitive: *je sais où est la gare*, *tu sais nager ?* ("can you swim?")
+  - **connaître**: being familiar with a person, a place or a work. It is followed by a noun:
+    *je connais Théo*, *vous connaissez le quartier ?*
+
+  | savoir | connaître |
+  |---|---|
+  | sais, sais, sait | connais, connais, connaît |
+  | savons, savez, savent | connaissons, connaissez, connaissent |
+
+  ## Two kinds of -ir verbs
+
+  | finir type | partir type |
+  |---|---|
+  | je finis | je pars |
+  | tu finis | tu pars |
+  | il finit | il part |
+  | nous **finissons** | nous partons |
+  | vous **finissez** | vous partez |
+  | ils **finissent** | ils partent |
+
+  - Like **finir**, with **-iss-** in the plural: *choisir, réussir, remplir*.
+  - Like **partir**, which drops the last consonant of the stem in the singular: *sortir*
+    (*je sors*), *dormir* (*je dors*), *servir* (*je sers*).
+
+  ## Café and shop French
+
+  - **Je prends…** or **je voudrais…** is how you order. *Un café* is an espresso.
+  - Shops post their **horaires** on the door. Many are **fermés le lundi** and close for lunch.
+    **Le lundi** means "on Mondays"; *lundi* on its own means "this Monday".
+  - Hélène says **vous** to customers. Théo says **tu** to anyone under about 30, and
+    in conversation he says **on** for "we" and often drops **ne**: *je sais pas*. Understand
+    it, but write *je ne sais pas*.
+
+scene:
+  - { speaker: helene, t: "Bonjour ! Bienvenue au Chat qui Lit.", en: "Hello! Welcome to Le Chat qui Lit." }
+  - { speaker: helene, t: "Moi, je tiens la librairie. Mon neveu Théo fait la radio.", en: "I run the bookshop. My nephew Théo does the radio." }
+  - { speaker: theo, t: "Salut ! Tu veux un café ?", en: "Hi! Do you want a coffee?" }
+  - { speaker: margaux, t: "Et moi, je peux venir aussi ?", en: "And me, can I come too?" }
+
+words:
+  # batch 1: venir, tenir; the shop
+  - { lemma: venir, focus: true, part: verb, en: [to come], batch: 1, table: "viens · viens · vient · venons · venez · viennent", example: "Tu viens avec moi ?", exampleEn: "Are you coming with me?" }
+  - { lemma: tenir, focus: true, part: verb, en: [to hold, to run (a shop)], batch: 1, table: "tiens · tiens · tient · tenons · tenez · tiennent", example: "Je tiens la librairie.", exampleEn: "I run the bookshop." }
+  - { lemma: librairie, part: noun, gender: f, en: [bookshop, bookstore], batch: 1, forms: [librairies], mem: "A false friend: a library is une bibliothèque." }
+  - { lemma: client, part: noun, gender: m, en: [customer], batch: 1, forms: [cliente, clients, clientes] }
+  - { lemma: caisse, part: noun, gender: f, en: [till, cash register], batch: 1, forms: [caisses] }
+  - { lemma: ouvert, part: adj, en: [open], batch: 1, forms: [ouverte, ouverts, ouvertes] }
+  - { lemma: fermé, part: adj, en: [closed], batch: 1, forms: [fermée, fermés, fermées] }
+  - { lemma: horaire, part: noun, gender: m, en: [opening hours, schedule], batch: 1, forms: [horaires] }
+  # batch 2: prendre and family; the café counter
+  - { lemma: prendre, focus: true, part: verb, en: [to take, to have (food or drink)], batch: 2, table: "prends · prends · prend · prenons · prenez · prennent", example: "Je prends un café.", exampleEn: "I'll have a coffee." }
+  - { lemma: comprendre, focus: true, part: verb, en: [to understand], batch: 2, table: "comprends · comprends · comprend · comprenons · comprenez · comprennent" }
+  - { lemma: apprendre, focus: true, part: verb, en: [to learn], batch: 2, table: "apprends · apprends · apprend · apprenons · apprenez · apprennent" }
+  - { lemma: gâteau, part: noun, gender: m, en: [cake], batch: 2, forms: [gâteaux] }
+  - { lemma: tarte, part: noun, gender: f, en: [tart, pie], batch: 2, forms: [tartes] }
+  - { lemma: plateau, part: noun, gender: m, en: [tray], batch: 2, forms: [plateaux] }
+  - { lemma: commande, part: noun, gender: f, en: [order], batch: 2, forms: [commandes] }
+  # batch 3: mettre, boire, voir; setting up
+  - { lemma: mettre, focus: true, part: verb, en: [to put, to put on], batch: 3, table: "mets · mets · met · mettons · mettez · mettent" }
+  - { lemma: boire, focus: true, part: verb, en: [to drink], batch: 3, table: "bois · bois · boit · buvons · buvez · boivent" }
+  - { lemma: voir, focus: true, part: verb, en: [to see], batch: 3, table: "vois · vois · voit · voyons · voyez · voient" }
+  - { lemma: vitrine, part: noun, gender: f, en: [shop window], batch: 3, forms: [vitrines] }
+  - { lemma: rayon, part: noun, gender: m, en: [section (of a shop), shelf], batch: 3, forms: [rayons] }
+  - { lemma: bouteille, part: noun, gender: f, en: [bottle], batch: 3, forms: [bouteilles] }
+  - { lemma: serveur, part: noun, gender: m, en: [waiter], batch: 3, forms: [serveuse, serveurs, serveuses] }
+  # batch 4: pouvoir, vouloir, devoir; the radio
+  - { lemma: pouvoir, focus: true, part: verb, en: [can, to be able to], batch: 4, table: "peux · peux · peut · pouvons · pouvez · peuvent" }
+  - { lemma: vouloir, focus: true, part: verb, en: [to want], batch: 4, table: "veux · veux · veut · voulons · voulez · veulent" }
+  - { lemma: devoir, focus: true, part: verb, en: [must, to have to], batch: 4, table: "dois · dois · doit · devons · devez · doivent" }
+  - { lemma: radio, part: noun, gender: f, en: [radio, radio station], batch: 4, forms: [radios] }
+  - { lemma: émission, part: noun, gender: f, en: [show, program], batch: 4, forms: [émissions] }
+  - { lemma: micro, part: noun, gender: m, en: [mic, microphone], batch: 4, forms: [micros] }
+  - { lemma: pause, part: noun, gender: f, en: [break], batch: 4, forms: [pauses] }
+  # batch 5: savoir, connaître; people and places
+  - { lemma: savoir, focus: true, part: verb, en: [to know (facts, how to)], batch: 5, table: "sais · sais · sait · savons · savez · savent" }
+  - { lemma: connaître, focus: true, part: verb, en: [to know (people, places)], batch: 5, table: "connais · connais · connaît · connaissons · connaissez · connaissent" }
+  - { lemma: quartier, part: noun, gender: m, en: [neighborhood], batch: 5, forms: [quartiers] }
+  - { lemma: auteur, part: noun, gender: m, en: [author, writer], batch: 5, forms: [auteure, autrice, auteurs, auteures, autrices] }
+  - { lemma: roman, part: noun, gender: m, en: [novel], batch: 5, forms: [romans] }
+  - { lemma: neveu, part: noun, gender: m, en: [nephew], batch: 5, forms: [neveux] }
+  - { lemma: nièce, part: noun, gender: f, en: [niece], batch: 5, forms: [nièces] }
+  # batch 6: -ir verbs; closing time
+  - { lemma: finir, focus: true, part: verb, en: [to finish], batch: 6, table: "finis · finis · finit · finissons · finissez · finissent" }
+  - { lemma: choisir, focus: true, part: verb, en: [to choose], batch: 6, table: "choisis · choisis · choisit · choisissons · choisissez · choisissent" }
+  - { lemma: partir, focus: true, part: verb, en: [to leave], batch: 6, table: "pars · pars · part · partons · partez · partent" }
+  - { lemma: sortir, focus: true, part: verb, en: [to go out, to take out], batch: 6, table: "sors · sors · sort · sortons · sortez · sortent" }
+  - { lemma: réussir, part: verb, en: [to succeed, to pass (an exam), to pull off], batch: 6, table: "réussis · réussis · réussit · réussissons · réussissez · réussissent" }
+  - { lemma: ranger, part: verb, en: [to tidy, to put away], batch: 6, table: "range · ranges · range · rangeons · rangez · rangent" }
+  - { lemma: carton, part: noun, gender: m, en: [box, cardboard box], batch: 6, forms: [cartons] }
+  - { lemma: livraison, part: noun, gender: f, en: [delivery], batch: 6, forms: [livraisons] }
+  - { lemma: midi, part: noun, gender: m, en: [noon, midday], batch: 6 }
+
+chunks:
+  - { lemma: chocolat chaud, en: [hot chocolate], batch: 2, forms: ["chocolats chauds"] }
+  - { lemma: en retard, en: [late], batch: 4 }
+
+items:
+  # ---------------------------------------------------------------- batch 1
+  - id: b1-01
+    speaker: helene
+    batch: 1
+    t: Bonjour ! Vous venez d'où ?
+    en: Hello! Where are you from?
+    acceptT: ["Bonjour ! {Vous venez|Tu viens} d'où ?", "Bonjour ! D'où {venez-vous|viens-tu|est-ce que vous venez|est-ce que tu viens|vous venez|tu viens} ?"]
+    acceptEn: ["{Hello|Hi|Good morning}! Where {are you from|do you come from}?"]
+    grammar: ["fr:g:present-irregular"]
+    cloze: venez
+    clozeWrong: [venons, viennent]
+    wrongT: ["Bonjour ! Vous viennent d'où ?", "Bonjour ! Vous venons d'où ?"]
+    why: "Venir de is to come from. D'où = de + où, 'from where'."
+
+  - id: b1-02
+    speaker: helene
+    batch: 1
+    t: Je tiens la librairie et le café.
+    en: I run the bookshop and the café.
+    lemmas: [tenir]
+    acceptEn: ["I {run|manage|look after|keep} the $BOOKSHOP and the {café|cafe|coffee shop}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: tiens
+    clozeWrong: [tient, tenons]
+    wrongT: ["Je tient la librairie et le café.", "Je tiens le librairie et le café."]
+    why: "Tenir is to hold, and tenir un commerce is to run a shop. Une librairie is a bookshop; a library is une bibliothèque."
+
+  - id: b1-03
+    speaker: theo
+    batch: 1
+    t: Les clients viennent à neuf heures et demie.
+    en: The customers come at half past nine.
+    acceptT: ["Les clients viennent à {neuf heures et demie|neuf heures trente|9 h 30|9h30|9 heures 30}."]
+    acceptEn: ["The $CUSTOMERS {come|arrive|get here|start coming} at {half past nine|nine thirty|9:30|half nine|9:30 am|9:30 a.m.}.", "$CUSTOMERS {come|arrive} at {half past nine|nine thirty|9:30|half nine}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: viennent
+    clozeWrong: [vient, venent]
+    why: "Listen: vient ends in a nasal vowel, but viennent ends in a clear n sound."
+
+  - id: b1-04
+    speaker: helene
+    batch: 1
+    t: La librairie est fermée le lundi.
+    en: The bookshop is closed on Mondays.
+    acceptEn: ["The $BOOKSHOP is closed {on Mondays|Mondays|every Monday|on Monday}."]
+    lemmas: [fermé]
+    wrongT: ["La librairie est fermé le lundi.", "La librairie est fermée les lundi."]
+    why: "Le lundi means 'on Mondays', every week. Lundi on its own means this coming Monday. And fermée agrees with la librairie."
+
+  - id: b1-05
+    speaker: margaux
+    batch: 1
+    t: Tu viens avec moi ?
+    en: Are you coming with me?
+    acceptT: ["{Tu viens|Vous venez|Viens-tu|Venez-vous|Est-ce que tu viens|Est-ce que vous venez} avec moi ?"]
+    acceptEn: ["{Are you coming|Will you come|Do you want to come|Do you come|You coming|Coming} with me?"]
+    grammar: ["fr:g:present-irregular"]
+    cloze: viens
+    clozeWrong: [vient, venez]
+
+  - id: b1-06
+    speaker: helene
+    batch: 1
+    t: Le café est ouvert le dimanche.
+    en: The café is open on Sundays.
+    acceptEn: ["The {café|cafe|coffee shop} is open {on Sundays|Sundays|every Sunday|on Sunday}."]
+    lemmas: [ouvert]
+    wrongT: ["Le café est ouverte le dimanche.", "Le café est ouvre le dimanche."]
+
+  - id: b1-07
+    speaker: theo
+    batch: 1
+    t: Tu tiens la caisse ce matin ?
+    en: Are you on the till this morning?
+    lemmas: [tenir]
+    acceptT: ["{Tu tiens|Vous tenez|Tiens-tu|Tenez-vous|Est-ce que tu tiens|Est-ce que vous tenez} la caisse ce matin ?"]
+    acceptEn: ["{Are you on|Are you running|Are you doing|Are you looking after|Are you working|Are you minding|Will you do|Will you run|Can you do|Do you run} the $TILL this morning?"]
+    grammar: ["fr:g:present-irregular"]
+    why: "Tenir la caisse is to be on the till."
+
+  - id: b1-08
+    speaker: helene
+    batch: 1
+    t: Les clients viennent souvent le samedi.
+    en: Customers often come on Saturdays.
+    acceptT: ["Les clients viennent souvent le samedi.", "Le samedi, les clients viennent souvent."]
+    acceptEn: ["(The) $CUSTOMERS often come {on Saturdays|Saturdays|on Saturday}.", "{On Saturdays|Saturdays}{,|} (the) $CUSTOMERS often come."]
+    grammar: ["fr:g:present-irregular"]
+    wrongT: ["Les clients vient souvent le samedi.", "Les clients viennent souvent les samedi."]
+
+  - id: b1-09
+    speaker: helene
+    batch: 1
+    t: Nos horaires sont sur la porte.
+    en: Our opening hours are on the door.
+    acceptEn: ["Our {opening hours|hours|opening times|times|schedule|hours of business} {are|is} on the door."]
+    wrongT: ["Nos horaires est sur la porte.", "Notre horaires sont sur la porte."]
+
+  - id: b1-10
+    speaker: margaux
+    batch: 1
+    t: Tiens, voilà Gnafron !
+    en: Look, here's Gnafron!
+    lemmas: [tenir]
+    acceptT: ["Tiens, {voilà|voici} Gnafron !"]
+    acceptEn: ["{Look|Hey|Oh look|Oh}, {here is|there is|here comes|it is} Gnafron!"]
+    why: "Tiens ! on its own is an interjection: 'look!' or 'here!'. Gnafron is the shop cat."
+
+  - id: b1-11
+    speaker: theo
+    batch: 1
+    t: Chloé vient de Montréal.
+    en: Chloé comes from Montreal.
+    acceptEn: ["Chloé {comes|is} from Montreal."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: vient
+    clozeWrong: [viens, viennent]
+
+  - id: b1-12
+    speaker: helene
+    batch: 1
+    t: Nous tenons beaucoup à nos clients.
+    en: We really care about our customers.
+    acceptEn: ["We {really|truly} care about our $CUSTOMERS.", "We care {a lot|a great deal|very much} about our $CUSTOMERS.", "Our $CUSTOMERS {really|truly} matter to us.", "Our $CUSTOMERS mean a lot to us."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 2
+    why: "Tenir à quelqu'un is to care about someone, to be attached to them."
+
+  - id: b1-13
+    speaker: theo
+    batch: 1
+    t: Vous venez demain ?
+    en: Are you coming tomorrow?
+    acceptT: ["{Vous venez|Tu viens|Venez-vous|Viens-tu|Est-ce que vous venez|Est-ce que tu viens} demain ?"]
+    acceptEn: ["{Are you coming|Will you come|Do you come|Are you coming in|Will you come in|You coming} tomorrow?"]
+    grammar: ["fr:g:present-irregular"]
+
+  - id: b1-14
+    speaker: helene
+    batch: 1
+    t: Désolée, la caisse est fermée.
+    en: Sorry, the till is closed.
+    acceptT: ["{Désolée|Désolé|Pardon}, la caisse est fermée."]
+    acceptEn: ["{Sorry|I am sorry}, the $TILL is closed."]
+    lemmas: [fermé]
+    why: "Hélène writes désolée with an extra e because she is a woman. Fermée agrees with la caisse."
+
+  - id: b1-15
+    speaker: margaux
+    batch: 1
+    t: Les clients ne viennent pas le lundi ?
+    en: Don't customers come on Mondays?
+    acceptT: ["Les clients ne viennent pas le lundi ?", "Est-ce que les clients ne viennent pas le lundi ?", "Les clients ne viennent-ils pas le lundi ?"]
+    acceptEn: ["{Do|Don't|Do the|Don't the} $CUSTOMERS {not |}come on Mondays?", "(The) $CUSTOMERS {do not|don't} come on Mondays?"]
+    grammar: ["fr:g:present-irregular", "fr:g:negation-basic"]
+
+  - id: b1-16
+    speaker: helene
+    batch: 1
+    t: C'est ouvert ! Entrez !
+    en: It's open! Come in!
+    acceptT: ["C'est ouvert ! {Entrez|Entre} !"]
+    acceptEn: ["{It is|We are} open! Come (on) in!"]
+    lemmas: [ouvert]
+
+  - id: b1-17
+    speaker: theo
+    batch: 1
+    t: Ma tante tient la librairie depuis longtemps.
+    en: My aunt has run the bookshop for a long time.
+    acceptEn: ["My aunt has {run|been running|managed} the $BOOKSHOP for {a long time|ages|years}.", "My aunt has had the $BOOKSHOP for {a long time|ages|years}."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 2
+    why: "Depuis + present tense describes something that started in the past and is still going on. English uses 'has run' or 'has been running'."
+
+  - id: b1-18
+    speaker: helene
+    batch: 1
+    t: Les horaires du café sont différents.
+    en: The café's opening hours are different.
+    acceptEn: ["The {café|cafe|coffee shop}'s {opening hours|hours|opening times|times} are different.", "The {opening hours|hours|opening times} {of|for} the {café|cafe|coffee shop} are different."]
+    minLevel: 1
+
+  - id: b1-19
+    speaker: theo
+    batch: 1
+    t: La librairie est ouverte, mais le café est fermé.
+    en: The bookshop is open, but the café is closed.
+    lemmas: [ouvert, fermé]
+    acceptEn: ["The $BOOKSHOP is open{,|} but the {café|cafe|coffee shop} is closed."]
+    wrongT: ["La librairie est ouvert, mais le café est fermé.", "La librairie est ouverte, mais le café est fermée."]
+    why: "Ouverte agrees with la librairie, fermé with le café."
+
+  - id: b1-20
+    speaker: margaux
+    batch: 1
+    t: Quels sont les horaires de la librairie ?
+    en: What are the bookshop's opening hours?
+    acceptT: ["Quels sont les horaires de la librairie ?", "La librairie a quels horaires ?", "C'est quoi, les horaires de la librairie ?"]
+    acceptEn: ["What are the $BOOKSHOP's {opening hours|hours|opening times}?", "What are the {opening hours|hours|opening times} {of|for} the $BOOKSHOP?", "When is the $BOOKSHOP open?"]
+    wrongT: ["Quelles sont les horaires de la librairie ?", "Quels est les horaires de la librairie ?"]
+    why: "Horaire is masculine, so quels, not quelles."
+
+  # ---------------------------------------------------------------- batch 2
+  - id: b2-01
+    speaker: helene
+    batch: 2
+    t: Qu'est-ce que vous prenez ?
+    en: What will you have?
+    acceptT: ["Qu'est-ce que {vous prenez|tu prends} ?", "{Que prenez-vous|Que prends-tu} ?", "{Vous prenez|Tu prends} quoi ?"]
+    acceptEn: ["What {will you have|are you having|would you like|do you want|will you take|are you taking|are you getting|can I get you}?"]
+    grammar: ["fr:g:present-irregular", "fr:g:est-ce-que"]
+    cloze: prenez
+    clozeWrong: [prendez, prennent]
+    why: "Prendre is the verb for ordering: je prends un café = I'll have a coffee."
+
+  - id: b2-02
+    speaker: theo
+    batch: 2
+    t: Je prends un chocolat chaud.
+    en: I'll have a hot chocolate.
+    acceptEn: ["I {will have|am having|will take|am getting|will get|would like|want|take|have} a hot chocolate."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: prends
+    clozeWrong: [prend, prenons]
+    wrongT: ["Je prend un chocolat chaud.", "Je prends un chaud chocolat."]
+
+  - id: b2-03
+    speaker: margaux
+    batch: 2
+    t: Je ne comprends pas.
+    en: I don't understand.
+    acceptEn: ["I {do not|don't} understand.", "I {do not|don't} get it."]
+    grammar: ["fr:g:present-irregular", "fr:g:negation-basic"]
+    cloze: comprends
+    clozeWrong: [comprend, comprenons]
+    wrongT: ["Je comprends ne pas.", "Je ne comprend pas."]
+
+  - id: b2-04
+    speaker: helene
+    batch: 2
+    t: Théo prend les commandes.
+    en: Théo takes the orders.
+    acceptEn: ["Théo {takes|is taking} the orders.", "Théo {takes|is taking} orders."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: prend
+    clozeWrong: [prends, prennent]
+
+  - id: b2-05
+    speaker: margaux
+    batch: 2
+    t: Tu prends un gâteau ou une tarte ?
+    en: Are you having a cake or a tart?
+    acceptT: ["{Tu prends|Vous prenez|Prends-tu|Prenez-vous|Est-ce que tu prends|Est-ce que vous prenez} un gâteau ou une tarte ?"]
+    acceptEn: ["{Are you having|Will you have|Do you want|Are you getting|Will you get|Are you taking|Would you like} (a|some) cake or a {tart|pie}?"]
+    grammar: ["fr:g:present-irregular"]
+    wrongT: ["Tu prends une gâteau ou une tarte ?", "Tu prends un gâteau ou un tarte ?"]
+
+  - id: b2-06
+    speaker: helene
+    batch: 2
+    t: Les clients prennent souvent la tarte aux pommes.
+    en: Customers often have the apple tart.
+    acceptEn: ["(The) $CUSTOMERS often {have|get|order|take|choose|go for} the apple {tart|pie}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: prennent
+    clozeWrong: [prenent, prend]
+    why: "Prennent doubles the n, and you hear it: 'prenn'."
+
+  - id: b2-07
+    speaker: helene
+    batch: 2
+    t: Vous comprenez la question ?
+    en: Do you understand the question?
+    acceptT: ["{Vous comprenez|Tu comprends|Comprenez-vous|Comprends-tu|Est-ce que vous comprenez|Est-ce que tu comprends} la question ?"]
+    acceptEn: ["Do you understand the question?"]
+    grammar: ["fr:g:present-irregular"]
+
+  - id: b2-08
+    speaker: margaux
+    batch: 2
+    t: J'apprends l'anglais à l'école.
+    en: I'm learning English at school.
+    acceptEn: ["I {am learning|learn|study|am studying} English at school."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: apprends
+    clozeWrong: [apprend, apprenons]
+    wrongT: ["J'apprends le anglais à l'école.", "J'apprend l'anglais à l'école."]
+    why: "Languages take a small letter in French (l'anglais, le français), and le becomes l' before a vowel."
+
+  - id: b2-09
+    speaker: theo
+    batch: 2
+    t: Le plateau est sur la table.
+    en: The tray is on the table.
+    acceptEn: ["The tray is on the table."]
+    wrongT: ["La plateau est sur la table.", "Le plateau est sous la table."]
+
+  - id: b2-10
+    speaker: theo
+    batch: 2
+    t: On prend un café ensemble ?
+    en: Shall we have a coffee together?
+    acceptT: ["On prend un café ensemble ?", "{Nous prenons|Prenons-nous|Est-ce qu'on prend|Est-ce que nous prenons|Est-ce que l'on prend} un café ensemble ?"]
+    acceptEn: ["{Shall we|Should we|Do you want to|Want to|Are we going to} {have|get|grab} a coffee together?", "{Let's|We} {have|get|grab} a coffee together?"]
+    grammar: ["fr:g:present-irregular"]
+    why: "In conversation, French speakers say on for 'we' much more than nous."
+
+  - id: b2-11
+    speaker: helene
+    batch: 2
+    t: Margaux apprend très vite.
+    en: Margaux learns very fast.
+    acceptEn: ["Margaux {learns|is learning} {very|really|so} {fast|quickly}."]
+    grammar: ["fr:g:present-irregular"]
+
+  - id: b2-12
+    speaker: theo
+    batch: 2
+    t: Je ne comprends pas cette commande.
+    en: I don't understand this order.
+    acceptEn: ["I {do not|don't} understand {this|that} order."]
+    grammar: ["fr:g:present-irregular", "fr:g:negation-basic"]
+
+  - id: b2-13
+    speaker: helene
+    batch: 2
+    t: Vous prenez le chocolat chaud avec un gâteau ?
+    en: Are you having the hot chocolate with a cake?
+    acceptT: ["{Vous prenez|Tu prends|Prenez-vous|Prends-tu|Est-ce que vous prenez|Est-ce que tu prends} le chocolat chaud avec un gâteau ?"]
+    acceptEn: ["{Are you having|Will you have|Would you like|Do you want|Are you getting|Are you taking} the hot chocolate with a {cake|piece of cake|slice of cake}?"]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 1
+
+  - id: b2-14
+    speaker: margaux
+    batch: 2
+    t: Les enfants apprennent à lire.
+    en: The children are learning to read.
+    acceptEn: ["(The) {children|kids} {are learning|learn} {to read|how to read}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: apprennent
+    clozeWrong: [apprenent, apprend]
+    why: "Apprendre à + infinitive: to learn to do something."
+
+  - id: b2-15
+    speaker: helene
+    batch: 2
+    t: Une tarte et deux chocolats chauds, s'il vous plaît.
+    en: One tart and two hot chocolates, please.
+    acceptT: ["Une tarte et deux chocolats chauds, s'il {vous|te} plaît."]
+    acceptEn: ["{One|A} {tart|pie} and two hot chocolates, please."]
+    minLevel: 1
+
+  - id: b2-16
+    speaker: theo
+    batch: 2
+    t: Nous comprenons tout.
+    en: We understand everything.
+    acceptT: ["{Nous comprenons|On comprend} tout."]
+    acceptEn: ["We understand everything."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: comprenons
+    clozeWrong: [comprendons, comprennent]
+
+  - id: b2-17
+    speaker: helene
+    batch: 2
+    t: Les commandes sont sur le plateau.
+    en: The orders are on the tray.
+    acceptEn: ["The orders are on the tray."]
+
+  - id: b2-18
+    speaker: margaux
+    batch: 2
+    t: Elle prend une tarte, et moi un gâteau.
+    en: She's having a tart, and I'm having a cake.
+    acceptT: ["Elle prend une tarte, et moi un gâteau.", "Elle prend une tarte et moi, je prends un gâteau."]
+    acceptEn: ["She {is having|has|will have|is getting|takes} a {tart|pie}{,|} and I {am having|have|will have|am getting|take} a cake.", "She {is having|has|will have|is getting} a {tart|pie}{,|} and {I'll have|I'm having|me} a cake."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 1
+
+  - id: b2-19
+    speaker: helene
+    batch: 2
+    t: Margaux prend le plateau.
+    en: Margaux takes the tray.
+    acceptEn: ["Margaux {takes|is taking|picks up|is picking up|grabs|carries|is carrying} the tray."]
+    grammar: ["fr:g:present-irregular"]
+
+  # ---------------------------------------------------------------- batch 3
+  - id: b3-01
+    speaker: helene
+    batch: 3
+    t: Je mets les nouveaux livres dans la vitrine.
+    en: I put the new books in the window.
+    acceptEn: ["I {put|am putting|place|am placing|display|am displaying} the new books in the $WINDOW."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: mets
+    clozeWrong: [met, mettons]
+    wrongT: ["Je met les nouveaux livres dans la vitrine.", "Je mets les nouvels livres dans la vitrine."]
+
+  - id: b3-02
+    speaker: theo
+    batch: 3
+    t: Tu bois un café ?
+    en: Are you having a coffee?
+    acceptT: ["{Tu bois|Vous buvez|Bois-tu|Buvez-vous|Est-ce que tu bois|Est-ce que vous buvez} un café ?"]
+    acceptEn: ["{Are you having|Will you have|Do you want|Would you like|Are you drinking|Will you drink|Do you drink} a coffee?"]
+    grammar: ["fr:g:present-irregular"]
+    cloze: bois
+    clozeWrong: [boit, buvez]
+
+  - id: b3-03
+    speaker: margaux
+    batch: 3
+    t: Je vois Gnafron dans la vitrine !
+    en: I see Gnafron in the window!
+    acceptEn: ["I {see|can see} Gnafron in the $WINDOW!"]
+    grammar: ["fr:g:present-irregular"]
+    cloze: vois
+    clozeWrong: [voit, voyons]
+
+  - id: b3-04
+    speaker: helene
+    batch: 3
+    t: Les livres pour enfants sont dans ce rayon.
+    en: The children's books are in this section.
+    acceptT: ["Les livres pour enfants sont dans ce rayon.", "Les livres pour les enfants sont dans ce rayon."]
+    acceptEn: ["{The children's books|Children's books|The books for children|Books for children|The kids' books} are in this {section|aisle|department|area}.", "{The children's books|Children's books|The books for children} are on this {shelf|shelving unit}."]
+    wrongT: ["Les livres pour enfants sont dans cette rayon.", "Les livres pour enfants est dans ce rayon."]
+
+  - id: b3-05
+    speaker: theo
+    batch: 3
+    t: Ils boivent beaucoup de café.
+    en: They drink a lot of coffee.
+    acceptT: ["{Ils|Elles} boivent beaucoup de café."]
+    acceptEn: ["They drink {a lot of|lots of|loads of|so much} coffee."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: boivent
+    clozeWrong: [boient, buvent]
+    wrongT: ["Ils boient beaucoup de café.", "Ils boivent beaucoup du café."]
+    why: "Boire has three stems: bois, buvons, boivent. After beaucoup, it's de, not du."
+
+  - id: b3-06
+    speaker: helene
+    batch: 3
+    t: Nous buvons le thé à quatre heures.
+    en: We have tea at four o'clock.
+    acceptT: ["{Nous buvons|On boit} le thé à {quatre heures|4 h|4h|16 h|16h|seize heures}."]
+    acceptEn: ["We {have|drink|take} {tea|our tea|the tea} at {four|four o'clock|4|4:00|4 pm|4 p.m.}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: buvons
+    clozeWrong: [boivons, boivent]
+
+  - id: b3-07
+    speaker: margaux
+    batch: 3
+    t: Tu mets ton manteau ?
+    en: Are you putting on your coat?
+    acceptT: ["{Tu mets ton|Vous mettez votre|Mets-tu ton|Mettez-vous votre|Est-ce que tu mets ton|Est-ce que vous mettez votre} manteau ?"]
+    acceptEn: ["{Are you putting on|Will you put on|Do you put on} your coat?", "{Are you putting|Will you put} your coat on?"]
+    grammar: ["fr:g:present-irregular"]
+    why: "Mettre is also 'to put on' clothes."
+
+  - id: b3-08
+    speaker: helene
+    batch: 3
+    t: Le serveur met les tasses sur la table.
+    en: The waiter puts the cups on the table.
+    acceptEn: ["The {waiter|server} {puts|is putting|places|sets|is setting} the cups on the table."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: met
+    clozeWrong: [mets, mettent]
+
+  - id: b3-09
+    speaker: theo
+    batch: 3
+    t: On voit Fourvière d'ici.
+    en: You can see Fourvière from here.
+    acceptT: ["{On voit|Nous voyons|On peut voir|Nous pouvons voir} Fourvière d'ici."]
+    acceptEn: ["{You|We|One} can see Fourvière from here.", "{You|We} see Fourvière from here."]
+    grammar: ["fr:g:present-irregular"]
+    why: "On often means people in general: on voit = 'you can see'. Fourvière is the hill with the basilica, across the Saône."
+
+  - id: b3-10
+    speaker: helene
+    batch: 3
+    t: Une bouteille d'eau, s'il vous plaît.
+    en: A bottle of water, please.
+    acceptT: ["Une bouteille d'eau, s'il {vous|te} plaît."]
+    acceptEn: ["A bottle of water, please."]
+    wrongT: ["Un bouteille d'eau, s'il vous plaît.", "Une bouteille de l'eau, s'il vous plaît."]
+
+  - id: b3-11
+    speaker: margaux
+    batch: 3
+    t: Vous voyez le chat ?
+    en: Do you see the cat?
+    acceptT: ["{Vous voyez|Tu vois|Voyez-vous|Vois-tu|Est-ce que vous voyez|Est-ce que tu vois} le chat ?"]
+    acceptEn: ["{Do you see|Can you see} the cat?"]
+    grammar: ["fr:g:present-irregular"]
+    cloze: voyez
+    clozeWrong: [voiez, voient]
+
+  - id: b3-12
+    speaker: theo
+    batch: 3
+    t: La serveuse du café voit tout.
+    en: The café waitress sees everything.
+    acceptEn: ["The {café|cafe|coffee shop} {waitress|server} sees everything.", "The {waitress|server} {at|in} the {café|cafe|coffee shop} sees everything."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 1
+
+  - id: b3-13
+    speaker: theo
+    batch: 3
+    t: Où est-ce que je mets les bouteilles ?
+    en: Where do I put the bottles?
+    acceptT: ["Où est-ce que je mets les bouteilles ?", "Je mets les bouteilles où ?", "Où je mets les bouteilles ?"]
+    acceptEn: ["Where {do|should|shall|can} I put the bottles?"]
+    grammar: ["fr:g:present-irregular", "fr:g:est-ce-que"]
+
+  - id: b3-14
+    speaker: helene
+    batch: 3
+    t: Les serveurs mettent la musique trop fort.
+    en: The waiters play the music too loud.
+    acceptEn: ["The {waiters|servers} {play|put on|turn up|have} the music too {loud|loudly}.", "The {waiters|servers} {put|turn} the music on too {loud|loudly}."]
+    grammar: ["fr:g:present-irregular"]
+    cloze: mettent
+    clozeWrong: [metent, met]
+    minLevel: 1
+
+  - id: b3-15
+    speaker: margaux
+    batch: 3
+    t: Je ne vois pas mes livres.
+    en: I can't see my books.
+    acceptEn: ["I {cannot|do not} see my books.", "I {cannot|can not|do not} find my books."]
+    grammar: ["fr:g:present-irregular", "fr:g:negation-basic"]
+
+  - id: b3-16
+    speaker: helene
+    batch: 3
+    t: Vous buvez quelque chose ?
+    en: Would you like something to drink?
+    acceptT: ["{Vous buvez|Tu bois|Buvez-vous|Bois-tu|Est-ce que vous buvez|Est-ce que tu bois} quelque chose ?"]
+    acceptEn: ["{Would you like|Do you want|Will you have} something to drink?", "{Would you like|Do you want} {a drink|anything to drink}?", "{Are you drinking|Will you drink|Are you having} {anything|something}?"]
+    grammar: ["fr:g:present-irregular"]
+    why: "Hélène's polite question to a customer. Literally 'are you drinking something?'."
+
+  - id: b3-17
+    speaker: theo
+    batch: 3
+    t: On met les bouteilles à côté de la caisse.
+    en: We put the bottles next to the till.
+    acceptT: ["{On met|Nous mettons} les bouteilles à côté de la caisse."]
+    acceptEn: ["We {put|are putting|place|keep} the bottles {next to|beside|by} the $TILL."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 1
+
+  - id: b3-18
+    speaker: helene
+    batch: 3
+    t: La nouvelle serveuse ne boit pas de café.
+    en: The new waitress doesn't drink coffee.
+    acceptEn: ["The new {waitress|server} {does not|doesn't} drink coffee."]
+    grammar: ["fr:g:present-irregular", "fr:g:negation-basic"]
+    why: "After a negative, du/de la/des become de: elle ne boit pas de café."
+    minLevel: 1
+
+  - id: b3-19
+    speaker: margaux
+    batch: 3
+    t: Gnafron dort dans la vitrine.
+    en: Gnafron sleeps in the window.
+    acceptEn: ["Gnafron {sleeps|is sleeping|naps|is napping} in the $WINDOW."]
+
+  - id: b3-20
+    speaker: margaux
+    batch: 3
+    t: Où est le rayon des livres pour enfants ?
+    en: Where is the children's books section?
+    acceptT: ["Où est le rayon des livres pour enfants ?", "Où se trouve le rayon des livres pour enfants ?", "Le rayon des livres pour enfants est où ?"]
+    acceptEn: ["Where is the {children's books|children's book|kids' books|kids' book} {section|aisle|department|shelf}?", "Where is the {section|aisle|department|shelf} {for|with} children's books?"]
+
+  # ---------------------------------------------------------------- batch 4
+  - id: b4-01
+    speaker: theo
+    batch: 4
+    t: Tu peux m'aider ?
+    en: Can you help me?
+    acceptT: ["{Tu peux|Vous pouvez|Peux-tu|Pouvez-vous|Est-ce que tu peux|Est-ce que vous pouvez} m'aider ?"]
+    acceptEn: ["{Can|Could|Will} you help me?"]
+    grammar: ["fr:g:present-modals"]
+    cloze: peux
+    clozeWrong: [peut, pouvez]
+    wrongT: ["Tu peux aider moi ?", "Tu peut m'aider ?"]
+    why: "The object pronoun goes before the infinitive: m'aider."
+
+  - id: b4-02
+    speaker: helene
+    batch: 4
+    t: Je veux ouvrir à neuf heures.
+    en: I want to open at nine.
+    acceptT: ["Je veux ouvrir à {neuf heures|9 h|9h}."]
+    acceptEn: ["I want to open at {nine|nine o'clock|9|9:00|9 am|9 a.m.}."]
+    grammar: ["fr:g:present-modals"]
+    cloze: veux
+    clozeWrong: [veut, voulons]
+
+  - id: b4-03
+    speaker: theo
+    batch: 4
+    t: Je dois aller à la radio.
+    en: I have to go to the radio station.
+    acceptEn: ["I {have to|must|need to|have got to} go to the radio (station).", "I {have to|must|need to|have got to} go to the station."]
+    grammar: ["fr:g:present-modals"]
+    cloze: dois
+    clozeWrong: [doit, devons]
+
+  - id: b4-04
+    speaker: margaux
+    batch: 4
+    t: Je peux parler dans le micro ?
+    en: Can I talk into the mic?
+    acceptT: ["{Je peux|Est-ce que je peux|Puis-je} parler dans le micro ?"]
+    acceptEn: ["{Can|May|Could} I {talk|speak} {into|in|on} the {mic|microphone}?"]
+    grammar: ["fr:g:present-modals"]
+    why: "Puis-je is the very polite inverted form of je peux."
+
+  - id: b4-05
+    speaker: helene
+    batch: 4
+    t: Vous voulez un café ?
+    en: Would you like a coffee?
+    acceptT: ["{Vous voulez|Tu veux|Voulez-vous|Veux-tu|Est-ce que vous voulez|Est-ce que tu veux} un café ?"]
+    acceptEn: ["{Would you like|Do you want|You want|Want} a coffee?"]
+    grammar: ["fr:g:present-modals"]
+    cloze: voulez
+    clozeWrong: [voulons, veulent]
+
+  - id: b4-06
+    speaker: theo
+    batch: 4
+    t: On doit faire une pause.
+    en: We need to take a break.
+    acceptT: ["{On doit|Nous devons} faire une pause."]
+    acceptEn: ["We {need to|have to|must|have got to|'ve got to} take a break.", "We {need|must have} a break."]
+    grammar: ["fr:g:present-modals"]
+    why: "Faire une pause is to take a break."
+
+  - id: b4-07
+    speaker: helene
+    batch: 4
+    t: Théo est encore en retard.
+    en: Théo is late again.
+    acceptEn: ["Théo is {late again|still late|running late again}."]
+    why: "Encore can mean 'again' or 'still'."
+
+  - id: b4-08
+    speaker: margaux
+    batch: 4
+    t: Les enfants ne peuvent pas entrer ?
+    en: Can't children come in?
+    acceptT: ["Les enfants ne peuvent pas entrer ?", "Est-ce que les enfants ne peuvent pas entrer ?"]
+    acceptEn: ["{Can't|Cannot} (the) {children|kids} come in?", "(The) {children|kids} {can't|cannot} come in?", "{Can|Are} (the) {children|kids} not {come in|allowed in}?", "Are (the) {children|kids} not allowed {in|to come in}?"]
+    grammar: ["fr:g:present-modals", "fr:g:negation-basic"]
+    cloze: peuvent
+    clozeWrong: [pouvent, peut]
+
+  - id: b4-09
+    speaker: theo
+    batch: 4
+    t: L'émission commence à onze heures.
+    en: The show starts at eleven.
+    acceptT: ["L'émission commence à {onze heures|11 h|11h}."]
+    acceptEn: ["The $SHOW {starts|begins|is on} at {eleven|eleven o'clock|11|11:00|11 am|11 a.m.}."]
+
+  - id: b4-10
+    speaker: helene
+    batch: 4
+    t: Vous devez être fatigué.
+    en: You must be tired.
+    acceptT: ["{Vous devez|Tu dois} être {fatigué|fatiguée|fatigués|fatiguées}."]
+    acceptEn: ["You must be tired."]
+    grammar: ["fr:g:present-modals"]
+    cloze: devez
+    clozeWrong: [devons, doivent]
+    why: "Devoir can be a guess, just like English 'must': vous devez être fatigué."
+
+  - id: b4-11
+    speaker: theo
+    batch: 4
+    t: Ils veulent parler à la radio.
+    en: They want to talk on the radio.
+    acceptT: ["{Ils|Elles} veulent parler à la radio."]
+    acceptEn: ["They want to {talk|speak|be} on the radio."]
+    grammar: ["fr:g:present-modals"]
+    cloze: veulent
+    clozeWrong: [voulent, veut]
+    wrongT: ["Ils voulent parler à la radio.", "Ils veulent parlent à la radio."]
+
+  - id: b4-12
+    speaker: margaux
+    batch: 4
+    t: Je veux faire la radio avec Théo !
+    en: I want to do the radio with Théo!
+    acceptEn: ["I want to do the radio ({show|program}) with Théo!", "I want to be on the radio with Théo!"]
+    grammar: ["fr:g:present-modals"]
+
+  - id: b4-13
+    speaker: helene
+    batch: 4
+    t: Nous pouvons faire une pause à quatre heures.
+    en: We can take a break at four.
+    acceptT: ["{Nous pouvons|On peut} faire une pause à {quatre heures|4 h|4h|16 h|16h|seize heures}."]
+    acceptEn: ["We can {take|have} a break at {four|four o'clock|4|4:00|4 pm|4 p.m.}."]
+    grammar: ["fr:g:present-modals"]
+    cloze: pouvons
+    clozeWrong: [peuvons, pouvez]
+
+  - id: b4-14
+    speaker: theo
+    batch: 4
+    t: Désolé, je suis en retard !
+    en: Sorry, I'm late!
+    acceptT: ["{Désolé|Désolée|Pardon}, je suis en retard !"]
+    acceptEn: ["{Sorry|I am sorry}, I am late!", "{Sorry|I am sorry} I am late!", "{Sorry|I am sorry}, I am running late!"]
+    wrongT: ["Désolé, j'ai en retard !", "Désolé, je suis à retard !"]
+
+  - id: b4-15
+    speaker: helene
+    batch: 4
+    t: Vous devez payer à la caisse.
+    en: You have to pay at the till.
+    acceptT: ["{Vous devez|Tu dois} payer à la caisse."]
+    acceptEn: ["You {have to|must|need to|have got to} pay at the $TILL."]
+    grammar: ["fr:g:present-modals"]
+    wrongT: ["Vous devez payez à la caisse.", "Vous doivent payer à la caisse."]
+    why: "After devoir, the next verb stays in the infinitive: payer, not payez."
+
+  - id: b4-16
+    speaker: theo
+    batch: 4
+    t: On ne peut pas parler pendant l'émission.
+    en: We can't talk during the show.
+    acceptT: ["{On ne peut pas|Nous ne pouvons pas} parler pendant l'émission."]
+    acceptEn: ["{We|You} {can't|cannot} {talk|speak} during the $SHOW.", "No {talking|speaking} during the $SHOW."]
+    grammar: ["fr:g:present-modals", "fr:g:negation-basic"]
+
+  - id: b4-17
+    speaker: theo
+    batch: 4
+    t: Je peux pas, je suis en retard.
+    en: I can't, I'm late.
+    acceptT: ["Je {ne peux pas|peux pas}, je suis en retard."]
+    acceptEn: ["I {can't|cannot}{,|;} I am {late|running late}.", "I {can't|cannot}{,|;} I am late."]
+    grammar: ["fr:g:present-modals"]
+    why: "In casual speech Théo drops the ne: je peux pas. Write je ne peux pas, but understand both."
+
+  - id: b4-18
+    speaker: helene
+    batch: 4
+    t: Le micro de la radio est sur la table.
+    en: The radio mic is on the table.
+    acceptEn: ["The radio {mic|microphone} is on the table.", "The {mic|microphone} for the radio is on the table."]
+    minLevel: 1
+
+  - id: b4-19
+    speaker: margaux
+    batch: 4
+    t: Pendant la pause, je veux un gâteau.
+    en: During the break, I want a cake.
+    acceptT: ["Pendant la pause, je veux un gâteau.", "Je veux un gâteau pendant la pause."]
+    acceptEn: ["During the break{,|} I want a {cake|piece of cake}.", "I want a {cake|piece of cake} during the break."]
+    grammar: ["fr:g:present-modals"]
+
+  - id: b4-20
+    speaker: helene
+    batch: 4
+    t: Théo met le micro dans la vitrine.
+    en: Théo puts the mic in the window.
+    acceptEn: ["Théo {puts|is putting|places|sets} the {mic|microphone} in the $WINDOW."]
+    grammar: ["fr:g:present-irregular"]
+    minLevel: 1
+
+  - id: b4-21
+    speaker: helene
+    batch: 4
+    t: Vous écoutez l'émission de Théo ?
+    en: Do you listen to Théo's show?
+    acceptT: ["{Vous écoutez|Tu écoutes|Écoutez-vous|Écoutes-tu|Est-ce que vous écoutez|Est-ce que tu écoutes} l'émission de Théo ?"]
+    acceptEn: ["{Do you listen|Are you listening} to Théo's $SHOW?", "{Do you listen|Are you listening} to the $SHOW {by|of} Théo?"]
+    wrongT: ["Vous écoutez le émission de Théo ?", "Vous écoutez à l'émission de Théo ?"]
+    why: "Écouter takes a direct object: écouter l'émission, no à. English needs 'to'."
+
+  # ---------------------------------------------------------------- batch 5
+  - id: b5-01
+    speaker: helene
+    batch: 5
+    t: Vous connaissez le quartier ?
+    en: Do you know the neighborhood?
+    acceptT: ["{Vous connaissez|Tu connais|Connaissez-vous|Connais-tu|Est-ce que vous connaissez|Est-ce que tu connais} le quartier ?"]
+    acceptEn: ["{Do you know|Are you familiar with} the $HOOD?"]
+    grammar: ["fr:g:savoir-connaitre"]
+    cloze: connaissez
+    clozeWrong: [savez, connaisez]
+    wrongT: ["Vous savez le quartier ?", "Vous connaissez la quartier ?"]
+    why: "Connaître for places and people you are familiar with."
+
+  - id: b5-02
+    speaker: theo
+    batch: 5
+    t: Je ne sais pas.
+    en: I don't know.
+    acceptEn: ["I {do not|don't} know.", "I have no idea."]
+    grammar: ["fr:g:savoir-connaitre", "fr:g:negation-basic"]
+    cloze: sais
+    clozeWrong: [sait, connais]
+    wrongT: ["Je ne connais pas.", "Je sais ne pas."]
+
+  - id: b5-03
+    speaker: margaux
+    batch: 5
+    t: Tu sais nager ?
+    en: Can you swim?
+    acceptT: ["{Tu sais|Vous savez|Sais-tu|Savez-vous|Est-ce que tu sais|Est-ce que vous savez} nager ?"]
+    acceptEn: ["{Can you|Do you know how to} swim?"]
+    grammar: ["fr:g:savoir-connaitre"]
+    wrongT: ["Tu connais nager ?", "Tu sait nager ?"]
+    why: "Savoir + infinitive is knowing how to do something: tu sais nager ? = can you swim?"
+
+  - id: b5-04
+    speaker: helene
+    batch: 5
+    t: Théo est mon neveu.
+    en: Théo is my nephew.
+    acceptEn: ["Théo is my nephew."]
+    wrongT: ["Théo est ma neveu.", "Théo est mon nièce."]
+
+  - id: b5-05
+    speaker: theo
+    batch: 5
+    t: Je connais cet auteur.
+    en: I know this author.
+    acceptEn: ["I know {this|that} {author|writer}.", "I am familiar with {this|that} {author|writer}."]
+    grammar: ["fr:g:savoir-connaitre"]
+    cloze: connais
+    clozeWrong: [sais, connaît]
+    wrongT: ["Je sais cet auteur.", "Je connais ce auteur."]
+    why: "Ce becomes cet before a vowel sound: cet auteur."
+
+  - id: b5-06
+    speaker: helene
+    batch: 5
+    t: Vous savez où est la gare ?
+    en: Do you know where the station is?
+    acceptT: ["{Vous savez|Tu sais|Savez-vous|Sais-tu|Est-ce que vous savez|Est-ce que tu sais} où {est|se trouve} la gare ?"]
+    acceptEn: ["Do you know where the {station|train station|railway station} is?"]
+    grammar: ["fr:g:savoir-connaitre"]
+    cloze: savez
+    clozeWrong: [connaissez, savons]
+    why: "Savoir before où, que, si: information, not familiarity."
+
+  - id: b5-07
+    speaker: margaux
+    batch: 5
+    t: Tu connais ce roman ?
+    en: Do you know this novel?
+    acceptT: ["{Tu connais|Vous connaissez|Connais-tu|Connaissez-vous|Est-ce que tu connais|Est-ce que vous connaissez} ce roman ?"]
+    acceptEn: ["Do you know {this|that} {novel|book}?", "{Have you heard of|Are you familiar with} {this|that} {novel|book}?"]
+    grammar: ["fr:g:savoir-connaitre"]
+
+  - id: b5-08
+    speaker: helene
+    batch: 5
+    t: J'ai une nièce à Paris.
+    en: I have a niece in Paris.
+    acceptEn: ["I have a niece in Paris.", "I have got a niece in Paris."]
+    wrongT: ["J'ai un nièce à Paris.", "J'ai une nièce en Paris."]
+
+  - id: b5-09
+    speaker: theo
+    batch: 5
+    t: On connaît tout le monde dans le quartier.
+    en: We know everyone in the neighborhood.
+    acceptT: ["{On connaît|Nous connaissons} tout le monde dans le quartier."]
+    acceptEn: ["We know {everyone|everybody} in the $HOOD.", "{Everyone|Everybody} in the $HOOD knows us."]
+    grammar: ["fr:g:savoir-connaitre"]
+    why: "Tout le monde, literally 'all the world', means everyone."
+
+  - id: b5-10
+    speaker: helene
+    batch: 5
+    t: Je sais que vous aimez les romans.
+    en: I know you like novels.
+    acceptT: ["Je sais que {vous aimez|tu aimes} les romans."]
+    acceptEn: ["I know (that) you {like|love|enjoy} novels."]
+    grammar: ["fr:g:savoir-connaitre"]
+    wrongT: ["Je connais que vous aimez les romans.", "Je sais vous aimez les romans."]
+    why: "Savoir que, never connaître que. And French can't drop que the way English drops 'that'."
+
+  - id: b5-11
+    speaker: margaux
+    batch: 5
+    t: Tu connais Théo ?
+    en: Do you know Théo?
+    acceptT: ["{Tu connais|Vous connaissez|Connais-tu|Connaissez-vous|Est-ce que tu connais|Est-ce que vous connaissez} Théo ?"]
+    acceptEn: ["Do you know Théo?"]
+    grammar: ["fr:g:savoir-connaitre"]
+
+  - id: b5-12
+    speaker: theo
+    batch: 5
+    t: Ils savent où est la librairie.
+    en: They know where the bookshop is.
+    acceptT: ["{Ils|Elles} savent où {est|se trouve} la librairie."]
+    acceptEn: ["They know where the $BOOKSHOP is."]
+    grammar: ["fr:g:savoir-connaitre"]
+    cloze: savent
+    clozeWrong: [sait, connaissent]
+
+  - id: b5-13
+    speaker: helene
+    batch: 5
+    t: "Nous connaissons bien cet auteur : il habite dans le quartier."
+    en: "We know this author well: he lives in the neighborhood."
+    acceptT: ["{Nous connaissons|On connaît} bien cet auteur, il habite dans le quartier."]
+    acceptEn: ["We know {this|that} {author|writer} well, he lives in the $HOOD."]
+    grammar: ["fr:g:savoir-connaitre"]
+    minLevel: 1
+
+  - id: b5-14
+    speaker: margaux
+    batch: 5
+    t: Je sais pas !
+    en: I don't know!
+    acceptT: ["Je {ne sais pas|sais pas} !"]
+    acceptEn: ["I {do not|don't} know!", "{Dunno|I dunno}!"]
+    grammar: ["fr:g:savoir-connaitre"]
+    why: "Everyday spoken French drops the ne. Margaux talks like everyone else her age."
+
+  - id: b5-15
+    speaker: theo
+    batch: 5
+    t: Tu connais un bon roman ?
+    en: Do you know a good novel?
+    acceptT: ["{Tu connais|Vous connaissez|Connais-tu|Connaissez-vous|Est-ce que tu connais|Est-ce que vous connaissez} un bon roman ?"]
+    acceptEn: ["Do you know {a|any} good {novel|novels|book}?", "Can you recommend a good novel?"]
+    grammar: ["fr:g:savoir-connaitre"]
+
+  - id: b5-16
+    speaker: helene
+    batch: 5
+    t: Mon neveu sait faire un très bon café.
+    en: My nephew knows how to make a very good coffee.
+    acceptEn: ["My nephew {knows how to make|can make|makes} a {very|really} good coffee.", "My nephew {knows how to make|can make|makes} {very|really} good coffee."]
+    grammar: ["fr:g:savoir-connaitre"]
+    cloze: sait
+    clozeWrong: [connaît, sais]
+
+  - id: b5-17
+    speaker: theo
+    batch: 5
+    t: Ma nièce connaît tous les auteurs de la librairie.
+    en: My niece knows all the authors in the bookshop.
+    acceptEn: ["My niece knows {all the|all of the|every} {authors|author|writers|writer} {in|at|of} the $BOOKSHOP."]
+    grammar: ["fr:g:savoir-connaitre"]
+    minLevel: 1
+
+  - id: b5-18
+    speaker: margaux
+    batch: 5
+    t: Mon cousin Théo a un neveu ?
+    en: Does my cousin Théo have a nephew?
+    acceptT: ["Mon cousin Théo a un neveu ?", "Est-ce que mon cousin Théo a un neveu ?", "Mon cousin Théo a-t-il un neveu ?"]
+    acceptEn: ["Does my cousin Théo have a nephew?", "My cousin Théo has a nephew?", "Has my cousin Théo got a nephew?"]
+    minLevel: 1
+
+  - id: b5-19
+    speaker: helene
+    batch: 5
+    t: Ma nièce sait parler anglais.
+    en: My niece can speak English.
+    acceptT: ["Ma nièce sait parler anglais.", "Ma nièce parle anglais."]
+    acceptEn: ["My niece {can speak|speaks|knows how to speak} English."]
+    grammar: ["fr:g:savoir-connaitre"]
+    wrongT: ["Ma nièce connaît parler anglais.", "Mon nièce sait parler anglais."]
+
+  # ---------------------------------------------------------------- batch 6
+  - id: b6-01
+    speaker: helene
+    batch: 6
+    t: Nous finissons à sept heures.
+    en: We finish at seven.
+    acceptT: ["{Nous finissons|On finit} à {sept heures|7 h|7h|dix-neuf heures|19 h|19h}."]
+    acceptEn: ["We {finish|close|are done|end} at {seven|seven o'clock|7|7:00|7 pm|7 p.m.}."]
+    grammar: ["fr:g:present-ir"]
+    cloze: finissons
+    clozeWrong: [finons, finissez]
+    wrongT: ["Nous finons à sept heures.", "Nous finissent à sept heures."]
+
+  - id: b6-02
+    speaker: theo
+    batch: 6
+    t: Je pars à midi.
+    en: I'm leaving at noon.
+    acceptEn: ["I {am leaving|leave|will leave|am off|am going} at {noon|midday|12|12:00|twelve|12 pm}."]
+    grammar: ["fr:g:present-ir"]
+    cloze: pars
+    clozeWrong: [part, partons]
+    wrongT: ["Je part à midi.", "Je partis à midi."]
+
+  - id: b6-03
+    speaker: margaux
+    batch: 6
+    t: Je choisis un livre.
+    en: I'm choosing a book.
+    acceptEn: ["I {choose|am choosing|pick|am picking|will choose|will pick|am going to choose} a book."]
+    grammar: ["fr:g:present-ir"]
+    cloze: choisis
+    clozeWrong: [choisit, choisissons]
+
+  - id: b6-04
+    speaker: helene
+    batch: 6
+    t: La livraison arrive à midi.
+    en: The delivery arrives at noon.
+    acceptEn: ["The delivery {arrives|is arriving|comes|is coming|gets here|will arrive} at {noon|midday|12|12:00|twelve|12 pm}."]
+    wrongT: ["Le livraison arrive à midi.", "La livraison arrivent à midi."]
+
+  - id: b6-05
+    speaker: theo
+    batch: 6
+    t: On range les cartons ?
+    en: Shall we put the boxes away?
+    acceptT: ["On range les cartons ?", "{Nous rangeons|Rangeons-nous|Est-ce qu'on range|Est-ce que nous rangeons|Est-ce que l'on range} les cartons ?"]
+    acceptEn: ["{Shall we|Should we|Are we going to|Do we} {put away the boxes|put the boxes away|tidy (up) the boxes|clear away the boxes|clear the boxes away|sort (out) the boxes}?", "{Let's|We} put the boxes away?"]
+
+  - id: b6-06
+    speaker: helene
+    batch: 6
+    t: Vous sortez ce soir ?
+    en: Are you going out tonight?
+    acceptT: ["{Vous sortez|Tu sors|Sortez-vous|Sors-tu|Est-ce que vous sortez|Est-ce que tu sors} ce soir ?"]
+    acceptEn: ["{Are you going out|Will you go out|Do you go out|Are you out} {tonight|this evening}?"]
+    grammar: ["fr:g:present-ir"]
+    cloze: sortez
+    clozeWrong: [sortons, sortent]
+
+  - id: b6-07
+    speaker: margaux
+    batch: 6
+    t: Je finis mes devoirs.
+    en: I'm finishing my homework.
+    lemmas: [finir]
+    acceptEn: ["I {am finishing|finish|will finish} my homework."]
+    grammar: ["fr:g:present-ir"]
+    hints: { devoirs: homework }
+    cloze: finis
+    clozeWrong: [finit, finissons]
+    why: "Les devoirs, in the plural, means homework."
+
+  - id: b6-08
+    speaker: theo
+    batch: 6
+    t: Ils partent en vacances demain.
+    en: They're leaving on vacation tomorrow.
+    acceptT: ["{Ils|Elles} partent en vacances demain.", "Demain, {ils|elles} partent en vacances."]
+    acceptEn: ["They {are leaving|leave|are going|go|will leave} on {vacation|holiday|holidays} tomorrow.", "They {are leaving|leave} for {vacation|their holidays|the holidays|their vacation} tomorrow.", "They are going away tomorrow."]
+    grammar: ["fr:g:present-ir"]
+    cloze: partent
+    clozeWrong: [part, partons]
+
+  - id: b6-09
+    speaker: helene
+    batch: 6
+    t: Je réussis toujours cette tarte.
+    en: I always get this tart right.
+    acceptEn: ["I always {get this tart right|make this tart well|nail this tart|pull off this tart|succeed with this tart|do this tart well}.", "This {tart|pie} always {turns out well|works|comes out well} for me."]
+    grammar: ["fr:g:present-ir"]
+    cloze: réussis
+    clozeWrong: [réussit, réussissons]
+    why: "Réussir can take an object: réussir une tarte is to pull it off. Réussir un examen is to pass an exam."
+    minLevel: 1
+
+  - id: b6-10
+    speaker: margaux
+    batch: 6
+    t: Tu sors le chat ?
+    en: Are you taking the cat out?
+    acceptT: ["{Tu sors|Vous sortez|Sors-tu|Sortez-vous|Est-ce que tu sors|Est-ce que vous sortez} le chat ?"]
+    acceptEn: ["{Are you taking|Will you take|Do you take} the cat out?", "{Are you taking|Will you take} out the cat?", "{Are you letting|Will you let} the cat out?"]
+    grammar: ["fr:g:present-ir"]
+    why: "With an object, sortir means to take something out: sortir le chat, sortir les cartons."
+
+  - id: b6-11
+    speaker: theo
+    batch: 6
+    t: Les clients choisissent leurs livres.
+    en: The customers choose their books.
+    acceptEn: ["The $CUSTOMERS {choose|are choosing|pick|are picking|select} their books."]
+    grammar: ["fr:g:present-ir"]
+    cloze: choisissent
+    clozeWrong: [choisent, choisit]
+    wrongT: ["Les clients choisent leurs livres.", "Les clients choisissent leur livres."]
+
+  - id: b6-12
+    speaker: helene
+    batch: 6
+    t: Nous rangeons le rayon des romans.
+    en: We're tidying the fiction section.
+    acceptT: ["{Nous rangeons|On range} le rayon des romans."]
+    acceptEn: ["We {are tidying|tidy|are tidying up|tidy up|are organizing|organize|are sorting|sort} the {fiction|novel|novels} {section|shelf|shelves|aisle}."]
+    cloze: rangeons
+    clozeWrong: [rangons, rangent]
+    why: "Ranger keeps its e before o, so the g stays soft: nous rangeons."
+
+  - id: b6-13
+    speaker: margaux
+    batch: 6
+    t: Tu pars déjà ?
+    en: Are you leaving already?
+    acceptT: ["{Tu pars|Vous partez|Pars-tu|Partez-vous|Est-ce que tu pars|Est-ce que vous partez} déjà ?"]
+    acceptEn: ["{Are you leaving|Are you going|You are leaving|You are going|Leaving} already?"]
+    grammar: ["fr:g:present-ir"]
+
+  - id: b6-14
+    speaker: helene
+    batch: 6
+    t: Le carton de livres est sous la table.
+    en: The box of books is under the table.
+    acceptEn: ["The box of books is under the table."]
+    wrongT: ["La carton de livres est sous la table.", "Le carton de livres sont sous la table."]
+
+  - id: b6-15
+    speaker: theo
+    batch: 6
+    t: On finit et on sort ?
+    en: Shall we finish up and go out?
+    acceptT: ["On finit et on sort ?", "{Nous finissons et nous sortons|Est-ce qu'on finit et qu'on sort} ?"]
+    acceptEn: ["{Shall we|Should we} finish (up) and {go out|head out}?", "{Let's|We} finish (up) and {go out|head out}?"]
+    grammar: ["fr:g:present-ir"]
+
+  - id: b6-16
+    speaker: helene
+    batch: 6
+    t: La livraison de livres est en retard.
+    en: The book delivery is late.
+    acceptEn: ["The {book delivery|delivery of books} is {late|delayed|running late}."]
+
+  - id: b6-17
+    speaker: theo
+    batch: 6
+    t: Tu réussis toujours tes examens.
+    en: You always pass your exams.
+    acceptT: ["{Tu réussis toujours tes|Vous réussissez toujours vos} examens."]
+    acceptEn: ["You always pass your {exams|tests}."]
+    grammar: ["fr:g:present-ir"]
+    cloze: réussis
+    clozeWrong: [réussit, réussissez]
+    wrongT: ["Tu passes toujours tes examens.", "Tu réussit toujours tes examens."]
+    why: "False friend: passer un examen is to take an exam. To pass it is réussir."
+
+  - id: b6-18
+    speaker: helene
+    batch: 6
+    t: Je ferme à midi le samedi.
+    en: I close at noon on Saturdays.
+    lemmas: [fermer]
+    acceptT: ["Je ferme à midi le samedi.", "Le samedi, je ferme à midi."]
+    acceptEn: ["I close at {noon|midday|12} {on Saturdays|Saturdays|on Saturday}.", "{On Saturdays|Saturdays}{,|} I close at {noon|midday|12}."]
+
+  - id: b6-19
+    speaker: theo
+    batch: 6
+    t: Après la livraison, on range tout.
+    en: After the delivery, we put everything away.
+    acceptT: ["Après la livraison, {on range|nous rangeons} tout.", "{On range|Nous rangeons} tout après la livraison."]
+    acceptEn: ["After the delivery{,|} we {put everything away|tidy everything (up)|tidy up|put it all away}.", "We {put everything away|tidy everything (up)|put it all away} after the delivery."]
+
+  - id: b6-20
+    speaker: margaux
+    batch: 6
+    t: Je sors avec mes amis à midi.
+    en: I'm going out with my friends at noon.
+    acceptEn: ["I {am going out|go out|will go out|am heading out} with my friends at {noon|midday|12}."]
+    grammar: ["fr:g:present-ir"]
+    cloze: sors
+    clozeWrong: [sort, sortons]
+
+  - id: b6-21
+    speaker: theo
+    batch: 6
+    t: Vous choisissez quel gâteau ?
+    en: Which cake are you choosing?
+    acceptT: ["{Vous choisissez|Tu choisis} quel gâteau ?", "Quel gâteau {choisissez-vous|choisis-tu|est-ce que vous choisissez|est-ce que tu choisis|vous choisissez|tu choisis} ?"]
+    acceptEn: ["Which cake {are you choosing|do you choose|will you choose|are you picking|do you pick|will you pick|do you want|would you like}?", "What cake {are you choosing|do you choose|will you choose|are you picking|do you want}?"]
+    grammar: ["fr:g:present-ir"]
+    cloze: choisissez
+    clozeWrong: [choisez, choisissent]
+
+  - id: b6-22
+    speaker: helene
+    batch: 6
+    t: Margaux réussit bien à l'école.
+    en: Margaux does well at school.
+    acceptEn: ["Margaux {does|is doing} well {at|in} school.", "Margaux {succeeds|is successful} at school."]
+    grammar: ["fr:g:present-ir"]
+    cloze: réussit
+    clozeWrong: [réussi, réussis]
+
+  - id: b6-23
+    speaker: theo
+    batch: 6
+    t: Je mets les livres dans les cartons.
+    en: I'm putting the books in the boxes.
+    acceptT: ["Je mets les livres dans les cartons."]
+    acceptEn: ["I {am putting|put|will put|am packing|pack} the books {in|into} the boxes."]
+    grammar: ["fr:g:present-irregular"]
+
+drills:
+  - { id: c1, type: chat, batch: 1, speaker: helene, prompt: "Vous venez d'où ?", promptEn: "Where are you from?", options: ["Je viens de Chicago.", "Vous venez de Chicago.", "Je vient de Chicago."], answer: 0, explain: "She asks with vous venez; you answer with je viens.", grammar: ["fr:g:present-irregular"] }
+  - { id: c2, type: chat, batch: 2, speaker: helene, prompt: "Qu'est-ce que vous prenez ?", promptEn: "What will you have?", options: ["Je prends un chocolat chaud.", "Vous prenez un chocolat chaud.", "Je prend un chocolat chaud."], answer: 0, explain: "Je prends, with an s.", grammar: ["fr:g:present-irregular"] }
+  - { id: c3, type: chat, batch: 3, speaker: theo, prompt: "Tu bois un café ?", promptEn: "Are you having a coffee?", options: ["Oui, je bois un café.", "Oui, tu bois un café.", "Oui, je buvons un café."], answer: 0, explain: "You are talking about yourself: je bois.", grammar: ["fr:g:present-irregular"] }
+  - { id: c4, type: chat, batch: 4, speaker: theo, prompt: "Tu peux m'aider ?", promptEn: "Can you help me?", options: ["Oui, je peux.", "Oui, tu peux.", "Oui, je peut."], answer: 0, explain: "Je peux ends in x.", grammar: ["fr:g:present-modals"] }
+  - { id: c5, type: chat, batch: 5, speaker: helene, prompt: "Vous connaissez le quartier ?", promptEn: "Do you know the neighborhood?", options: ["Non, je ne connais pas le quartier.", "Non, je ne sais pas le quartier.", "Non, je connais pas le quartier ne."], answer: 0, explain: "Places take connaître.", grammar: ["fr:g:savoir-connaitre"] }
+  - { id: c6, type: chat, batch: 6, speaker: margaux, prompt: "Tu pars déjà ?", promptEn: "Are you leaving already?", options: ["Oui, je pars à midi.", "Oui, je part à midi.", "Oui, tu pars à midi."], answer: 0, explain: "Je pars, with an s.", grammar: ["fr:g:present-ir"] }
+
+  - { id: f1, type: form, batch: 1, sentence: "Ils ___ à neuf heures.", en: "They come at nine.", answer: viennent, wrong: [vient, venent], grammar: ["fr:g:present-irregular"] }
+  - { id: f2, type: form, batch: 1, sentence: "Je ___ la caisse.", en: "I'm on the till.", answer: tiens, wrong: [tient, tenons], grammar: ["fr:g:present-irregular"], lemmas: [tenir] }
+  - { id: f3, type: form, batch: 2, sentence: "Nous ___ un café.", en: "We're having a coffee.", answer: prenons, wrong: [prendons, prennent], grammar: ["fr:g:present-irregular"] }
+  - { id: f4, type: form, batch: 2, sentence: "Ils ne ___ pas.", en: "They don't understand.", answer: comprennent, wrong: [comprenent, comprend], grammar: ["fr:g:present-irregular"] }
+  - { id: f5, type: form, batch: 3, sentence: "Vous ___ du thé ?", en: "Are you drinking tea?", answer: buvez, wrong: [boivez, boivent], grammar: ["fr:g:present-irregular"] }
+  - { id: f6, type: form, batch: 3, sentence: "Nous ___ Fourvière d'ici.", en: "We can see Fourvière from here.", answer: voyons, wrong: [voions, voient], grammar: ["fr:g:present-irregular"] }
+  - { id: f7, type: form, batch: 4, sentence: "Elles ___ parler à la radio.", en: "They want to talk on the radio.", answer: veulent, wrong: [voulent, veut], grammar: ["fr:g:present-modals"] }
+  - { id: f8, type: form, batch: 4, sentence: "Tu ___ payer à la caisse.", en: "You have to pay at the till.", answer: dois, wrong: [doit, devez], grammar: ["fr:g:present-modals"] }
+  - { id: f9, type: form, batch: 5, sentence: "Vous ___ où est la gare ?", en: "Do you know where the station is?", answer: savez, wrong: [connaissez, savons], grammar: ["fr:g:savoir-connaitre"] }
+  - { id: f10, type: form, batch: 5, sentence: "Je ___ cet auteur.", en: "I know this author.", answer: connais, wrong: [sais, connaît], grammar: ["fr:g:savoir-connaitre"] }
+  - { id: f11, type: form, batch: 6, sentence: "Nous ___ à sept heures.", en: "We finish at seven.", answer: finissons, wrong: [finons, finissent], grammar: ["fr:g:present-ir"] }
+  - { id: f12, type: form, batch: 6, sentence: "Je ___ à midi.", en: "I'm leaving at noon.", answer: pars, wrong: [part, partis], grammar: ["fr:g:present-ir"] }
+
+  - { id: t1, type: transform, batch: 1, minLevel: 1, instruction: "Rewrite with ils.", from: "Il vient souvent le samedi.", to: ["Ils viennent souvent le samedi."], grammar: ["fr:g:present-irregular"] }
+  - { id: t2, type: transform, batch: 2, minLevel: 1, instruction: "Rewrite with nous.", from: "Je prends un chocolat chaud.", to: ["Nous prenons un chocolat chaud."], grammar: ["fr:g:present-irregular"] }
+  - { id: t3, type: transform, batch: 3, minLevel: 2, instruction: "Rewrite with ils.", from: "Il boit beaucoup de café.", to: ["Ils boivent beaucoup de café."], grammar: ["fr:g:present-irregular"] }
+  - { id: t4, type: transform, batch: 4, minLevel: 1, instruction: "Rewrite with vous.", from: "Tu peux m'aider ?", to: ["Vous pouvez m'aider ?", "Pouvez-vous m'aider ?", "Est-ce que vous pouvez m'aider ?"], grammar: ["fr:g:present-modals"] }
+  - { id: t5, type: transform, batch: 5, minLevel: 2, instruction: "Rewrite with nous.", from: "Je connais tout le monde dans le quartier.", to: ["Nous connaissons tout le monde dans le quartier."], grammar: ["fr:g:savoir-connaitre"] }
+  - { id: t6, type: transform, batch: 6, minLevel: 2, instruction: "Rewrite with ils.", from: "Le client choisit un livre.", to: ["Les clients choisissent un livre."], grammar: ["fr:g:present-ir"] }
+
+  - { id: e1, type: spot-error, batch: 1, minLevel: 1, sentence: "Les clients *vient* à neuf heures.", fix: "Les clients viennent à neuf heures.", explain: "Les clients is ils: viennent.", grammar: ["fr:g:present-irregular"] }
+  - { id: e2, type: spot-error, batch: 3, minLevel: 1, sentence: "Nous *boivons* du thé.", fix: "Nous buvons du thé.", explain: "Boire: nous buvons, ils boivent.", grammar: ["fr:g:present-irregular"] }
+  - { id: e3, type: spot-error, batch: 4, minLevel: 1, sentence: "Vous devez *payez* à la caisse.", fix: "Vous devez payer à la caisse.", explain: "After devoir, the verb stays in the infinitive.", grammar: ["fr:g:present-modals"] }
+  - { id: e4, type: spot-error, batch: 5, minLevel: 1, sentence: "Je *sais* Théo.", fix: "Je connais Théo.", explain: "People take connaître.", grammar: ["fr:g:savoir-connaitre"] }
+  - { id: e5, type: spot-error, batch: 6, minLevel: 2, sentence: "Nous *finons* à sept heures.", fix: "Nous finissons à sept heures.", explain: "Finir adds -iss- in the plural.", grammar: ["fr:g:present-ir"] }
+
+  - { id: m1, type: minimal-pair, batch: 1, say: "ils viennent", options: ["il vient", "ils viennent"], answer: 1 }
+  - { id: m2, type: minimal-pair, batch: 2, say: "elle prend", options: ["elle prend", "elles prennent"], answer: 0 }
+  - { id: m3, type: minimal-pair, batch: 3, say: "ils boivent", options: ["il boit", "ils boivent"], answer: 1 }
+  - { id: m4, type: minimal-pair, batch: 4, say: "elle peut", options: ["elle peut", "elles peuvent"], answer: 0 }
+  - { id: m5, type: minimal-pair, batch: 6, say: "ils finissent", options: ["il finit", "ils finissent"], answer: 1 }
+
+  - { id: r1, type: register, batch: 4, instruction: "A customer you've never met looks lost. How do you offer help?", options: ["Je peux vous aider ?", "Tu veux un coup de main ?", "Je peux pas, désolé."], answer: 0, explain: "With a stranger in a shop, use vous." }
+  - { id: r2, type: register, batch: 5, instruction: "Théo, 24, asks if you know a good book. How do you answer him?", options: ["Tu connais ce roman ?", "Connaissez-vous ce roman, monsieur ?", "Je ne sais pas le roman."], answer: 0, explain: "Théo uses tu with people his age, so tu back is natural." }

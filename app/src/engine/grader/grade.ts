@@ -55,13 +55,16 @@ export function compileAnswers(patterns: string[], lang: GradeLang, cap = 4000):
 type Op = { kind: 'eq' | 'accent' | 'typo' | 'sub' | 'ins' | 'del'; e?: string; g?: string };
 
 // Spanish "tilde diacrítica": the accent tells apart two words that sound the same (qué/que, él/el).
-// Leaving it off is a spelling slip, so it gets the accent nudge, not a fail. Accents that move the
-// stress (está/esta, habló/hablo, papá/papa) make a different word and stay errors.
+// Leaving it off is a spelling slip, so it gets the accent nudge, not a fail. Accents that change the
+// sound (está/esta, habló/hablo, papá/papa; French parlé/parle) make a different word and stay errors.
 const ES_DIACRITIC = new Set([
   'él', 'tú', 'mí', 'té', 'sé', 'dé', 'sí', 'más', 'qué', 'cómo', 'dónde', 'cuándo', 'quién', 'quiénes',
   'cuál', 'cuáles', 'cuánto', 'cuánta', 'cuántos', 'cuántas', 'adónde', 'sólo', 'aún',
   'éste', 'ésta', 'éstos', 'éstas', 'ése', 'ésa', 'ésos', 'ésas', 'aquél', 'aquélla', 'aquéllos', 'aquéllas'
 ]);
+
+// French accents that only tell apart two words that sound the same (où/ou, à/a, là/la, sûr/sur)
+const FR_DIACRITIC = new Set(['à', 'où', 'là', 'çà', 'dû', 'sûr', 'sûre', 'sûrs', 'sûres', 'mûr', 'mûre', 'mûrs', 'mûres']);
 
 function tokenRelation(expected: string, got: string, ctx: GraderContext): 'eq' | 'accent' | 'typo' | 'sub' {
   if (expected === got) return 'eq';
@@ -69,6 +72,7 @@ function tokenRelation(expected: string, got: string, ctx: GraderContext): 'eq' 
   if (stripAccents(expected) === stripAccents(got)) {
     if (ctx.strictAccents) return 'sub';
     if (ctx.lang === 'es' && (ES_DIACRITIC.has(expected) || ES_DIACRITIC.has(got))) return 'accent';
+    if (ctx.lang === 'fr' && (FR_DIACRITIC.has(expected) || FR_DIACRITIC.has(got))) return 'accent';
     // a different real word that only differs by accents (esta/está, hablo/habló, a/à) is an error
     if (isReal(got)) return 'sub';
     return 'accent';

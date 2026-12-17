@@ -137,6 +137,8 @@ export function normalizeText(text: string, lang: GradeLang): string {
   if (lang === 'fr') {
     // split elisions: j'ai -> j' ai ; aujourd'hui -> aujourd' hui (consistent on both sides)
     s = s.replace(/(\p{L})'(?=\p{L})/gu, "$1' ");
+    // a dropped apostrophe ("qu est ce que", "m aider") is still an elision: no French word is a lone consonant
+    s = s.replace(/(^|\s)(qu|jusqu|lorsqu|puisqu|[jldnsmtc])\s+(?=[aeiouyhàâäéèêëîïôöùûüœæ])/gu, "$1$2' ");
   }
   s = s.replace(/'(?=\s|$)/g, lang === 'fr' ? "'" : '');
   return s.replace(/\s+/g, ' ').trim();

@@ -53,7 +53,9 @@ export const Cast = z.object({
   lang: Lang,
   setting: z.object({ name: z.string(), place: z.string(), premise: z.string() }),
   arc: z.record(z.string(), z.string()),
-  characters: z.array(Character)
+  characters: z.array(Character),
+  /** names that are not characters (pets, places, brands): never flagged as unknown words */
+  names: z.array(z.string()).default([])
 });
 export type Cast = z.infer<typeof Cast>;
 

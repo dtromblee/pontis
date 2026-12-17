@@ -1,3 +1,21 @@
 # Hand corrections applied on top of the generated lemmas.yaml by tools/content/build.ts.
-known: []
-forms: {}
+#
+# add:   core words the frequency sources lost or merged away; added as assumed A1 knowledge
+# known: lemmas a mid-beginner can be assumed to know
+# forms: surface forms that belong to a lemma (the generator sometimes split them off)
+add:
+  - { id: elle, pos: pron, en: [she, her, it], forms: [elles] }
+  - { id: eux, pos: pron, en: [them] }
+  - { id: ne, pos: adv, en: ["not (with pas)"] }
+  - { id: au, pos: prep, en: [to the, at the, in the], forms: [aux] }
+  - { id: sous, pos: prep, en: [under] }
+  - { id: "quelqu'un", pos: pron, en: [someone, somebody, anyone] }
+  - { id: "s'il", pos: conj, en: [if he, if it], forms: ["s'ils"] }
+known: [demi, demie, sauf, vacance]
+forms:
+  ce: [cet]
+dropForms:
+  souvenir: [de]
+  dame: [de, des]
+  nièce: [neveu, neveux]
+  par: [pars]
