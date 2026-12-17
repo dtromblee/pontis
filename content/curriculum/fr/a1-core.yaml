@@ -1,0 +1,17 @@
+# Hand-curated A1 core (entry knowledge for a mid-beginner), grouped by notional
+# domain (FEI inventory / Référentiel A1). Together with the ~450 highest-frequency
+# lemmas this forms the "known" set.
+identity: [nom, prénom, âge, an, année, homme, femme, garçon, fille, enfant, personne, gens, monsieur, madame, ami, amie, copain, copine, pays, ville, nationalité, français, anglais, américain, espagnol, étudiant, professeur, médecin, travail, grand, petit, beau, joli, jeune, vieux, sympa, sympathique, intelligent, blond, brun, mince, gros]
+family: [famille, père, mère, papa, maman, fils, frère, sœur, grand-père, grand-mère, oncle, tante, cousin, cousine, mari, bébé, chien, chat, parents]
+housing: [maison, appartement, chambre, cuisine, salle de bains, salon, porte, fenêtre, table, chaise, lit, canapé, étage, rue, jardin, clé, lumière, télévision, ordinateur, téléphone, livre, habiter, ouvrir, fermer, nettoyer]
+routines: [jour, nuit, matin, soir, après-midi, heure, minute, semaine, mois, aujourd'hui, hier, demain, tôt, tard, toujours, jamais, maintenant, après, avant, lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche, janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre, manger, dormir, travailler, étudier, arriver, partir, rentrer, réveiller]
+food: [nourriture, eau, café, thé, lait, pain, fruit, pomme, orange, banane, viande, poulet, poisson, œuf, riz, fromage, soupe, salade, légume, tomate, pomme de terre, sucre, sel, bière, vin, jus, restaurant, petit-déjeuner, déjeuner, dîner, bon, boire, prendre, cuisiner, faim, soif, assiette, verre, tasse, croissant, baguette]
+shopping: [magasin, marché, argent, euro, prix, acheter, vendre, payer, cher, vêtement, chemise, pantalon, chaussure, robe, jupe, veste, manteau, chapeau, couleur, rouge, bleu, vert, jaune, noir, blanc, gris, rose, violet, marron, nouveau]
+health: [corps, tête, œil, yeux, bouche, nez, oreille, main, bras, jambe, pied, cheveux, dent, ventre, malade, fatigué, bien, mal, hôpital]
+education: [école, classe, université, examen, leçon, question, réponse, mot, crayon, stylo, papier, cahier, apprendre, lire, écrire, comprendre, parler, langue]
+leisure: [musique, film, cinéma, sport, football, jeu, jouer, danser, chanter, nager, courir, marcher, voyager, plage, parc, fête, week-end, vacances, libre, amusant, ennuyeux]
+travel: [voiture, bus, train, avion, métro, vélo, taxi, aéroport, gare, hôtel, valise, billet, voyage, carte, gauche, droite, près, loin, ici, là]
+city: [banque, pharmacie, supermarché, église, musée, place, bureau, centre, coin, immeuble, boulangerie, poste]
+nature: [temps, soleil, pluie, neige, vent, chaud, froid, mer, montagne, rivière, arbre, fleur, ciel, printemps, été, automne, hiver]
+numbers: [zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix, onze, douze, vingt, trente, cent, mille, premier, deuxième, dernier]
+basics: [bonjour, salut, au revoir, merci, pardon, oui, non, très, beaucoup, peu, aussi, avec, sans, pour, dans, de, à, et, ou, mais, parce que, quand, où, quoi, qui, comment, combien, pourquoi, ce, mon, ton, son, notre, votre, je, tu, il, elle, nous, vous, ils, être, avoir, faire, aller, pouvoir, vouloir, aimer, savoir, connaître, voir, donner, dire, venir, mettre, chercher, trouver, attendre, appeler, aider, utiliser, il y a]

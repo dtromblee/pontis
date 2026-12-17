@@ -119,9 +119,13 @@ export const Lemma = z.object({
   id: z.string(),
   pos: Pos,
   gender: z.enum(['m', 'f', 'mf']).optional(),
-  en: z.array(z.string()).min(1),
+  /** dictionary glosses (Wiktionary-derived); authored skill words carry their own */
+  en: z.array(z.string()).default([]),
   cefr: Cefr,
   rank: z.number().int().optional(),
+  /** frequency score: mean log10 frequency across subtitles and wordfreq */
+  score: z.number().optional(),
+  vulgar: z.boolean().optional(),
   /** skill that introduces it; "known" = assumed A1 entry knowledge; "receptive" = stories/cloze only */
   intro: z.string(),
   domains: z.array(z.string()).default([]),

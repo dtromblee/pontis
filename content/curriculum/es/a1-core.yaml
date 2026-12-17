@@ -1,0 +1,17 @@
+# Hand-curated A1 core (entry knowledge for a mid-beginner), grouped by PCIC
+# notional domain. Together with the ~450 highest-frequency lemmas this forms
+# the "known" set; the A1 refresher skills and the placement test check it.
+identity: [nombre, apellido, edad, año, hombre, mujer, chico, chica, niño, niña, persona, gente, señor, señora, amigo, novio, novia, país, ciudad, nacionalidad, mexicano, español, inglés, americano, francés, estudiante, profesor, médico, trabajo, alto, bajo, guapo, feo, joven, viejo, simpático, inteligente, rubio, moreno, delgado, gordo, bonito]
+family: [familia, padre, madre, papá, mamá, hijo, hija, hermano, hermana, abuelo, abuela, tío, tía, primo, prima, esposo, esposa, bebé, perro, gato]
+housing: [casa, apartamento, departamento, cuarto, habitación, cocina, baño, sala, comedor, puerta, ventana, mesa, silla, cama, sofá, piso, calle, jardín, llave, luz, televisión, computadora, teléfono, libro, vivir, abrir, cerrar, limpiar]
+routines: [día, noche, mañana, tarde, hora, minuto, semana, mes, hoy, ayer, temprano, tarde#adv, siempre, nunca, ahora, después, antes, lunes, martes, miércoles, jueves, viernes, sábado, domingo, enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre, desayunar, comer, cenar, dormir, trabajar, estudiar, llegar, salir, volver, despertar]
+food: [comida, agua, café, té, leche, pan, fruta, manzana, naranja, plátano, carne, pollo, pescado, huevo, arroz, queso, sopa, ensalada, verdura, tomate, papa, azúcar, sal, cerveza, vino, jugo, restaurante, desayuno, almuerzo, cena, rico, beber, tomar, cocinar, hambre, sed, plato, vaso, taza, tortilla, taco]
+shopping: [tienda, mercado, dinero, peso, euro, precio, comprar, vender, pagar, caro, barato, ropa, camisa, pantalón, zapato, vestido, falda, chaqueta, abrigo, sombrero, color, rojo, azul, verde, amarillo, negro, blanco, gris, rosa, morado, café#adj, grande, pequeño, nuevo]
+health: [cuerpo, cabeza, ojo, boca, nariz, oreja, mano, brazo, pierna, pie, pelo, diente, estómago, enfermo, cansado, bien, mal, hospital, médico]
+education: [escuela, clase, universidad, examen, lección, pregunta, respuesta, palabra, lápiz, papel, cuaderno, aprender, leer, escribir, entender, hablar, idioma]
+leisure: [música, película, cine, deporte, fútbol, juego, jugar, bailar, cantar, nadar, correr, caminar, viajar, playa, parque, fiesta, fin de semana, vacaciones, libre, divertido, aburrido]
+travel: [coche, carro, autobús, camión, tren, avión, metro, bicicleta, taxi, aeropuerto, estación, hotel, maleta, boleto, viaje, mapa, izquierda, derecha, cerca, lejos, aquí, allí]
+city: [banco, farmacia, supermercado, iglesia, museo, plaza, oficina, centro, esquina, edificio]
+nature: [tiempo, sol, lluvia, nieve, viento, calor, frío, mar, montaña, río, árbol, flor, cielo, primavera, verano, otoño, invierno]
+numbers: [cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, veinte, treinta, cien, mil, primero, segundo, último]
+basics: [hola, adiós, gracias, perdón, sí, no, bueno, malo, muy, mucho, poco, también, tampoco, con, sin, para, por, en, de, a, y, o, pero, porque, cuando, dónde, qué, quién, cómo, cuánto, por qué, este, ese, aquel, mi, tu, su, nuestro, yo, tú, usted, él, ella, nosotros, ellos, ser, estar, tener, hacer, ir, poder, querer, gustar, hay, saber, conocer, ver, dar, decir, venir, poner, necesitar, buscar, encontrar, esperar, llamar, ayudar, usar]
