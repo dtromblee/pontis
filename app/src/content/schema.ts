@@ -393,6 +393,8 @@ export interface CourseSkillRef {
   available: boolean;
   batches: number;
   wordCount: number;
+  /** KCs this skill introduces (for strength bars without loading the skill) */
+  kcs: KcId[];
 }
 
 export interface CompiledCourse {
