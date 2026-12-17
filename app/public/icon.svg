@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1f2a44"/>
+  <!-- a stone arch bridge over water: Pontis, "of the bridge" -->
+  <path d="M64 300h384v36H64z" fill="#fbf7f0"/>
+  <path d="M96 336h64a96 96 0 0 1 192 0h64v52H96z" fill="#fbf7f0"/>
+  <path d="M160 336a96 96 0 0 1 192 0" fill="none" stroke="#e0a458" stroke-width="18"/>
+  <circle cx="256" cy="178" r="44" fill="#e0a458"/>
+  <path d="M84 424c40-14 72-14 112 0s72 14 112 0 72-14 112 0" fill="none" stroke="#7fa7c9" stroke-width="14" stroke-linecap="round"/>
+</svg>

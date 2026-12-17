@@ -92,7 +92,6 @@ export function completeLesson({ profile, lp, session, skill, now, today }: Comp
   for (const [k, sum] of summaries) {
     const prev = kcs[k];
     const grade: Grade = gradeFor(sum);
-    if (!prev) newWords += k.includes(':g:') ? 0 : 1;
     kcs[k] = {
       card: review(prev?.card, grade, now),
       seen: (prev?.seen ?? 0) + 1,
@@ -107,6 +106,9 @@ export function completeLesson({ profile, lp, session, skill, now, today }: Comp
       kcs[w.kc] = { card: review(undefined, Rating.Hard as Grade, now), seen: 0, wrong: 0, introducedAt: now };
     }
   }
+
+  // "new words" = words this lesson's intro cards taught, not assumed-known A1 words met for the first time
+  newWords = lesson.introduced.filter((k) => !k.includes(':g:') && !lp.kcs[k]).length;
 
   /* 2. crowns */
   const skills = { ...lp.skills };

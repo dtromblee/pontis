@@ -165,7 +165,8 @@ function drillSlot(type: string): SlotType | null {
 }
 
 function lowerFirst(tile: string, proper: Set<string>, lang: GradeLang): string {
-  if (tile === 'I' && lang === 'en') return tile;
+  // English I, I'm, I'll, I've, I'd stay capital
+  if (lang === 'en' && /^I(['’](m|ll|ve|d))?$/.test(tile)) return tile;
   if (proper.has(tile)) return tile;
   return tile.charAt(0).toLocaleLowerCase(lang) + tile.slice(1);
 }
