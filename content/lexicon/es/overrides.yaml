@@ -1,0 +1,23 @@
+# Hand corrections applied on top of the generated lemmas.yaml by tools/content/build.ts.
+#
+# add:   core words the frequency sources lost or merged away; added as assumed A1 knowledge
+# known: lemmas a mid-beginner can be assumed to know (entry assumptions: numbers 0–100,
+#        everyday words that are A1 in Mexico even when rarer in subtitles)
+# forms: surface forms that belong to a lemma (the generator sometimes split them off)
+add:
+  - { id: a, pos: prep, en: [to, at] }
+  - { id: sí, pos: adv, en: ["yes"] }
+  - { id: dieciséis, pos: num, en: [sixteen] }
+  - { id: diecisiete, pos: num, en: [seventeen] }
+  - { id: dieciocho, pos: num, en: [eighteen] }
+  - { id: diecinueve, pos: num, en: [nineteen] }
+  - { id: veintiuno, pos: num, en: [twenty-one], forms: [veintiún, veintiuna] }
+known: [don, doña, trece, catorce, quince, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa, ciento, cuidado]
+forms:
+  amigo: [amiga, amigas]
+  rico: [rica, ricas]
+  primo: [prima, primas]
+  encontrar: [encuentro, encuentras, encuentra, encuentran]
+  recordar: [recuerdo, recuerdas, recuerda, recuerdan]
+  medio: [media]
+  todo: [todos, todas, toda]

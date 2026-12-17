@@ -15,7 +15,7 @@ const kc = (w: string) => `es:w:${w}`;
 
 function word(lemma: string, en: string, batch: number, forms: string[] = []): CompiledWord {
   addLemma(lemma, 'es-s1u01', forms, [en]);
-  return { lemma, en: [en], batch, pairable: true, kc: kc(lemma) };
+  return { lemma, en: [en], batch, pairable: true, forms, focus: false, kc: kc(lemma) };
 }
 
 function item(id: string, t: string, en: string, batch: number, lemmas: string[], extra: Partial<CompiledItem> = {}): CompiledItem {

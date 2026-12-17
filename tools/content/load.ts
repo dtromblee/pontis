@@ -55,8 +55,30 @@ export function listYaml(dir: string): string[] {
   return fs.readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort().map((f) => path.join(dir, f));
 }
 
+/** Expand $NAME macros (longest names first) in answer patterns. */
+export function expandMacros(s: string, macros: Record<string, string>): string {
+  const names = Object.keys(macros).sort((a, b) => b.length - a.length);
+  let out = s;
+  for (const n of names) out = out.split(`$${n}`).join(macros[n]!);
+  if (/\$[A-Z_]+/.test(out)) throw new ContentError(`unknown macro in "${s}"`);
+  return out;
+}
+
 export function loadSkills(lang: Lang) {
-  return listYaml(path.join(CONTENT, 'skills', lang)).map((f) => ({ file: f, skill: parseWith(Skill, readYaml(f), f) }));
+  return listYaml(path.join(CONTENT, 'skills', lang)).map((f) => {
+    const skill = parseWith(Skill, readYaml(f), f);
+    const m = skill.macros;
+    try {
+      for (const it of skill.items) {
+        it.acceptT = it.acceptT.map((x) => expandMacros(x, m));
+        it.acceptEn = it.acceptEn.map((x) => expandMacros(x, m));
+      }
+      for (const d of skill.drills) if (d.type === 'transform') d.to = d.to.map((x) => expandMacros(x, m));
+    } catch (e) {
+      throw new ContentError(`${path.relative(ROOT, f)}: ${(e as Error).message}`);
+    }
+    return { file: f, skill };
+  });
 }
 
 export function loadStories(lang: Lang) {

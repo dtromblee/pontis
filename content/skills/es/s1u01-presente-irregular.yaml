@@ -1,0 +1,1412 @@
+id: es-s1u01
+lang: es
+
+macros:
+  FONDA: "{fonda|restaurant|diner|eatery|small restaurant|little restaurant|family restaurant}"
+  SL: "{set lunch|set menu|set meal|lunch special|comida corrida|fixed-price lunch|set lunch menu|daily special|lunch menu}"
+  GRANDMA: "{grandmother|grandma|granny|grandmom}"
+  YOU_WANT: "{Quieres|Quiere|Quiere usted|Usted quiere|Tú quieres|Quieren|Ustedes quieren|Queréis}"
+
+tips: |
+  ## Boot verbs
+
+  Many common verbs change their stem vowel when it is stressed. The change happens in
+  **yo, tú, él/ella/usted and ellos/ellas/ustedes**, but **not** in nosotros or vosotros,
+  where the stress moves to the ending. Draw a line around the forms that change and you
+  get the shape of a boot.
+
+  | | querer (e→ie) | poder (o→ue) | pedir (e→i) |
+  |---|---|---|---|
+  | yo | quiero | puedo | pido |
+  | tú | quieres | puedes | pides |
+  | él, ella, usted | quiere | puede | pide |
+  | nosotros | **queremos** | **podemos** | **pedimos** |
+  | vosotros | **queréis** | **podéis** | **pedís** |
+  | ellos, ustedes | quieren | pueden | piden |
+
+  - **e → ie**: querer, pensar, empezar, cerrar, entender, preferir, calentar, hervir
+  - **o → ue**: poder, volver, dormir, encontrar, recordar, costar, almorzar, probar
+    - **jugar** is the only u → ue verb: *juego, juegas, juega, jugamos, juegan*
+    - **oler** adds an h, because Spanish words don't start with *ue-*: *huelo, hueles, huele, olemos, huelen*
+  - **e → i**: pedir, servir, repetir, seguir (*sigo*); **freír** → *frío, fríes, fríe, freímos, fríen*
+
+  ::: tip
+  Nosotros never changes: *empezamos, podemos, pedimos*. "Empiezamos" is the most common
+  mistake in this skill, so expect it to come up.
+  :::
+
+  ## The -go verbs
+
+  Some verbs have an irregular **yo** form ending in **-go**. Several are also boot verbs in
+  the other forms.
+
+  | tener | venir | decir | hacer | poner | salir | traer | oír |
+  |---|---|---|---|---|---|---|---|
+  | tengo | vengo | digo | hago | pongo | salgo | traigo | oigo |
+  | tienes | vienes | dices | haces | pones | sales | traes | oyes |
+
+  ## Other irregular yo forms
+
+  - **conocer → conozco**, like most verbs in -cer and -cir: *ofrezco, agradezco, parezco, conduzco*
+  - **saber → sé**, **dar → doy**, **ver → veo**
+
+  ::: note Saber or conocer?
+  **Saber** is to know a fact, or to know *how to* do something: *Sé hacer tortillas.*
+  **Conocer** is to be familiar with a person, a place or a thing: *Conozco el mercado.*
+  :::
+
+  ## Mexico notes
+
+  - A **fonda** is a small family-run restaurant. At lunchtime many serve a **comida
+    corrida**: soup, rice, a main dish, a drink and dessert for one price.
+  - **La comida** is the big meal of the day, around 2 to 4 pm. **Almorzar** in Mexico often
+    means a late breakfast; in many other countries it means to have lunch.
+  - **Mesero/mesera** is the Mexican word for waiter (Spain: *camarero*). You **prender** the
+    stove (Spain: *encender*). A **limón** is the small green lime. **Jitomate** is the red tomato.
+  - **Ahorita** means right now… or in a little while. *Ahorita vuelvo* is "I'll be right back",
+    on Mexican time.
+
+scene:
+  - { speaker: chela, t: "Aquí todos comen a las dos.", en: "Here everyone eats at two." }
+  - { speaker: valeria, t: "Yo abro la fonda y mi abuela cocina.", en: "I open the fonda and my grandmother cooks." }
+  - { speaker: sofi, t: "¡Y yo pruebo el postre!", en: "And I taste the dessert!" }
+  - { speaker: chela, t: "Sofi siempre quiere postre.", en: "Sofi always wants dessert." }
+
+words:
+  # batch 1: e → ie
+  - { lemma: querer, focus: true, part: verb, en: [to want, to love], batch: 1, table: "quiero · quieres · quiere · queremos · quieren", example: "Quiero un café.", exampleEn: "I want a coffee." }
+  - { lemma: preferir, part: verb, en: [to prefer], batch: 1, forms: [prefiero, prefieres, prefiere, preferimos, preferís, prefieren], table: "prefiero · prefieres · prefiere · preferimos · prefieren", example: "Prefiero la sopa.", exampleEn: "I prefer the soup." }
+  - { lemma: fonda, part: noun, gender: f, en: [small restaurant, family-run eatery], batch: 1, forms: [fondas], example: "La fonda abre a las ocho.", exampleEn: "The fonda opens at eight." }
+  - { lemma: mesero, part: noun, gender: m, en: [waiter, server], batch: 1, forms: [mesera, meseros, meseras], region: "Mexico; Spain: camarero", example: "El mesero trae el agua.", exampleEn: "The waiter brings the water." }
+  - { lemma: cliente, part: noun, gender: mf, en: [customer, client], batch: 1, forms: [clientes, clienta, clientas] }
+  - { lemma: lleno, part: adj, en: [full], batch: 1, forms: [llena, llenos, llenas], example: "¡Estoy llena!", exampleEn: "I'm full!" }
+  - { lemma: mediodía, part: noun, gender: m, en: [midday, noon], batch: 1 }
+  # batch 2: o → ue
+  - { lemma: poder, focus: true, part: verb, en: [can, to be able to], batch: 2, table: "puedo · puedes · puede · podemos · pueden", example: "¿Puedo probar?", exampleEn: "Can I try?" }
+  - { lemma: costar, part: verb, en: [to cost], batch: 2, forms: [cuesta, cuestan, cuesto, cuestas, costamos], table: "cuesta · cuestan", example: "¿Cuánto cuesta?", exampleEn: "How much is it?" }
+  - { lemma: almorzar, part: verb, en: [to have lunch, to have a late breakfast (Mexico)], batch: 2, forms: [almuerzo, almuerzas, almuerza, almorzamos, almuerzan], table: "almuerzo · almuerzas · almuerza · almorzamos · almuerzan" }
+  - { lemma: probar, part: verb, en: [to try, to taste], batch: 2, forms: [pruebo, pruebas, prueba, probamos, prueban], table: "pruebo · pruebas · prueba · probamos · prueban" }
+  - { lemma: postre, part: noun, gender: m, en: [dessert], batch: 2, forms: [postres] }
+  - { lemma: caja, part: noun, gender: f, en: [cash register, box], batch: 2, forms: [cajas] }
+  - { lemma: ahorita, part: adv, en: [right now, in a little while], batch: 2, region: Mexico, mem: "Ahora + -ita: a 'little now', which can stretch surprisingly far.", example: "Ahorita vuelvo.", exampleEn: "I'll be right back." }
+  # batch 3: e → i
+  - { lemma: pedir, focus: true, part: verb, en: [to ask for, to order], batch: 3, table: "pido · pides · pide · pedimos · piden", example: "Pido la comida corrida.", exampleEn: "I'm ordering the set lunch." }
+  - { lemma: repetir, part: verb, en: [to repeat, to have seconds], batch: 3, forms: [repito, repites, repite, repetimos, repiten], table: "repito · repites · repite · repetimos · repiten" }
+  - { lemma: propina, part: noun, gender: f, en: [tip (money)], batch: 3, forms: [propinas] }
+  - { lemma: nieta, part: noun, gender: f, en: [granddaughter], batch: 3, forms: [nietas], example: "Valeria es la nieta de Chela.", exampleEn: "Valeria is Chela's granddaughter." }
+  - { lemma: salsa, part: noun, gender: f, en: [salsa, sauce], batch: 3, forms: [salsas], pairable: false }
+  - { lemma: picante, part: adj, en: [spicy], batch: 3, forms: [picantes] }
+  # batch 4: -go verbs
+  - { lemma: venir, focus: true, part: verb, en: [to come], batch: 4, table: "vengo · vienes · viene · venimos · vienen", example: "Vengo del mercado.", exampleEn: "I'm coming from the market." }
+  - { lemma: tortilla, part: noun, gender: f, en: [tortilla], batch: 4, forms: [tortillas], pairable: false }
+  - { lemma: frijol, part: noun, gender: m, en: [bean], batch: 4, forms: [frijoles], example: "Hago frijoles.", exampleEn: "I'm making beans." }
+  - { lemma: olla, part: noun, gender: f, en: [pot (for cooking)], batch: 4, forms: [ollas] }
+  - { lemma: estufa, part: noun, gender: f, en: [stove], batch: 4, forms: [estufas], region: "Mexico; Spain: cocina" }
+  - { lemma: delantal, part: noun, gender: m, en: [apron], batch: 4, forms: [delantales] }
+  - { lemma: prender, part: verb, en: [to turn on, to light], batch: 4, forms: [prendo, prendes, prende, prendemos, prenden], region: "Latin America; Spain: encender" }
+  # batch 5: other irregular yo forms
+  - { lemma: conocer, focus: true, part: verb, en: [to know (be familiar with)], batch: 5, table: "conozco · conoces · conoce · conocemos · conocen", example: "Conozco el mercado.", exampleEn: "I know the market." }
+  - { lemma: agradecer, part: verb, en: [to thank, to be grateful for], batch: 5, forms: [agradezco, agradeces, agradece, agradecemos, agradecen], table: "agradezco · agradeces · agradece" }
+  - { lemma: conducir, part: verb, en: [to drive], batch: 5, forms: [conduzco, conduces, conduce, conducimos, conducen], region: "Spain; Mexico: manejar", table: "conduzco · conduces · conduce" }
+  - { lemma: aguacate, part: noun, gender: m, en: [avocado], batch: 5, forms: [aguacates], mem: "From Nahuatl āhuacatl, like the English 'avocado'." }
+  - { lemma: cebolla, part: noun, gender: f, en: [onion], batch: 5, forms: [cebollas] }
+  - { lemma: limón, part: noun, gender: m, en: [lime, lemon], batch: 5, forms: [limones], mem: "In Mexico, a limón is the small green one: a lime." }
+  - { lemma: jitomate, part: noun, gender: m, en: [tomato], batch: 5, forms: [jitomates], region: "central Mexico; elsewhere: tomate" }
+  - { lemma: kilo, part: noun, gender: m, en: [kilo], batch: 5, forms: [kilos], pairable: false }
+  # batch 6: in Chela's kitchen
+  - { lemma: calentar, part: verb, en: [to heat (up)], batch: 6, forms: [caliento, calientas, calienta, calentamos, calientan] }
+  - { lemma: hervir, part: verb, en: [to boil], batch: 6, forms: [hiervo, hierves, hierve, hervimos, hierven] }
+  - { lemma: oler, part: verb, en: [to smell], batch: 6, forms: [huelo, hueles, huele, olemos, huelen], table: "huelo · hueles · huele · olemos · huelen", mem: "No Spanish word starts with ue-, so oler grows an h: huele." }
+  - { lemma: freír, part: verb, en: [to fry], batch: 6, forms: [frío, fríes, fríe, freímos, fríen], table: "frío · fríes · fríe · freímos · fríen" }
+  - { lemma: receta, part: noun, gender: f, en: [recipe], batch: 6, forms: [recetas] }
+  - { lemma: cocinero, part: noun, gender: m, en: [cook, chef], batch: 6, forms: [cocinera, cocineros, cocineras] }
+  - { lemma: chile, part: noun, gender: m, en: [chili pepper], batch: 6, forms: [chiles] }
+  - { lemma: caliente, part: adj, en: [hot (temperature)], batch: 6, forms: [calientes] }
+
+chunks:
+  - { lemma: comida corrida, en: [set lunch menu], batch: 1, forms: [comidas corridas], pairable: true }
+  - { lemma: otra vez, en: [again], batch: 3 }
+
+items:
+  # ---------------------------------------------------------------- batch 1
+  - id: b1-01
+    speaker: valeria
+    batch: 1
+    t: Quiero abrir la fonda temprano.
+    en: I want to open the fonda early.
+    acceptT: ["(Yo) quiero abrir la fonda temprano.", "(Yo) quiero abrir temprano la fonda."]
+    acceptEn: ["I want to open the $FONDA early."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: Quiero
+    clozeWrong: [Quero, Quiere]
+    wrongT: ["Quero abrir la fonda temprano.", "Quiere abrir la fonda temprano."]
+    wrongEn: ["I want to close the fonda early.", "She wants to open the fonda early."]
+
+  - id: b1-02
+    speaker: chela
+    batch: 1
+    t: La comida corrida empieza a la una.
+    en: The set lunch starts at one.
+    acceptEn: ["The $SL {starts|begins|is starting|is beginning} at {one|one o'clock|1:00|1 pm|1 p.m.}."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: empieza
+    clozeWrong: [empeza, empiezan]
+    wrongT: ["La comida corrida empeza a la una.", "La comida corrida empiezan a la una."]
+    why: "Empezar is e→ie: empieza. And in Mexico the set lunch really does start around one, with the rush at two."
+
+  - id: b1-03
+    speaker: sofi
+    batch: 1
+    t: Abuela, ¿qué prefieres, sopa o arroz?
+    en: Grandma, what do you prefer, soup or rice?
+    acceptT: ["Abuela, ¿qué {prefieres|prefiere|prefiere usted}, (la) sopa o (el) arroz?", "Abuela, ¿{prefieres|prefiere} (la) sopa o (el) arroz?"]
+    acceptEn: ["$GRANDMA, {what|which} {do|would} you prefer, soup or rice?", "$GRANDMA, do you prefer soup or rice?", "$GRANDMA, {what|which} do you like better, soup or rice?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: prefieres
+    clozeWrong: [preferes, prefiero]
+    wrongT: ["Abuela, ¿qué preferes, sopa o arroz?", "Abuela, ¿qué prefiero, sopa o arroz?"]
+
+  - id: b1-04
+    speaker: chela
+    batch: 1
+    t: Los clientes quieren agua.
+    en: The customers want water.
+    acceptEn: ["The {customers|clients|diners} {want|would like} (some) water."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: quieren
+    clozeWrong: [queren, quiere]
+    wrongT: ["Los clientes queren agua.", "Los clientes quiere agua."]
+    wrongEn: ["The customer wants water.", "The customers want food."]
+
+  - id: b1-05
+    speaker: valeria
+    batch: 1
+    t: Perdón, no entiendo.
+    en: Sorry, I don't understand.
+    acceptT: ["Perdón, (yo) no entiendo.", "Perdón, no (lo) entiendo."]
+    acceptEn: ["{Sorry|Excuse me|Pardon|Pardon me|I'm sorry}, I {do not|don't} understand.", "{Sorry|Excuse me|Pardon|Pardon me|I'm sorry}, I {do not|don't} get it."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: entiendo
+    clozeWrong: [entendo, entiende]
+
+  - id: b1-06
+    speaker: narrator
+    batch: 1
+    t: La fonda cierra a las seis.
+    en: The fonda closes at six.
+    acceptEn: ["The $FONDA {closes|is closing|shuts} at {six|six o'clock|6:00|6 pm|6 p.m.}."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: cierra
+    clozeWrong: [cera, cierran]
+    wrongT: ["La fonda cera a las seis.", "La fonda cierran a las seis."]
+
+  - id: b1-07
+    speaker: chela
+    batch: 1
+    t: El mesero piensa que hay más clientes hoy.
+    en: The waiter thinks there are more customers today.
+    acceptEn: ["The {waiter|server} thinks (that) there are more {customers|clients} today.", "Today the {waiter|server} thinks (that) there are more {customers|clients}."]
+    grammar: ["es:g:present-stem-e-ie"]
+    minLevel: 1
+
+  - id: b1-08
+    speaker: valeria
+    batch: 1
+    t: Prefiero trabajar en la fonda.
+    en: I prefer to work at the fonda.
+    acceptT: ["(Yo) prefiero trabajar en la fonda."]
+    acceptEn: ["I prefer {to work|working} {at|in} the $FONDA.", "I'd rather work {at|in} the $FONDA."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: Prefiero
+    clozeWrong: [Prefero, Prefiere]
+
+  - id: b1-09
+    speaker: sofi
+    batch: 1
+    t: ¡Estoy llena!
+    en: I'm full!
+    acceptT: ["¡(Yo) estoy {llena|lleno}!"]
+    acceptEn: ["I am {full|stuffed}!"]
+    wrongT: ["¡Soy llena!", "¡Estoy lleno de!"]
+    why: "Sofi is a girl, so she says llena; a boy would say lleno. And it's estar, because being full is a state, not who you are."
+
+  - id: b1-10
+    speaker: chela
+    batch: 1
+    t: La fonda está llena a mediodía.
+    en: The fonda is full at midday.
+    acceptEn: ["The $FONDA is {full|packed} at {midday|noon|lunchtime}.", "At {midday|noon|lunchtime} the $FONDA is {full|packed}."]
+    wrongT: ["La fonda es llena a mediodía.", "La fonda está lleno a mediodía."]
+
+  - id: b1-11
+    speaker: valeria
+    batch: 1
+    t: ¿Empezamos?
+    en: Shall we start?
+    acceptT: ["¿(Nosotros) empezamos?", "¿{Comenzamos|Empezamos} ya?"]
+    acceptEn: ["{Shall|Should} we {start|begin}?", "{Do|Are} we {start|starting|begin|beginning}?", "Let's {start|begin}?", "{Shall|Should} we get started?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: Empezamos
+    clozeWrong: [Empiezamos, Empiezan]
+    why: "Nosotros keeps the plain e: empezamos, never empiezamos. A present-tense question like this is how Spanish says 'shall we…?'"
+
+  - id: b1-12
+    speaker: narrator
+    batch: 1
+    t: Los meseros quieren comer a las cinco.
+    en: The waiters want to eat at five.
+    acceptEn: ["The {waiters|servers} want to eat at {five|five o'clock|5:00|5 pm|5 p.m.}."]
+    grammar: ["es:g:present-stem-e-ie"]
+
+  - id: b1-13
+    speaker: chela
+    batch: 1
+    t: ¿Usted quiere la comida corrida?
+    en: Do you want the set lunch?
+    acceptT: ["¿$YOU_WANT la comida corrida?"]
+    acceptEn: ["{Do you want|Would you like} the $SL?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    wrongT: ["¿Usted quieres la comida corrida?", "¿Usted queremos la comida corrida?"]
+    why: "Chela uses usted with customers. Usted takes the same verb form as él and ella: quiere."
+
+  - id: b1-14
+    speaker: valeria
+    batch: 1
+    t: Pienso abrir más temprano.
+    en: I'm thinking of opening earlier.
+    acceptT: ["(Yo) pienso abrir más temprano."]
+    acceptEn: ["I am thinking {of|about} opening earlier.", "I {plan|intend|am planning} to open earlier."]
+    grammar: ["es:g:present-stem-e-ie"]
+    why: "Pensar + infinitive means to plan or intend to do something."
+    minLevel: 1
+
+  - id: b1-15
+    speaker: sofi
+    batch: 1
+    t: Mi abuela cierra la puerta.
+    en: My grandmother closes the door.
+    acceptEn: ["My $GRANDMA {closes|is closing|shuts|is shutting} the door."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: cierra
+    clozeWrong: [cerra, cierro]
+
+  - id: b1-16
+    speaker: chela
+    batch: 1
+    t: ¿A qué hora empieza la comida?
+    en: What time does lunch start?
+    acceptEn: ["{What time|At what time|When} does {lunch|the meal|the food} {start|begin}?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    why: "In Mexico, la comida is the big meal of the day, eaten around 2 to 4 pm, so 'lunch' is the closest English word."
+
+  # ---------------------------------------------------------------- batch 2
+  - id: b2-01
+    speaker: chela
+    batch: 2
+    t: ¿Cuánto cuesta la comida corrida?
+    en: How much is the set lunch?
+    acceptEn: ["How much is the $SL?", "How much does the $SL cost?", "What does the $SL cost?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: cuesta
+    clozeWrong: [costa, cuestan]
+    wrongT: ["¿Cuánto costa la comida corrida?", "¿Cuánto cuestan la comida corrida?"]
+
+  - id: b2-02
+    speaker: valeria
+    batch: 2
+    t: Cuesta ochenta pesos.
+    en: It costs eighty pesos.
+    acceptEn: ["It {costs|is} {eighty|80} pesos.", "{Eighty|80} pesos."]
+    grammar: ["es:g:present-stem-o-ue"]
+    wrongEn: ["It costs eighteen pesos.", "They cost eighty pesos."]
+
+  - id: b2-03
+    speaker: sofi
+    batch: 2
+    t: ¿Puedo probar el postre?
+    en: Can I try the dessert?
+    acceptT: ["¿(Yo) puedo probar el postre?"]
+    acceptEn: ["{Can|May|Could} I {try|taste|have a taste of} the dessert?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: Puedo
+    clozeWrong: [Podo, Puede]
+    wrongT: ["¿Podo probar el postre?", "¿Puede probar el postre?"]
+
+  - id: b2-04
+    speaker: chela
+    batch: 2
+    t: Almorzamos a las once.
+    en: We have brunch at eleven.
+    acceptT: ["(Nosotros) almorzamos a las once."]
+    acceptEn: ["We {have|eat} {brunch|lunch|a late breakfast} at {eleven|11|11:00|eleven o'clock|11 am|11 a.m.}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: Almorzamos
+    clozeWrong: [Almuerzamos, Almuerzan]
+    why: "Almorzamos keeps the o (nosotros never changes). In Mexico almorzar is often a late breakfast around eleven; in much of Latin America it means lunch."
+
+  - id: b2-05
+    speaker: valeria
+    batch: 2
+    t: Yo almuerzo en la fonda todos los días.
+    en: I have lunch at the fonda every day.
+    acceptT: ["(Yo) almuerzo en la fonda todos los días.", "Todos los días (yo) almuerzo en la fonda."]
+    acceptEn: ["I {have|eat} {lunch|brunch|a late breakfast} {at|in} the $FONDA every day.", "Every day I {have|eat} {lunch|brunch|a late breakfast} {at|in} the $FONDA."]
+    grammar: ["es:g:present-stem-o-ue"]
+    wrongT: ["Yo almorzo en la fonda todos los días.", "Yo almuerza en la fonda todos los días."]
+    lemmas: [almorzar]
+
+  - id: b2-06
+    speaker: chela
+    batch: 2
+    t: Ahorita vuelvo.
+    en: I'll be right back.
+    acceptT: ["{Ahorita|Ahora|Ya|Enseguida} {vuelvo|regreso}.", "{Vuelvo|Regreso} {ahorita|enseguida|en seguida|ahora}."]
+    acceptEn: ["I'll be right back.", "I'll be back {in a minute|in a moment|in a second|in a bit|soon|shortly}.", "I'll {come|get} back {right away|in a minute|in a moment|soon}.", "I am coming right back.", "Be right back.", "Back in a {minute|moment|second}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    why: "Spanish often uses the present for the immediate future. Ahorita is very Mexican: 'right now'… or 'in a while'."
+
+  - id: b2-07
+    speaker: sofi
+    batch: 2
+    t: Mateo no puede dormir.
+    en: Mateo can't sleep.
+    acceptEn: ["Mateo {cannot|is not able to|is unable to} sleep."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: puede
+    clozeWrong: [pode, pueden]
+
+  - id: b2-08
+    speaker: valeria
+    batch: 2
+    t: ¿Cuánto cuestan los postres?
+    en: How much are the desserts?
+    acceptEn: ["How much are the desserts?", "How much do the desserts cost?", "What do the desserts cost?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: cuestan
+    clozeWrong: [costan, cuesta]
+
+  - id: b2-09
+    speaker: chela
+    batch: 2
+    t: No encuentro la llave de la caja.
+    en: I can't find the key to the cash register.
+    acceptT: ["(Yo) no encuentro la llave de la caja."]
+    acceptEn: ["I {cannot|do not} find the key {to|for|of} the {cash register|register|till|cash box|box}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [encontrar]
+    why: "No encuentro is literally 'I don't find'; English says 'I can't find'."
+    minLevel: 1
+
+  - id: b2-10
+    speaker: narrator
+    batch: 2
+    t: Valeria vuelve a la fonda a las tres.
+    en: Valeria returns to the fonda at three.
+    acceptEn: ["Valeria {returns|comes back|goes back|gets back|is coming back|is going back} to the $FONDA at {three|three o'clock|3:00|3 pm|3 p.m.}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: vuelve
+    clozeWrong: [volve, vuelven]
+
+  - id: b2-11
+    speaker: sofi
+    batch: 2
+    t: Jugamos en la calle después.
+    en: We play in the street afterwards.
+    acceptT: ["(Nosotros) jugamos en la calle después.", "Después (nosotros) jugamos en la calle."]
+    acceptEn: ["We {play|are playing|will play|are going to play} {in|on} the street {afterwards|afterward|later|after}.", "{Afterwards|Afterward|Later} we {play|are playing|will play} {in|on} the street."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: Jugamos
+    clozeWrong: [Juegamos, Juegan]
+
+  - id: b2-12
+    speaker: sofi
+    batch: 2
+    t: Yo juego con el gato de la fonda.
+    en: I play with the fonda's cat.
+    acceptT: ["(Yo) juego con el gato de la fonda."]
+    acceptEn: ["I {play|am playing} with the {fonda's|restaurant's|diner's} cat.", "I {play|am playing} with the cat {of|from|at} the $FONDA."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: juego
+    clozeWrong: [jugo, juega]
+    wrongT: ["Yo jugo con el gato de la fonda.", "Yo juega con el gato de la fonda."]
+    why: "Jugar is the only verb where u becomes ue: juego. (Jugo is a word too: it means juice!)"
+
+  - id: b2-13
+    speaker: chela
+    batch: 2
+    t: ¿Recuerdas el precio del postre?
+    en: Do you remember the price of the dessert?
+    acceptT: ["¿{Recuerdas|Recuerda|Recuerda usted|Usted recuerda|Recuerdan|Recordáis} el precio del postre?", "¿{Te acuerdas|Se acuerda} del precio del postre?"]
+    acceptEn: ["Do you remember the {price of the dessert|dessert's price|dessert price}?", "Do you recall the {price of the dessert|dessert's price|dessert price}?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [recordar]
+    minLevel: 1
+
+  - id: b2-14
+    speaker: valeria
+    batch: 2
+    t: Hoy podemos cerrar temprano.
+    en: Today we can close early.
+    acceptT: ["Hoy (nosotros) podemos cerrar temprano.", "(Nosotros) podemos cerrar temprano hoy."]
+    acceptEn: ["Today we can close early.", "We can close early today.", "Today we are able to close early."]
+    grammar: ["es:g:present-stem-o-ue", "es:g:present-stem-e-ie"]
+    cloze: podemos
+    clozeWrong: [puedemos, pueden]
+
+  - id: b2-15
+    speaker: chela
+    batch: 2
+    t: Pruebo la sopa y está rica.
+    en: I taste the soup and it's delicious.
+    acceptT: ["(Yo) pruebo la sopa y está rica."]
+    acceptEn: ["I {taste|try} the soup and it {is|tastes} {delicious|good|tasty|great|yummy}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [rico]
+    cloze: Pruebo
+    clozeWrong: [Probo, Prueba]
+    why: "Estar rico is 'to taste good', for food. Ser rico means to be rich."
+
+  - id: b2-16
+    speaker: sofi
+    batch: 2
+    t: ¿Puedes jugar conmigo?
+    en: Can you play with me?
+    acceptT: ["¿{Puedes|Puede|Puede usted|Pueden|Podéis} jugar conmigo?"]
+    acceptEn: ["{Can|Could|Will|Would} you play with me?"]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  # ---------------------------------------------------------------- batch 3
+  - id: b3-01
+    speaker: chela
+    batch: 3
+    t: Valeria es mi nieta.
+    en: Valeria is my granddaughter.
+    acceptEn: ["Valeria is my granddaughter."]
+    wrongT: ["Valeria está mi nieta.", "Valeria es mi nieto."]
+
+  - id: b3-02
+    speaker: valeria
+    batch: 3
+    t: ¿Qué pides?
+    en: What are you ordering?
+    acceptT: ["¿Qué {pides|pide|pide usted|piden|pedís}?", "¿Usted qué pide?", "¿Tú qué pides?"]
+    acceptEn: ["What {are you ordering|do you order|will you order|are you going to order|are you getting|are you having|will you have}?", "What do you want to order?"]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: pides
+    clozeWrong: [pedes, pido]
+    why: "Pedir is to ask for something, or to order food. To ask a question is preguntar."
+
+  - id: b3-03
+    speaker: sofi
+    batch: 3
+    t: Yo pido sopa y agua.
+    en: I'm ordering soup and water.
+    acceptT: ["(Yo) pido (una) sopa y (un) agua."]
+    acceptEn: ["I {am ordering|order|will order|will have|am having|am getting|ask for|am asking for} soup and water."]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: pido
+    clozeWrong: [pedo, pide]
+    wrongT: ["Yo pide sopa y agua.", "Yo pedo sopa y agua."]
+    why: "Careful with the yo form: it's pido. (The form without the i is a rude word, so this one is worth getting right.)"
+
+  - id: b3-04
+    speaker: chela
+    batch: 3
+    t: La salsa es muy picante.
+    en: The salsa is very spicy.
+    acceptT: ["La salsa {es|está} muy picante."]
+    acceptEn: ["The {salsa|sauce} is {very|really|super} {spicy|hot}."]
+    altT: ["La salsa está muy picante."]
+    wrongT: ["La salsa es mucho picante.", "La salsa es muy picanta."]
+    why: "Both es and está work here: es picante says this salsa is a spicy kind; está picante says it turned out spicy today. Picante is the same for masculine and feminine."
+
+  - id: b3-05
+    speaker: valeria
+    batch: 3
+    t: Los clientes piden la cuenta.
+    en: The customers ask for the bill.
+    acceptEn: ["The {customers|clients|diners} {ask for|are asking for|request} the {bill|check}."]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: piden
+    clozeWrong: [peden, pide]
+
+  - id: b3-06
+    speaker: chela
+    batch: 3
+    t: ¿Me repite, por favor?
+    en: Could you repeat that, please?
+    acceptT: ["¿Me {repite|repites|lo repite|lo repites}, por favor?", "¿{Puede|Puedes} repetir, por favor?", "¿Me {puede|puedes} repetir, por favor?"]
+    acceptEn: ["{Can|Could|Would|Will} you repeat [that|it], please?", "Please repeat [that|it].", "Repeat [that|it], please."]
+    grammar: ["es:g:present-stem-e-i"]
+    hints: { "me": "(for) me" }
+    why: "A present-tense question is a soft, polite request in Mexican Spanish. ¿Me repite? is 'would you repeat that for me?'"
+
+  - id: b3-07
+    speaker: valeria
+    batch: 3
+    t: Mateo siempre repite el postre.
+    en: Mateo always has seconds of dessert.
+    acceptT: ["Mateo siempre repite (el) postre."]
+    acceptEn: ["Mateo always {has|gets|takes|asks for} seconds of (the) dessert.", "Mateo always {has|gets} (the) dessert twice.", "Mateo always has {another|more} dessert."]
+    grammar: ["es:g:present-stem-e-i"]
+    why: "At the table, repetir means to have seconds. ¿Repites? = 'Want seconds?'"
+    minLevel: 1
+
+  - id: b3-08
+    speaker: chela
+    batch: 3
+    t: La propina es para los meseros.
+    en: The tip is for the waiters.
+    acceptEn: ["The {tip|tips} {is|are} for the {waiters|servers|waitstaff}."]
+    wrongT: ["La propina está para los meseros.", "La propina es por los meseros."]
+
+  - id: b3-09
+    speaker: valeria
+    batch: 3
+    t: ¿Sigues en la fonda?
+    en: Are you still at the fonda?
+    acceptT: ["¿{Sigues|Sigue|Sigue usted|Siguen|Seguís} en la fonda?", "¿Todavía {estás|está|están|estáis} en la fonda?", "¿{Estás|Está|Están} todavía en la fonda?"]
+    acceptEn: ["Are you still {at|in} the $FONDA?"]
+    grammar: ["es:g:present-stem-e-i"]
+    why: "Seguir + a place means 'to still be' somewhere. Seguir is e→i, with a spelling change in yo: sigo."
+    minLevel: 1
+
+  - id: b3-10
+    speaker: chela
+    batch: 3
+    t: Mi nieta siempre pide salsa.
+    en: My granddaughter always asks for salsa.
+    acceptEn: ["My granddaughter always {asks for|orders|requests|wants} {salsa|sauce|hot sauce}."]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: pide
+    clozeWrong: [pede, piden]
+
+  - id: b3-11
+    speaker: chela
+    batch: 3
+    t: "Repito: la comida corrida cuesta ochenta pesos."
+    en: "I repeat: the set lunch costs eighty pesos."
+    acceptT: ["Repito: la comida corrida cuesta ochenta pesos.", "Repito: la comida corrida cuesta 80 pesos."]
+    acceptEn: ["I repeat: the $SL {costs|is} {eighty|80} pesos.", "Again: the $SL {costs|is} {eighty|80} pesos."]
+    grammar: ["es:g:present-stem-e-i", "es:g:present-stem-o-ue"]
+    minLevel: 2
+
+  - id: b3-12
+    speaker: valeria
+    batch: 3
+    t: Los meseros sirven la sopa.
+    en: The waiters serve the soup.
+    acceptEn: ["The {waiters|servers} {serve|are serving} the soup."]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: sirven
+    clozeWrong: [serven, sirve]
+    wrongT: ["Los meseros serven la sopa.", "Los meseros sirve la sopa."]
+
+  - id: b3-13
+    speaker: narrator
+    batch: 3
+    t: Sofi pide perdón.
+    en: Sofi apologizes.
+    acceptEn: ["Sofi {apologizes|apologises|is apologizing|is apologising|says sorry|is saying sorry|asks for forgiveness|asks forgiveness}."]
+    grammar: ["es:g:present-stem-e-i"]
+    why: "Pedir perdón, literally 'to ask for forgiveness', is how Spanish says 'to apologize'."
+
+  - id: b3-14
+    speaker: chela
+    batch: 3
+    t: ¿Dejamos propina?
+    en: Shall we leave a tip?
+    acceptT: ["¿(Nosotros) dejamos (una) propina?"]
+    acceptEn: ["{Shall|Should|Do} we leave a tip?", "Are we leaving a tip?"]
+
+  - id: b3-15
+    speaker: sofi
+    batch: 3
+    t: ¡Otra vez salsa picante!
+    en: Spicy salsa again!
+    acceptT: ["¡Otra vez salsa picante!", "¡Salsa picante otra vez!", "¡De nuevo salsa picante!"]
+    acceptEn: ["{Spicy|Hot} {salsa|sauce} again!", "Again {spicy|hot} {salsa|sauce}!"]
+
+  - id: b3-16
+    speaker: valeria
+    batch: 3
+    t: No sirven café después de las seis.
+    en: They don't serve coffee after six.
+    acceptEn: ["They {do not|don't} serve coffee after {six|six o'clock|6:00|6 pm|6 p.m.}.", "{No coffee is served|Coffee is not served} after {six|six o'clock|6:00|6 pm|6 p.m.}."]
+    grammar: ["es:g:present-stem-e-i"]
+    why: "The ellos form with no subject is the impersonal 'they', as in English 'they don't serve…'."
+    minLevel: 1
+
+  # ---------------------------------------------------------------- batch 4
+  - id: b4-01
+    speaker: chela
+    batch: 4
+    t: Vengo del mercado.
+    en: I'm coming from the market.
+    acceptT: ["(Yo) vengo del mercado."]
+    acceptEn: ["I {am coming|come|have come|am back} from the market.", "I'm just back from the market."]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Vengo
+    clozeWrong: [Veno, Viene]
+    why: "Venir has an irregular yo form, vengo, and is e→ie elsewhere: vienes, viene, vienen."
+
+  - id: b4-02
+    speaker: valeria
+    batch: 4
+    t: ¿Vienes a la fonda mañana?
+    en: Are you coming to the fonda tomorrow?
+    acceptT: ["¿{Vienes|Viene|Viene usted|Usted viene|Vienen|Venís} a la fonda mañana?", "¿Mañana {vienes|viene|vienen} a la fonda?"]
+    acceptEn: ["Are you coming to the $FONDA tomorrow?", "{Will you come|Do you come} to the $FONDA tomorrow?", "Tomorrow are you coming to the $FONDA?"]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Vienes
+    clozeWrong: [Venes, Vengo]
+
+  - id: b4-03
+    speaker: chela
+    batch: 4
+    t: Pongo las tortillas en la mesa.
+    en: I put the tortillas on the table.
+    acceptT: ["(Yo) pongo las tortillas en la mesa."]
+    acceptEn: ["I {put|am putting|place|set} the tortillas on the table."]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Pongo
+    clozeWrong: [Pono, Pone]
+    wrongT: ["Pono las tortillas en la mesa.", "Pone las tortillas en la mesa."]
+
+  - id: b4-04
+    speaker: sofi
+    batch: 4
+    t: Salgo a jugar.
+    en: I'm going out to play.
+    acceptT: ["(Yo) salgo a jugar."]
+    acceptEn: ["I {am going out|go out|am heading out|am going outside|go outside} to play."]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Salgo
+    clozeWrong: [Salo, Sale]
+
+  - id: b4-05
+    speaker: chela
+    batch: 4
+    t: Hago frijoles todos los días.
+    en: I make beans every day.
+    acceptT: ["(Yo) hago frijoles todos los días.", "Todos los días (yo) hago frijoles."]
+    acceptEn: ["I {make|cook|prepare} beans every day.", "Every day I {make|cook|prepare} beans."]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Hago
+    clozeWrong: [Haco, Hace]
+
+  - id: b4-06
+    speaker: valeria
+    batch: 4
+    t: ¿Traigo más tortillas?
+    en: Shall I bring more tortillas?
+    acceptT: ["¿(Yo) traigo más tortillas?"]
+    acceptEn: ["{Shall|Should|Do} I bring more tortillas?", "Do you want me to bring more tortillas?"]
+    grammar: ["es:g:present-yo-go"]
+    cloze: Traigo
+    clozeWrong: [Trao, Trae]
+    why: "A yo question in the present ('¿Traigo…?') is how Spanish offers to do something: shall I…?"
+
+  - id: b4-07
+    speaker: chela
+    batch: 4
+    t: Prendo la estufa a las siete.
+    en: I turn on the stove at seven.
+    acceptT: ["(Yo) {prendo|enciendo} la {estufa|cocina} a las siete."]
+    acceptEn: ["I {turn on the stove|turn the stove on|light the stove|switch on the stove|switch the stove on} at {seven|seven o'clock|7:00|7 am|7 a.m.}."]
+    why: "In Mexico you prender the stove, the lights or the TV. In Spain they say encender, and the stove is la cocina."
+
+  - id: b4-08
+    speaker: sofi
+    batch: 4
+    t: ¿Oyes la olla?
+    en: Do you hear the pot?
+    acceptT: ["¿{Oyes|Oye|Oye usted|Oyen|Oís} la olla?"]
+    acceptEn: ["{Do|Can} you hear the pot?"]
+    grammar: ["es:g:present-yo-go"]
+    why: "Oír: oigo, oyes, oye, oímos, oyen. The y appears between vowels."
+
+  - id: b4-09
+    speaker: chela
+    batch: 4
+    t: Siempre digo la verdad.
+    en: I always tell the truth.
+    acceptT: ["(Yo) siempre digo la verdad.", "(Yo) digo siempre la verdad."]
+    acceptEn: ["I always {tell|say} the truth."]
+    grammar: ["es:g:present-yo-go"]
+    cloze: digo
+    clozeWrong: [dico, dice]
+
+  - id: b4-10
+    speaker: valeria
+    batch: 4
+    t: Mi abuela tiene un delantal rojo.
+    en: My grandmother has a red apron.
+    acceptEn: ["My $GRANDMA has a red apron."]
+    wrongT: ["Mi abuela tiene un delantal roja.", "Mi abuela tiene una delantal rojo."]
+
+  - id: b4-11
+    speaker: chela
+    batch: 4
+    t: Pongo los frijoles en la olla.
+    en: I put the beans in the pot.
+    acceptT: ["(Yo) pongo los frijoles en la olla."]
+    acceptEn: ["I {put|am putting|place} the beans in the pot."]
+    grammar: ["es:g:present-yo-go"]
+
+  - id: b4-12
+    speaker: sofi
+    batch: 4
+    t: Mateo dice que tiene hambre.
+    en: Mateo says he's hungry.
+    acceptEn: ["Mateo says (that) he is hungry."]
+    grammar: ["es:g:present-yo-go"]
+    why: "Tener hambre is 'to be hungry', literally 'to have hunger'."
+
+  - id: b4-13
+    speaker: valeria
+    batch: 4
+    t: ¿A qué hora sales?
+    en: What time do you leave?
+    acceptT: ["¿A qué hora {sales|sale|sale usted|salen|salís}?"]
+    acceptEn: ["{What time|At what time|When} {do you leave|are you leaving|do you get off|do you finish|do you go out|are you going out}?"]
+    grammar: ["es:g:present-yo-go"]
+
+  - id: b4-14
+    speaker: chela
+    batch: 4
+    t: Traigo mi delantal y mi olla.
+    en: I bring my apron and my pot.
+    acceptT: ["(Yo) traigo mi delantal y mi olla."]
+    acceptEn: ["I {bring|am bringing|will bring} my apron and my pot."]
+    grammar: ["es:g:present-yo-go"]
+    minLevel: 1
+
+  - id: b4-15
+    speaker: narrator
+    batch: 4
+    t: Chela pone la olla en la estufa.
+    en: Chela puts the pot on the stove.
+    acceptEn: ["Chela {puts|is putting|places|sets} the pot on the stove."]
+    grammar: ["es:g:present-yo-go"]
+
+  - id: b4-16
+    speaker: sofi
+    batch: 4
+    t: ¿Cuánto cuestan las tortillas?
+    en: How much are the tortillas?
+    acceptEn: ["How much are the tortillas?", "How much do the tortillas cost?", "What do the tortillas cost?"]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  # ---------------------------------------------------------------- batch 5
+  - id: b5-01
+    speaker: chela
+    batch: 5
+    t: Conozco el mercado muy bien.
+    en: I know the market very well.
+    acceptT: ["(Yo) conozco (muy bien) el mercado (muy bien)."]
+    acceptEn: ["I know the market {very|really} well."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Conozco
+    clozeWrong: [Conoco, Sé]
+    wrongT: ["Sé el mercado muy bien.", "Conoco el mercado muy bien."]
+
+  - id: b5-02
+    speaker: valeria
+    batch: 5
+    t: No sé cuánto cuesta el kilo de aguacate.
+    en: I don't know how much a kilo of avocados costs.
+    acceptT: ["(Yo) no sé cuánto cuesta el kilo de {aguacate|aguacates}."]
+    acceptEn: ["I {do not|don't} know how much {a|the|one} kilo of {avocado|avocados} {costs|is}.", "I {do not|don't} know what {a|the|one} kilo of {avocado|avocados} costs."]
+    grammar: ["es:g:present-yo-irregular", "es:g:present-stem-o-ue"]
+    minLevel: 1
+
+  - id: b5-03
+    speaker: chela
+    batch: 5
+    t: Le agradezco mucho.
+    en: Thank you very much.
+    acceptT: ["Le agradezco mucho.", "Se lo agradezco mucho.", "Muchas gracias."]
+    acceptEn: ["{Thank you|Thanks} {very much|so much|a lot}.", "I {really appreciate it|appreciate it very much|am very grateful|am really grateful}.", "I thank you very much."]
+    grammar: ["es:g:present-yo-irregular"]
+    hints: { "le": "(to) you (usted)" }
+    wrongT: ["Le agradeco mucho.", "Le agradece mucho."]
+    why: "Agradecer is to thank or be grateful. Le agradezco is a warm, formal thank-you to someone you call usted."
+
+  - id: b5-04
+    speaker: valeria
+    batch: 5
+    t: Conduzco al mercado los lunes.
+    en: I drive to the market on Mondays.
+    acceptT: ["(Yo) {conduzco|manejo} al mercado los lunes.", "Los lunes (yo) {conduzco|manejo} al mercado."]
+    acceptEn: ["I drive to the market {on Mondays|every Monday|Mondays}.", "{On Mondays|Every Monday} I drive to the market."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Conduzco
+    clozeWrong: [Conduco, Conduce]
+    why: "Conducir → conduzco. In Mexico you'll hear manejar (manejo) more often; both are accepted."
+
+  - id: b5-05
+    speaker: chela
+    batch: 5
+    t: Doy las gracias a todos.
+    en: I thank everyone.
+    acceptT: ["(Yo) doy las gracias a todos."]
+    acceptEn: ["I {thank|say thank you to|say thanks to|give thanks to} {everyone|everybody|all of you|you all|all}."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Doy
+    clozeWrong: [Do, Da]
+
+  - id: b5-06
+    speaker: sofi
+    batch: 5
+    t: Veo un limón en la mesa.
+    en: I see a lime on the table.
+    acceptT: ["(Yo) veo un limón en la mesa."]
+    acceptEn: ["I {see|can see} a {lime|lemon} on the table."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Veo
+    clozeWrong: [Vo, Ve]
+    why: "In Mexico a limón is the small green citrus that English calls a lime."
+
+  - id: b5-07
+    speaker: valeria
+    batch: 5
+    t: ¿Conoces la fonda de Chela?
+    en: Do you know Chela's fonda?
+    acceptT: ["¿{Conoces|Conoce|Conoce usted|Usted conoce|Conocen|Conocéis} la fonda de Chela?"]
+    acceptEn: ["{Do you know|Are you familiar with} Chela's $FONDA?", "{Do you know|Are you familiar with} the $FONDA of Chela?"]
+    grammar: ["es:g:present-yo-irregular"]
+
+  - id: b5-08
+    speaker: chela
+    batch: 5
+    t: Ofrezco agua a los clientes.
+    en: I offer water to the customers.
+    acceptT: ["(Yo) ofrezco agua a los clientes.", "A los clientes (yo) les ofrezco agua."]
+    acceptEn: ["I offer {water to the customers|the customers water|water to the clients|the clients water}."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Ofrezco
+    clozeWrong: [Ofreco, Ofrece]
+
+  - id: b5-09
+    speaker: sofi
+    batch: 5
+    t: No me gusta la cebolla.
+    en: I don't like onion.
+    acceptT: ["No me gusta la cebolla.", "No me gustan las cebollas.", "A mí no me gusta la cebolla."]
+    acceptEn: ["I {do not|don't} like {onion|onions|the onion}."]
+    wrongT: ["No me gusto la cebolla.", "No gusto la cebolla."]
+
+  - id: b5-10
+    speaker: chela
+    batch: 5
+    t: Un kilo de jitomate, por favor.
+    en: A kilo of tomatoes, please.
+    acceptT: ["Un kilo de {jitomate|jitomates|tomate|tomates}, por favor.", "{Me da|Me das} un kilo de {jitomate|jitomates|tomate|tomates}, por favor."]
+    acceptEn: ["{A|One} kilo of {tomatoes|tomato}, please.", "{Can|Could} I have {a|one} kilo of {tomatoes|tomato}, please?"]
+    why: "Jitomate (from Nahuatl xitomatl) is the red tomato in central Mexico; there, tomate usually means the green tomatillo. Elsewhere, the red one is tomate."
+
+  - id: b5-11
+    speaker: valeria
+    batch: 5
+    t: Me parece caro.
+    en: It seems expensive to me.
+    acceptT: ["Me parece caro."]
+    acceptEn: ["It seems {expensive|pricey|too expensive} (to me).", "{I think|I find} it {is|'s} {expensive|pricey}.", "It looks expensive (to me)."]
+    grammar: ["es:g:present-yo-irregular"]
+    why: "Parecer works like gustar: me parece = 'it seems to me'."
+
+  - id: b5-12
+    speaker: chela
+    batch: 5
+    t: Sé hacer tortillas.
+    en: I know how to make tortillas.
+    acceptT: ["(Yo) sé hacer tortillas."]
+    acceptEn: ["I know how to make tortillas.", "I can make tortillas."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Sé
+    clozeWrong: [Conozco, Sabo]
+    wrongT: ["Conozco hacer tortillas.", "Sabo hacer tortillas."]
+    why: "Saber + infinitive is 'to know how to'. It's sé (with an accent) in the yo form; se without the accent is a different word."
+
+  - id: b5-13
+    speaker: sofi
+    batch: 5
+    t: ¿Ves los aguacates?
+    en: Do you see the avocados?
+    acceptT: ["¿{Ves|Ve|Ve usted|Ven|Veis} los aguacates?"]
+    acceptEn: ["{Do|Can} you see the avocados?"]
+    grammar: ["es:g:present-yo-irregular"]
+
+  - id: b5-14
+    speaker: valeria
+    batch: 5
+    t: Agradezco la propina.
+    en: I appreciate the tip.
+    acceptT: ["(Yo) agradezco la propina.", "Gracias por la propina."]
+    acceptEn: ["I {appreciate|am grateful for|am thankful for} the tip.", "Thank you for the tip.", "Thanks for the tip."]
+    grammar: ["es:g:present-yo-irregular"]
+    cloze: Agradezco
+    clozeWrong: [Agradeco, Agradece]
+
+  - id: b5-15
+    speaker: narrator
+    batch: 5
+    t: Chela conoce todos los precios del mercado.
+    en: Chela knows all the prices at the market.
+    acceptEn: ["Chela knows all (of) the prices {at|in|of} the market.", "Chela knows every price {at|in} the market.", "Chela knows all the market prices."]
+    grammar: ["es:g:present-yo-irregular"]
+    minLevel: 1
+
+  - id: b5-16
+    speaker: chela
+    batch: 5
+    t: ¿Cuánto doy de propina?
+    en: How much should I give as a tip?
+    acceptT: ["¿Cuánto (le) doy de propina?", "¿Cuánto dejo de propina?"]
+    acceptEn: ["How much {do|should} I {give|leave} {as a tip|for a tip|for the tip|as tip}?", "How much {do|should} I tip?", "How big a tip {do|should} I {give|leave}?"]
+    grammar: ["es:g:present-yo-irregular"]
+    why: "The present tense in a yo question asks what you should do: ¿cuánto doy? = how much should I give?"
+    minLevel: 1
+
+  # ---------------------------------------------------------------- batch 6
+  - id: b6-01
+    speaker: chela
+    batch: 6
+    t: Caliento las tortillas.
+    en: I heat up the tortillas.
+    acceptT: ["(Yo) caliento las tortillas."]
+    acceptEn: ["I {heat|warm|heat up|warm up|am heating|am warming|am heating up|am warming up} the tortillas.", "I {heat|warm|am heating|am warming} the tortillas up."]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: Caliento
+    clozeWrong: [Calento, Calienta]
+
+  - id: b6-02
+    speaker: sofi
+    batch: 6
+    t: ¡El agua hierve!
+    en: The water is boiling!
+    acceptEn: ["The water {is boiling|boils}!"]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: hierve
+    clozeWrong: [herve, hierven]
+
+  - id: b6-03
+    speaker: valeria
+    batch: 6
+    t: La cocina huele a chile.
+    en: The kitchen smells of chili.
+    acceptEn: ["The kitchen smells {of|like} {chili|chilli|chile|chiles|chilis|chilies|chillies|chili peppers|chili pepper|peppers}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: huele
+    clozeWrong: [ole, huelen]
+    wrongT: ["La cocina ole a chile.", "La cocina huele de chile."]
+    why: "Oler a = 'to smell of' or 'to smell like'. Note the h: huele."
+
+  - id: b6-04
+    speaker: chela
+    batch: 6
+    t: Frío la cebolla.
+    en: I fry the onion.
+    acceptT: ["(Yo) frío la cebolla."]
+    acceptEn: ["I {fry|am frying} {the onion|the onions|onion|onions}."]
+    grammar: ["es:g:present-stem-e-i"]
+    lemmas: [freír]
+    cloze: Frío
+    clozeWrong: [Freo, Fríe]
+    why: "Freír: frío, fríes, fríe, freímos, fríen. Careful, frío also means 'cold'; context tells you which."
+
+  - id: b6-05
+    speaker: narrator
+    batch: 6
+    t: El cocinero prueba la salsa.
+    en: The cook tastes the salsa.
+    acceptEn: ["The {cook|chef} {tastes|tries|is tasting|is trying} the {salsa|sauce}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [probar]
+
+  - id: b6-06
+    speaker: valeria
+    batch: 6
+    t: "Mi abuela no tiene receta: todo está en su cabeza."
+    en: "My grandmother has no recipe: everything is in her head."
+    acceptEn: ["My $GRANDMA {has no recipe|does not have a recipe|has no recipes|does not have recipes}: everything is in her head.", "My $GRANDMA {has no recipe|does not have a recipe}, everything is in her head."]
+    minLevel: 2
+
+  - id: b6-07
+    speaker: chela
+    batch: 6
+    t: ¿Hierves el agua para el café?
+    en: Are you boiling the water for the coffee?
+    acceptT: ["¿{Hierves|Hierve|Hierve usted|Hierven} el agua para el café?"]
+    acceptEn: ["{Are you boiling|Do you boil|Will you boil} the water for the coffee?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    cloze: Hierves
+    clozeWrong: [Herves, Hiervo]
+
+  - id: b6-08
+    speaker: sofi
+    batch: 6
+    t: ¡Cuidado, la olla está caliente!
+    en: Careful, the pot is hot!
+    acceptEn: ["{Careful|Be careful|Watch out}, the pot is hot!", "{Careful|Be careful|Watch out}! The pot is hot!"]
+    wrongT: ["¡Cuidado, la olla es caliente!", "¡Cuidado, la olla está picante!"]
+    why: "Caliente is hot to the touch; picante is spicy hot. And estar, because the pot is hot right now."
+
+  - id: b6-09
+    speaker: chela
+    batch: 6
+    t: Los chiles huelen muy bien.
+    en: The chilies smell very good.
+    acceptEn: ["The {chilies|chiles|chilis|chillies|chili peppers|peppers} smell {very good|really good|great|very nice|wonderful|amazing}."]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: huelen
+    clozeWrong: [olen, huele]
+
+  - id: b6-10
+    speaker: valeria
+    batch: 6
+    t: Quiero la receta de la salsa.
+    en: I want the recipe for the salsa.
+    acceptT: ["(Yo) quiero la receta de la salsa."]
+    acceptEn: ["I want the {recipe for the salsa|salsa recipe|recipe for the sauce|sauce recipe}.", "I would like the {recipe for the salsa|salsa recipe}."]
+    grammar: ["es:g:present-stem-e-ie"]
+
+  - id: b6-11
+    speaker: chela
+    batch: 6
+    t: Freímos los frijoles con cebolla.
+    en: We fry the beans with onion.
+    acceptT: ["(Nosotros) freímos los frijoles con cebolla."]
+    acceptEn: ["We {fry|are frying} the beans with {onion|onions|an onion}."]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: Freímos
+    clozeWrong: [Fríemos, Fríen]
+    why: "Nosotros keeps the e: freímos."
+
+  - id: b6-12
+    speaker: sofi
+    batch: 6
+    t: El cocinero calienta la sopa.
+    en: The cook heats up the soup.
+    acceptEn: ["The {cook|chef} {heats|warms|heats up|warms up|is heating|is warming|is heating up|is warming up} the soup."]
+    grammar: ["es:g:present-stem-e-ie"]
+
+  - id: b6-13
+    speaker: valeria
+    batch: 6
+    t: ¿Prefieres el café caliente o frío?
+    en: Do you prefer your coffee hot or cold?
+    acceptT: ["¿{Prefieres|Prefiere|Prefiere usted|Prefieren|Preferís} el café caliente o frío?"]
+    acceptEn: ["Do you prefer [your|the] coffee hot or {cold|iced}?", "Would you prefer [your|the] coffee hot or {cold|iced}?"]
+    grammar: ["es:g:present-stem-e-ie"]
+    lemmas: [frío]
+
+  - id: b6-14
+    speaker: chela
+    batch: 6
+    t: Una buena cocinera prueba todo.
+    en: A good cook tastes everything.
+    acceptEn: ["A good {cook|chef} {tastes|tries} everything."]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [probar]
+
+  - id: b6-15
+    speaker: narrator
+    batch: 6
+    t: La sopa hierve y la cocina huele a cebolla.
+    en: The soup is boiling and the kitchen smells of onion.
+    acceptEn: ["The soup {is boiling|boils} and the kitchen smells {of|like} {onion|onions}."]
+    grammar: ["es:g:present-stem-e-ie", "es:g:present-stem-o-ue"]
+    minLevel: 2
+
+  - id: b6-16
+    speaker: sofi
+    batch: 6
+    t: ¿Por qué fríes los chiles?
+    en: Why are you frying the chilies?
+    acceptT: ["¿Por qué {fríes|fríe|fríe usted|fríen} los chiles?"]
+    acceptEn: ["Why {are you frying|do you fry} the {chilies|chiles|chilis|chillies|chili peppers|peppers}?"]
+    grammar: ["es:g:present-stem-e-i"]
+    cloze: fríes
+    clozeWrong: [frío, freímos]
+
+
+  # ---------------------------------------------------------------- recycling (added after the first validation pass)
+  - id: b1-17
+    speaker: sofi
+    batch: 1
+    t: Mateo, ¿ya estás lleno?
+    en: Mateo, are you full yet?
+    acceptT: ["Mateo, ¿ya estás lleno?", "Mateo, ¿estás lleno ya?", "Mateo, ¿ya {está|estás} lleno?"]
+    acceptEn: ["Mateo, are you full {yet|already|now}?", "Mateo, are you full?"]
+    wrongT: ["Mateo, ¿ya eres lleno?", "Mateo, ¿ya estás llena?"]
+
+  - id: b1-18
+    speaker: chela
+    batch: 1
+    t: Los clientes llegan a mediodía.
+    en: The customers arrive at noon.
+    acceptEn: ["The {customers|clients|diners} {arrive|come|get here|show up} at {noon|midday|lunchtime}.", "At {noon|midday} the {customers|clients|diners} {arrive|come}."]
+
+  - id: b2-17
+    speaker: valeria
+    batch: 2
+    t: Vuelvo a mediodía.
+    en: I'll be back at noon.
+    acceptT: ["(Yo) {vuelvo|regreso} a mediodía.", "A mediodía (yo) {vuelvo|regreso}."]
+    acceptEn: ["I'll be back at {noon|midday}.", "I {come back|am coming back|will come back|return|will return|get back|will get back} at {noon|midday}."]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  - id: b2-18
+    speaker: sofi
+    batch: 2
+    t: ¿Dónde almuerzas tú?
+    en: Where do you have lunch?
+    acceptT: ["¿Dónde {almuerzas|almuerza|almuerza usted|almuerzan|almorzáis} (tú)?", "¿(Tú) dónde almuerzas?", "¿Usted dónde almuerza?"]
+    acceptEn: ["Where do you {have|eat} {lunch|brunch|a late breakfast}?"]
+    grammar: ["es:g:present-stem-o-ue"]
+    cloze: almuerzas
+    clozeWrong: [almorzas, almuerzo]
+
+  - id: b2-19
+    speaker: chela
+    batch: 2
+    t: El dinero está en la caja.
+    en: The money is in the cash register.
+    acceptEn: ["The money is in the {cash register|register|till|cash box|box}."]
+    wrongT: ["El dinero es en la caja.", "El dinero están en la caja."]
+
+  - id: b2-20
+    speaker: sofi
+    batch: 2
+    t: ¿Puedo jugar ahorita?
+    en: Can I play right now?
+    acceptT: ["¿(Yo) puedo jugar {ahorita|ahora}?", "¿Ahorita puedo jugar?"]
+    acceptEn: ["{Can|May|Could} I play {right now|now}?"]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  - id: b3-17
+    speaker: valeria
+    batch: 3
+    t: La propina no va en la caja.
+    en: The tip doesn't go in the cash register.
+    acceptEn: ["The {tip|tips} {does not|do not} go {in|into} the {cash register|register|till|cash box|box}."]
+
+  - id: b4-17
+    speaker: valeria
+    batch: 4
+    t: Ahorita vengo.
+    en: I'll be right back.
+    acceptT: ["{Ahorita|Ahora|Ya|Enseguida} vengo.", "Vengo {ahorita|enseguida|ahora}."]
+    acceptEn: ["I'll be right back.", "I'll be back {in a minute|in a moment|in a second|in a bit|soon}.", "I'm coming right {away|now}.", "I'll be right there.", "Be right back."]
+    grammar: ["es:g:present-yo-go"]
+    why: "In Mexico, ahorita vengo usually means 'I'm stepping out and I'll be right back'. Ahorita voy means 'I'm on my way'."
+
+  - id: b4-18
+    speaker: sofi
+    batch: 4
+    t: ¿Prendo la estufa?
+    en: Shall I turn on the stove?
+    acceptT: ["¿(Yo) {prendo|enciendo} la {estufa|cocina}?"]
+    acceptEn: ["{Shall|Should|Do} I {turn on the stove|turn the stove on|light the stove|switch on the stove|switch the stove on}?"]
+
+  - id: b4-19
+    speaker: chela
+    batch: 4
+    t: ¿Pones la mesa otra vez?
+    en: Are you setting the table again?
+    acceptT: ["¿{Pones|Pone|Pone usted|Ponen} la mesa otra vez?", "¿Otra vez {pones|pone|ponen} la mesa?", "¿{Pones|Pone|Ponen} la mesa de nuevo?"]
+    acceptEn: ["Are you setting the table again?", "{Do|Will} you set the table again?", "Are you laying the table again?"]
+    grammar: ["es:g:present-yo-go"]
+    why: "Poner la mesa is 'to set the table'."
+    minLevel: 1
+
+  - id: b5-17
+    speaker: chela
+    batch: 5
+    t: Mi nieta sabe hacer tortillas.
+    en: My granddaughter knows how to make tortillas.
+    acceptEn: ["My granddaughter knows how to make tortillas.", "My granddaughter can make tortillas."]
+    grammar: ["es:g:present-yo-irregular"]
+
+  - id: b5-18
+    speaker: valeria
+    batch: 5
+    t: No encuentro mi delantal.
+    en: I can't find my apron.
+    acceptT: ["(Yo) no encuentro mi delantal."]
+    acceptEn: ["I {cannot|do not} find my apron."]
+    grammar: ["es:g:present-stem-o-ue"]
+    lemmas: [encontrar]
+
+  - id: b5-19
+    speaker: chela
+    batch: 5
+    t: Mi nieta conduce muy bien.
+    en: My granddaughter drives very well.
+    acceptT: ["Mi nieta {conduce|maneja} muy bien."]
+    acceptEn: ["My granddaughter {drives|is driving} {very|really} well.", "My granddaughter is a {very|really} good driver."]
+
+  - id: b5-20
+    speaker: sofi
+    batch: 5
+    t: ¿Cuánto cuesta un aguacate?
+    en: How much is an avocado?
+    acceptEn: ["How much {is|does} {an|one} avocado (cost)?", "What does {an|one} avocado cost?"]
+    grammar: ["es:g:present-stem-o-ue"]
+
+  - id: b5-21
+    speaker: chela
+    batch: 5
+    t: La salsa lleva limón y cebolla.
+    en: The salsa has lime and onion in it.
+    acceptEn: ["The {salsa|sauce} {has|contains|is made with|takes} {lime|lemon} and {onion|onions} (in it).", "There {is|are} {lime|lemon} and {onion|onions} in the {salsa|sauce}."]
+    why: "Llevar is 'to carry', but in a kitchen it means 'to have in it': la salsa lleva limón."
+    minLevel: 1
+
+  - id: b5-22
+    speaker: valeria
+    batch: 5
+    t: Quiero agua con limón.
+    en: I want water with lime.
+    acceptT: ["(Yo) quiero (un) agua con limón.", "(Yo) quiero (un) agua de limón."]
+    acceptEn: ["I {want|would like} (some) water with {lime|lemon}.", "I {want|would like} (some|a) {limeade|lemonade|lime water|lemon water}."]
+    grammar: ["es:g:present-stem-e-ie"]
+    why: "Agua de limón, freshly made limeade, is on the table at almost every fonda."
+
+  - id: b5-23
+    speaker: valeria
+    batch: 5
+    t: Los jitomates cuestan veinte pesos el kilo.
+    en: Tomatoes cost twenty pesos a kilo.
+    acceptT: ["Los {jitomates|tomates} cuestan veinte pesos el kilo.", "El kilo de {jitomate|jitomates|tomate|tomates} cuesta veinte pesos."]
+    acceptEn: ["(The) tomatoes {cost|are} {twenty|20} pesos {a|per|the} kilo.", "A kilo of tomatoes {costs|is} {twenty|20} pesos."]
+    grammar: ["es:g:present-stem-o-ue"]
+    why: "Prices per unit use the definite article: veinte pesos el kilo = twenty pesos a kilo."
+    minLevel: 1
+
+  - id: b6-17
+    speaker: sofi
+    batch: 6
+    t: ¿Es picante el chile?
+    en: Is the chili spicy?
+    acceptT: ["¿{Es|Está} picante el chile?", "¿El chile {es|está} picante?"]
+    acceptEn: ["Is the {chili|chile|chilli|chili pepper|pepper} {spicy|hot}?"]
+
+  - id: b6-18
+    speaker: chela
+    batch: 6
+    t: Caliento las tortillas en la estufa.
+    en: I heat up the tortillas on the stove.
+    acceptT: ["(Yo) caliento las tortillas en la {estufa|cocina}."]
+    acceptEn: ["I {heat|warm|heat up|warm up|am heating|am warming|am heating up|am warming up} the tortillas on the stove.", "I {heat|warm} the tortillas up on the stove."]
+    grammar: ["es:g:present-stem-e-ie"]
+
+  - id: b6-19
+    speaker: narrator
+    batch: 6
+    t: Valeria prende la estufa y calienta el agua.
+    en: Valeria turns on the stove and heats the water.
+    acceptT: ["Valeria {prende|enciende} la {estufa|cocina} y calienta el agua."]
+    acceptEn: ["Valeria {turns on the stove|turns the stove on|lights the stove|switches on the stove|switches the stove on} and {heats|warms|heats up|warms up} the water."]
+    grammar: ["es:g:present-stem-e-ie"]
+    minLevel: 1
+
+  - id: b6-20
+    speaker: valeria
+    batch: 6
+    t: Le agradezco la receta.
+    en: Thank you for the recipe.
+    acceptT: ["Le agradezco la receta.", "Se lo agradezco.", "Gracias por la receta."]
+    acceptEn: ["{Thank you|Thanks} for the recipe.", "I {appreciate|am grateful for} the recipe."]
+    grammar: ["es:g:present-yo-irregular"]
+    hints: { "le": "(to) you (usted)" }
+    why: "Agradecer takes the thing you're grateful for as its object: le agradezco la receta. No 'por' needed."
+
+  - id: b6-21
+    speaker: chela
+    batch: 6
+    t: Valeria conduce al mercado y yo cocino.
+    en: Valeria drives to the market and I cook.
+    acceptT: ["Valeria {conduce|maneja} al mercado y yo cocino."]
+    acceptEn: ["Valeria drives to the market and I {cook|do the cooking}.", "Valeria drives to the market while I cook."]
+    grammar: ["es:g:present-yo-irregular"]
+    minLevel: 1
+
+  - id: b6-22
+    speaker: chela
+    batch: 6
+    t: Frío el jitomate con cebolla.
+    en: I fry the tomato with onion.
+    acceptT: ["(Yo) frío el {jitomate|tomate} con (la) cebolla.", "(Yo) frío los {jitomates|tomates} con (la) cebolla."]
+    acceptEn: ["I {fry|am frying} the {tomato|tomatoes} with {onion|onions|the onion|an onion}."]
+    grammar: ["es:g:present-stem-e-i"]
+    lemmas: [freír]
+
+  - id: b6-23
+    speaker: sofi
+    batch: 6
+    t: ¡Las tortillas están calientes!
+    en: The tortillas are hot!
+    acceptEn: ["The tortillas are {hot|warm}!"]
+    wrongT: ["¡Las tortillas son calientes!", "¡Las tortillas están picantes!"]
+
+  - id: b6-24
+    speaker: sofi
+    batch: 6
+    t: ¿Otra vez frijoles?
+    en: Beans again?
+    acceptT: ["¿Otra vez frijoles?", "¿Frijoles otra vez?", "¿Frijoles de nuevo?"]
+    acceptEn: ["Beans again?", "Again beans?"]
+
+drills:
+  # chat: pick the reply that fits
+  - { id: c1, type: chat, batch: 1, speaker: chela, prompt: "¿Qué prefieres, sopa o arroz?", promptEn: "Which do you prefer, soup or rice?", options: ["Prefiero la sopa.", "Prefieres la sopa.", "Prefiere la sopa."], answer: 0, explain: "She asks about you (prefieres), so you answer with yo: prefiero.", grammar: ["es:g:present-stem-e-ie"] }
+  - { id: c2, type: chat, batch: 2, speaker: valeria, prompt: "¿Puedes venir a las dos?", promptEn: "Can you come at two?", options: ["Sí, puedo.", "Sí, puedes.", "Sí, podo."], answer: 0, explain: "Yo form of poder: puedo.", grammar: ["es:g:present-stem-o-ue"] }
+  - { id: c3, type: chat, batch: 2, speaker: chela, prompt: "¿Cuánto cuesta el postre?", promptEn: "How much is the dessert?", options: ["Cuesta treinta pesos.", "Cuestan treinta pesos.", "Costa treinta pesos."], answer: 0, explain: "One dessert: cuesta. Cuestan is for several things.", grammar: ["es:g:present-stem-o-ue"] }
+  - { id: c4, type: chat, batch: 3, speaker: chela, prompt: "¿Qué pide usted?", promptEn: "What are you ordering?", options: ["Pido la comida corrida.", "Pide la comida corrida.", "Piden la comida corrida."], answer: 0, explain: "Chela asks you with usted (pide); you answer about yourself: pido.", grammar: ["es:g:present-stem-e-i"] }
+  - { id: c5, type: chat, batch: 4, speaker: sofi, prompt: "¿De dónde vienes?", promptEn: "Where are you coming from?", options: ["Vengo del mercado.", "Viene del mercado.", "Veno del mercado."], answer: 0, explain: "Venir → vengo.", grammar: ["es:g:present-yo-go"] }
+  - { id: c6, type: chat, batch: 5, speaker: valeria, prompt: "¿Sabes hacer tortillas?", promptEn: "Do you know how to make tortillas?", options: ["Sí, sé hacer tortillas.", "Sí, conozco hacer tortillas.", "Sí, sabo hacer tortillas."], answer: 0, explain: "Saber + infinitive = know how to. Yo form: sé.", grammar: ["es:g:present-yo-irregular"] }
+  - { id: c7, type: chat, batch: 6, speaker: chela, prompt: "Huele muy bien, ¿verdad?", promptEn: "It smells really good, doesn't it?", options: ["Sí, huele a chile.", "Sí, ole a chile.", "Sí, huelo a chile."], answer: 0, explain: "The food smells: huele. Huelo would mean that you smell of chili!", grammar: ["es:g:present-stem-o-ue"] }
+
+  # form: choose or type the right form
+  - { id: f1, type: form, batch: 1, sentence: "Nosotros ___ a las ocho.", en: "We start at eight.", answer: empezamos, wrong: [empiezamos, empiezan], grammar: ["es:g:present-stem-e-ie"], why: "Nosotros keeps the e." }
+  - { id: f2, type: form, batch: 1, sentence: "¿Tú ___ café o té?", en: "Do you prefer coffee or tea?", answer: prefieres, wrong: [preferes, prefiero], grammar: ["es:g:present-stem-e-ie"] }
+  - { id: f3, type: form, batch: 2, sentence: "Yo no ___ dormir.", en: "I can't sleep.", answer: puedo, wrong: [podo, puede], grammar: ["es:g:present-stem-o-ue"] }
+  - { id: f4, type: form, batch: 4, sentence: "¿Cuánto ___ las tortillas?", en: "How much are the tortillas?", answer: cuestan, wrong: [cuesta, costan], grammar: ["es:g:present-stem-o-ue"] }
+  - { id: f5, type: form, batch: 3, sentence: "Ustedes ___ la sopa.", en: "You (all) serve the soup.", answer: sirven, wrong: [serven, sirve], grammar: ["es:g:present-stem-e-i"] }
+  - { id: f6, type: form, batch: 4, sentence: "Yo ___ las tortillas.", en: "I make the tortillas.", answer: hago, wrong: [haco, hace], grammar: ["es:g:present-yo-go"] }
+  - { id: f7, type: form, batch: 4, sentence: "Yo ___ de la fonda a las seis.", en: "I leave the fonda at six.", answer: salgo, wrong: [salo, sale], grammar: ["es:g:present-yo-go"] }
+  - { id: f8, type: form, batch: 5, sentence: "Yo ___ el mercado.", en: "I know the market.", answer: conozco, wrong: [conoco, sé], grammar: ["es:g:present-yo-irregular"] }
+  - { id: f9, type: form, batch: 5, sentence: "Yo no ___ dónde está la caja.", en: "I don't know where the cash register is.", answer: sé, wrong: [conozco, sabo], grammar: ["es:g:present-yo-irregular"], why: "A fact (where something is) takes saber. Sé needs its accent; se is a different word." }
+  - { id: f10, type: form, batch: 6, sentence: "El agua ___.", en: "The water is boiling.", answer: hierve, wrong: [herve, hierven], grammar: ["es:g:present-stem-e-ie"] }
+  - { id: f11, type: form, batch: 6, sentence: "Yo ___ la cebolla.", en: "I fry the onion.", answer: frío, wrong: [freo, fríe], grammar: ["es:g:present-stem-e-i"], lemmas: [freír] }
+
+  # transform
+  - { id: t1, type: transform, batch: 1, minLevel: 1, instruction: "Rewrite with yo.", from: "Ella prefiere el arroz.", to: ["(Yo) prefiero el arroz."], grammar: ["es:g:present-stem-e-ie"] }
+  - { id: t2, type: transform, batch: 2, minLevel: 1, instruction: "Rewrite with nosotros.", from: "Yo vuelvo temprano.", to: ["(Nosotros) volvemos temprano."], grammar: ["es:g:present-stem-o-ue"], why: "Nosotros keeps the o: volvemos." }
+  - { id: t3, type: transform, batch: 2, minLevel: 2, instruction: "Rewrite with tú.", from: "Yo juego con Sofi.", to: ["(Tú) juegas con Sofi."], grammar: ["es:g:present-stem-o-ue"] }
+  - { id: t4, type: transform, batch: 3, minLevel: 1, instruction: "Rewrite with yo.", from: "Valeria pide la cuenta.", to: ["(Yo) pido la cuenta."], grammar: ["es:g:present-stem-e-i"] }
+  - { id: t5, type: transform, batch: 4, minLevel: 1, instruction: "Rewrite with yo.", from: "Chela pone la mesa.", to: ["(Yo) pongo la mesa."], grammar: ["es:g:present-yo-go"], why: "Poner la mesa = to set the table. Poner → pongo." }
+  - { id: t6, type: transform, batch: 4, minLevel: 2, instruction: "Rewrite with yo.", from: "Sofi sale a jugar.", to: ["(Yo) salgo a jugar."], grammar: ["es:g:present-yo-go"] }
+  - { id: t7, type: transform, batch: 5, minLevel: 1, instruction: "Rewrite with yo.", from: "Valeria conduce al mercado.", to: ["(Yo) conduzco al mercado."], grammar: ["es:g:present-yo-irregular"] }
+  - { id: t8, type: transform, batch: 6, minLevel: 2, instruction: "Make it plural.", from: "El chile huele bien.", to: ["Los chiles huelen bien."], grammar: ["es:g:present-stem-o-ue"] }
+
+  # spot the error
+  - { id: e1, type: spot-error, batch: 1, minLevel: 1, sentence: "Nosotros *empiezamos* a las ocho.", fix: "Nosotros empezamos a las ocho.", explain: "Nosotros and vosotros keep the original e: empezamos.", grammar: ["es:g:present-stem-e-ie"] }
+  - { id: e2, type: spot-error, batch: 2, minLevel: 1, sentence: "Yo *podo* venir mañana.", fix: "Yo puedo venir mañana.", explain: "Poder is o→ue: puedo.", grammar: ["es:g:present-stem-o-ue"] }
+  - { id: e3, type: spot-error, batch: 3, minLevel: 1, sentence: "Los meseros *serven* la sopa.", fix: "Los meseros sirven la sopa.", explain: "Servir is e→i: sirven.", grammar: ["es:g:present-stem-e-i"] }
+  - { id: e4, type: spot-error, batch: 4, minLevel: 1, sentence: "Yo *traio* las tortillas.", fix: "Yo traigo las tortillas.", explain: "Traer is a -go verb: traigo.", grammar: ["es:g:present-yo-go"] }
+  - { id: e5, type: spot-error, batch: 5, minLevel: 2, sentence: "Yo no *conozco* hacer tortillas.", fix: "Yo no sé hacer tortillas.", explain: "Knowing how to do something is saber, not conocer.", grammar: ["es:g:present-yo-irregular"] }
+  - { id: e6, type: spot-error, batch: 6, minLevel: 1, sentence: "La cocina *ole* a cebolla.", fix: "La cocina huele a cebolla.", explain: "Oler adds an h: huele.", grammar: ["es:g:present-stem-o-ue"] }
+
+  # minimal pairs: hear the final -n
+  - { id: m1, type: minimal-pair, batch: 1, say: "quieren", options: [quiere, quieren], answer: 1 }
+  - { id: m2, type: minimal-pair, batch: 2, say: "duerme", options: [duerme, duermen], answer: 0 }
+  - { id: m3, type: minimal-pair, batch: 3, say: "pido", options: [pido, pide], answer: 0 }
+  - { id: m4, type: minimal-pair, batch: 4, say: "vienen", options: [viene, vienen], answer: 1 }
+
+  # register
+  - { id: r1, type: register, batch: 3, instruction: "You didn't hear Doña Chela, 68. What's the polite way to ask her to repeat?", options: ["¿Me repite, por favor?", "¿Repites?", "¿Qué?"], answer: 0, explain: "With an older person, use usted: ¿me repite? To a friend, ¿repites? can even mean 'want seconds?'" }
+  - { id: r2, type: register, batch: 5, instruction: "Which is the warmest, most formal way to thank Doña Chela?", options: ["Le agradezco mucho.", "Gracias, ¿eh?", "Ok, gracias."], answer: 0, explain: "Le agradezco mucho is warm and respectful, perfect with usted." }

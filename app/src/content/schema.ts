@@ -151,7 +151,14 @@ export const NewWord = z.object({
   /** used in match-pairs/gender-sort only if it has a clean 1:1 gloss */
   pairable: z.boolean().default(true),
   gender: z.enum(['m', 'f', 'mf']).optional(),
-  region: z.string().optional()
+  region: z.string().optional(),
+  /** inflected forms, needed when the lemma is not in the frequency lexicon */
+  forms: z.array(z.string()).default([]),
+  /** an already-known lemma re-presented for its forms (not counted as new) */
+  focus: z.boolean().default(false),
+  /** a compact paradigm shown on the intro card, e.g. "quiero · quieres · quiere · queremos · quieren" */
+  table: z.string().optional(),
+  part: Pos.optional()
 });
 export type NewWord = z.infer<typeof NewWord>;
 
@@ -274,6 +281,8 @@ export const Skill = z.object({
   chunks: z.array(NewWord).default([]),
   items: z.array(Item),
   drills: z.array(Drill).default([]),
+  /** reusable answer fragments: "$FONDA" in acceptT/acceptEn/to expands to the value */
+  macros: z.record(z.string(), z.string()).default({}),
   /** an optional short scene shown before the first lesson */
   scene: z.array(z.object({ speaker: z.string(), t: z.string(), en: z.string() })).default([])
 });
@@ -345,6 +354,14 @@ export interface CompiledToken {
   k?: KcId;
   /** hover gloss */
   g?: string;
+  /** dictionary form shown with the gloss (querer for quiero) */
+  l?: string;
+  /** a phrase hint starts here and covers this many tokens */
+  span?: number;
+  /** no space between this token and the next (French elision: l' + homme) */
+  j?: boolean;
+  /** punctuation */
+  p?: boolean;
 }
 
 export interface CompiledItem extends Omit<Item, 'acceptT' | 'acceptEn' | 'hints'> {
