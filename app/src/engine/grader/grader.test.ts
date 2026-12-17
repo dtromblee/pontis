@@ -44,6 +44,7 @@ describe('normalize', () => {
     expect(normalizeForCompare("I don't want it, it's my favourite colour", 'en')).toBe('i do not want it it is my favorite color');
     expect(normalizeForCompare('I have two cats', 'en')).toBe(normalizeForCompare('I have 2 cats', 'en'));
     expect(normalizeForCompare("I can't", 'en')).toBe(normalizeForCompare('I can not', 'en'));
+    expect(normalizeForCompare('at seven forty-five', 'en')).toBe(normalizeForCompare('at 7:45', 'en'));
   });
   it('folds Spanish number words to digits but keeps articles', () => {
     expect(normalizeForCompare('Me levanto a las seis', 'es')).toBe('me levanto a las 6');

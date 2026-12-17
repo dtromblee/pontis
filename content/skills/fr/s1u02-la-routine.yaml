@@ -1,0 +1,1374 @@
+id: fr-s1u02
+lang: fr
+
+macros:
+  ALARM: "{alarm clock|alarm}"
+  PJS: "{pajamas|pyjamas|PJs}"
+  SWEATER: "{sweater|jumper|pullover}"
+  GRANDMA: "{grandmother|grandma|granny|nan}"
+  USUALLY: "{Usually|Normally|Generally}"
+  WEEKDAYS: "{On weekdays|During the week|In the week|Weekdays}"
+
+tips: |
+  ## Pronominal verbs
+
+  A pronominal verb comes with a pronoun that matches the subject. With *se lever*, you
+  "raise yourself", which is to say you get up.
+
+  | se lever | |
+  |---|---|
+  | je **me** lève | nous **nous** levons |
+  | tu **te** lèves | vous **vous** levez |
+  | il, elle, on **se** lève | ils, elles **se** lèvent |
+
+  - **me, te, se** become **m', t', s'** before a vowel or a silent h: *je m'habille*,
+    *tu t'endors*, *il s'appelle*.
+  - **ne … pas** wraps around the pronoun and the verb together: *je **ne** me lève **pas***.
+  - With an infinitive, the pronoun still matches the subject: *je dois **me** lever*,
+    *tu veux **te** promener ?*
+  - Questions: *Tu te lèves à quelle heure ?* · *Est-ce que tu te lèves tôt ?* ·
+    *À quelle heure te lèves-tu ?* (the pronoun stays in front of the verb).
+
+  ::: tip Body parts take le, la, les
+  The pronoun already says whose it is: *je me brosse **les** dents*, *je me lave **les**
+  mains*. "Je me brosse mes dents" sounds wrong to French ears.
+  :::
+
+  ## Spelling changes you can hear
+
+  - **se lever, se promener**: *e* becomes *è* when the ending is silent: *je me l**è**ve*, but
+    *nous nous levons*.
+  - **s'appeler** doubles the *l* instead: *je m'appe**ll**e*, *nous nous appelons*.
+  - **s'ennuyer**: *y* becomes *i*: *je m'ennu**i**e*, *nous nous ennuyons*.
+  - **se souvenir** is conjugated like *venir*: *je me souviens*, *ils se souviennent*.
+  - **s'endormir** is conjugated like *dormir*: *je m'endors*, *nous nous endormons*.
+
+  ## When the pronoun changes the meaning
+
+  | plain | pronominal |
+  |---|---|
+  | appeler: to call | **s'appeler**: to be called |
+  | ennuyer: to bore | **s'ennuyer**: to be bored |
+  | amuser: to amuse | **s'amuser**: to have fun |
+  | retrouver: to find again | **se retrouver**: to meet up |
+  | sentir: to smell | **se sentir**: to feel |
+  | arrêter: to stop (something) | **s'arrêter**: to stop (yourself) |
+
+  ::: tip Listen for the s
+  *Ils s'habillent* (they get dressed) has an **s** sound: "eel sabeey". *Ils habillent* (they
+  dress someone) has a **z** liaison: "eel zabeey". The same goes for *nous nous habillons*:
+  "noo noo zabeeyon".
+  :::
+
+  ## Saying when
+
+  - **d'abord**, **ensuite**, **puis**, **enfin**: first, next, then, finally
+  - **d'habitude** (usually), **en semaine** (on weekdays), **le week-end**
+  - **sept heures et quart** (7:15), **huit heures moins le quart** (7:45), **et demie** (half past)
+
+  ## Lyon and Montréal
+
+  - In Lyon, the **funiculaire**, nicknamed *la ficelle* ("the string"), climbs up to Fourvière.
+    **TCL** runs the city's buses, trams and metro.
+  - **Le goûter** is the after-school snack at about 4:30: bread and chocolate, a fruit,
+    a yogurt. Plenty of adults keep up the habit.
+  - Chloé is from Montréal. In Québec, breakfast is **le déjeuner**, lunch is **le dîner** and
+    dinner is **le souper**. In France they are *le petit déjeuner*, *le déjeuner* and *le dîner*.
+    Chloé also adds **-tu** to questions: *Tu te lèves-tu ?* It just marks a yes/no question.
+    Understand it, but don't copy it in France.
+
+scene:
+  - { speaker: margaux, t: "Dans l'immeuble, Chloé se lève à six heures.", en: "In the building, Chloé gets up at six." }
+  - { speaker: margaux, t: "Théo, lui, se lève à onze heures.", en: "Théo gets up at eleven." }
+  - { speaker: chloe, t: "Théo ! Le funiculaire part dans dix minutes !", en: "Théo! The funicular leaves in ten minutes!" }
+  - { speaker: theo, t: "Mmm… Je dors.", en: "Mmm… I'm asleep." }
+
+words:
+  # batch 1: waking up
+  - { lemma: réveiller, focus: true, show: "se réveiller", part: verb, en: [to wake up], batch: 1, table: "me réveille · te réveilles · se réveille · nous réveillons · vous réveillez · se réveillent" }
+  - { lemma: lever, show: "se lever", part: verb, en: [to get up], batch: 1, table: "me lève · te lèves · se lève · nous levons · vous levez · se lèvent" }
+  - { lemma: doucher, show: "se doucher", part: verb, en: [to shower], batch: 1, forms: [douche, douches, douchons, douchez, douchent] }
+  - { lemma: sonner, part: verb, en: [to ring, to go off], batch: 1 }
+  - { lemma: douche, part: noun, gender: f, en: [shower], batch: 1, forms: [douches] }
+  - { lemma: réveil, part: noun, gender: m, en: [alarm clock], batch: 1, forms: [réveils] }
+  - { lemma: serviette, part: noun, gender: f, en: [towel], batch: 1, forms: [serviettes] }
+  - { lemma: debout, part: adv, en: [up, standing], batch: 1 }
+  # batch 2: getting ready
+  - { lemma: laver, show: "se laver", part: verb, en: [to wash (yourself)], batch: 2 }
+  - { lemma: brosser, show: "se brosser", part: verb, en: [to brush (teeth, hair)], batch: 2, forms: [brosse, brosses, brossons, brossez, brossent] }
+  - { lemma: habiller, show: "s'habiller", part: verb, en: [to get dressed], batch: 2 }
+  - { lemma: coiffer, show: "se coiffer", part: verb, en: [to do your hair], batch: 2 }
+  - { lemma: miroir, part: noun, gender: m, en: [mirror], batch: 2, forms: [miroirs] }
+  - { lemma: savon, part: noun, gender: m, en: [soap], batch: 2, forms: [savons] }
+  - { lemma: cheveu, part: noun, gender: m, en: [hair], batch: 2, forms: [cheveux], show: "les cheveux" }
+  - { lemma: pull, part: noun, gender: m, en: [sweater], batch: 2, forms: [pulls] }
+  # batch 3: breakfast and out the door
+  - { lemma: préparer, show: "se préparer", part: verb, en: [to get ready], batch: 3 }
+  - { lemma: dépêcher, show: "se dépêcher", part: verb, en: [to hurry], batch: 3, example: "Dépêche-toi !", exampleEn: "Hurry up!" }
+  - { lemma: tartine, part: noun, gender: f, en: [slice of bread (with butter or jam)], batch: 3, forms: [tartines] }
+  - { lemma: confiture, part: noun, gender: f, en: [jam], batch: 3, forms: [confitures] }
+  - { lemma: sac, part: noun, gender: m, en: [bag], batch: 3, forms: [sacs] }
+  - { lemma: arrêt, part: noun, gender: m, en: [stop (bus, tram)], batch: 3, forms: [arrêts] }
+  - { lemma: funiculaire, part: noun, gender: m, en: [funicular], batch: 3, forms: [funiculaires] }
+  # batch 4: evening
+  - { lemma: coucher, show: "se coucher", part: verb, en: [to go to bed], batch: 4 }
+  - { lemma: endormir, show: "s'endormir", part: verb, en: [to fall asleep], batch: 4, table: "m'endors · t'endors · s'endort · nous endormons · vous endormez · s'endorment" }
+  - { lemma: reposer, show: "se reposer", part: verb, en: [to rest], batch: 4 }
+  - { lemma: pyjama, part: noun, gender: m, en: [pajamas], batch: 4, forms: [pyjamas] }
+  - { lemma: minuit, part: noun, gender: m, en: [midnight], batch: 4 }
+  - { lemma: goûter, part: noun, gender: m, en: [afternoon snack], batch: 4, show: "le goûter" }
+  # batch 5: free time and feelings
+  - { lemma: promener, show: "se promener", part: verb, en: [to go for a walk], batch: 5, table: "me promène · te promènes · se promène · nous promenons · vous promenez · se promènent" }
+  - { lemma: amuser, show: "s'amuser", part: verb, en: [to have fun], batch: 5 }
+  - { lemma: ennuyer, show: "s'ennuyer", part: verb, en: [to be bored], batch: 5, table: "m'ennuie · t'ennuies · s'ennuie · nous ennuyons · vous ennuyez · s'ennuient" }
+  - { lemma: disputer, show: "se disputer", part: verb, en: [to argue], batch: 5 }
+  - { lemma: appeler, focus: true, show: "s'appeler", part: verb, en: [to be called], batch: 5, table: "m'appelle · t'appelles · s'appelle · nous appelons · vous appelez · s'appellent" }
+  - { lemma: souvenir, focus: true, show: "se souvenir de", part: verb, en: [to remember], batch: 5, table: "me souviens · te souviens · se souvient · nous souvenons · vous souvenez · se souviennent" }
+  - { lemma: sentir, focus: true, show: "se sentir", part: verb, en: [to feel], batch: 5, table: "me sens · te sens · se sent · nous sentons · vous sentez · se sentent" }
+  # batch 6: habits and time
+  - { lemma: retrouver, focus: true, show: "se retrouver", part: verb, en: [to meet up], batch: 6 }
+  - { lemma: lentement, part: adv, en: [slowly], batch: 6 }
+  - { lemma: pressé, part: adj, en: [in a hurry], batch: 6, forms: [pressée, pressés, pressées] }
+  - { lemma: quart, part: noun, gender: m, en: [quarter], batch: 6, forms: [quarts] }
+
+chunks:
+  - { lemma: salle de bains, en: [bathroom], batch: 1, forms: ["salle de bain", "salles de bains"] }
+  - { lemma: petit déjeuner, en: [breakfast], batch: 3, forms: ["petit-déjeuner", "petits déjeuners"] }
+  - { lemma: "d'abord", en: [first, first of all], batch: 3 }
+  - { lemma: "d'habitude", en: [usually], batch: 6 }
+  - { lemma: en semaine, en: [on weekdays], batch: 6 }
+
+items:
+  # ---------------------------------------------------------------- batch 1
+  - id: b1-01
+    speaker: chloe
+    batch: 1
+    t: Je me réveille à six heures.
+    en: I wake up at six.
+    lemmas: [réveiller]
+    acceptT: ["Je me réveille à {six heures|6 h|6h}."]
+    acceptEn: ["I {wake up|awake|wake} at {six|six o'clock|6|6:00|6 am|6 a.m.}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: me
+    clozeWrong: [te, se]
+    wrongT: ["Je se réveille à six heures.", "Je réveille à six heures."]
+
+  - id: b1-02
+    speaker: theo
+    batch: 1
+    t: Je me lève à onze heures.
+    en: I get up at eleven.
+    acceptT: ["Je me lève à {onze heures|11 h|11h}."]
+    acceptEn: ["I get up at {eleven|eleven o'clock|11|11:00|11 am|11 a.m.}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: lève
+    clozeWrong: [levons, lèves]
+    wrongT: ["Je me levons à onze heures.", "Je lève à onze heures."]
+
+  - id: b1-03
+    speaker: margaux
+    batch: 1
+    t: Théo ne se lève pas !
+    en: Théo isn't getting up!
+    acceptT: ["Théo ne se lève pas !"]
+    acceptEn: ["Théo {is not getting|does not get|will not get} up!"]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+    wrongT: ["Théo se ne lève pas !", "Théo ne lève se pas !"]
+    why: "Ne goes before the pronoun and pas after the verb: ne se lève pas."
+
+  - id: b1-04
+    speaker: chloe
+    batch: 1
+    t: Je me douche le matin.
+    en: I shower in the morning.
+    lemmas: [doucher]
+    acceptT: ["Je me douche le matin.", "Le matin, je me douche.", "Je prends ma douche le matin.", "Je prends une douche le matin."]
+    acceptEn: ["I {shower|take a shower|have a shower} in the morning.", "In the morning{,|} I {shower|take a shower|have a shower}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: douche
+    clozeWrong: [douches, douchons]
+
+  - id: b1-05
+    speaker: theo
+    batch: 1
+    t: La salle de bains est occupée !
+    en: The bathroom is occupied!
+    acceptT: ["La salle de {bains|bain} est occupée !"]
+    acceptEn: ["The bathroom is {occupied|taken|busy|in use}!", "Someone is in the bathroom!"]
+    wrongT: ["Le salle de bains est occupée !", "La salle de bains est occupé !"]
+
+  - id: b1-06
+    speaker: margaux
+    batch: 1
+    t: Mon réveil sonne à sept heures.
+    en: My alarm clock goes off at seven.
+    acceptT: ["Mon réveil sonne à {sept heures|7 h|7h}."]
+    acceptEn: ["My $ALARM {goes off|rings|sounds} at {seven|seven o'clock|7|7:00|7 am|7 a.m.}."]
+    wrongT: ["Ma réveil sonne à sept heures.", "Mon réveil sonnent à sept heures."]
+
+  - id: b1-07
+    speaker: chloe
+    batch: 1
+    t: Tu te lèves tôt ?
+    en: Do you get up early?
+    acceptT: ["{Tu te lèves|Vous vous levez|Te lèves-tu|Vous levez-vous|Est-ce que tu te lèves|Est-ce que vous vous levez} tôt ?", "Tu te lèves-tu tôt ?"]
+    acceptEn: ["{Do you get|Are you getting} up early?"]
+    grammar: ["fr:g:pronominal"]
+    cloze: te
+    clozeWrong: [se, me]
+    why: "In Montréal, Chloé might say Tu te lèves-tu tôt ? The extra -tu just marks a yes/no question."
+
+  - id: b1-08
+    speaker: theo
+    batch: 1
+    t: Où est ma serviette ?
+    en: Where is my towel?
+    acceptEn: ["Where is my towel?"]
+    wrongT: ["Où est mon serviette ?", "Où es ma serviette ?"]
+
+  - id: b1-09
+    speaker: margaux
+    batch: 1
+    t: Chloé est debout à six heures !
+    en: Chloé is up at six!
+    acceptT: ["Chloé est debout à {six heures|6 h|6h} !"]
+    acceptEn: ["Chloé is {up|awake|out of bed|on her feet} at {six|six o'clock|6|6:00|6 am|6 a.m.}!"]
+
+  - id: b1-10
+    speaker: chloe
+    batch: 1
+    t: Nous nous levons ensemble.
+    en: We get up together.
+    acceptT: ["{Nous nous levons|On se lève} ensemble."]
+    acceptEn: ["We {get|are getting} up together."]
+    grammar: ["fr:g:pronominal"]
+    cloze: levons
+    clozeWrong: [lèvent, levez]
+    why: "Nous levons has no è: the ending -ons is spoken, so the e stays plain."
+
+  - id: b1-11
+    speaker: theo
+    batch: 1
+    t: Je ne me réveille pas avant dix heures.
+    en: I don't wake up before ten.
+    lemmas: [réveiller]
+    acceptT: ["Je ne me réveille pas avant {dix heures|10 h|10h}."]
+    acceptEn: ["I {do not|don't|never} wake up before {ten|ten o'clock|10|10:00|10 am|10 a.m.}."]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+
+  - id: b1-12
+    speaker: chloe
+    batch: 1
+    t: La douche est froide !
+    en: The shower is cold!
+    lemmas: [douche]
+    acceptEn: ["The shower is {cold|freezing}!", "The shower water is {cold|freezing}!"]
+    wrongT: ["La douche est froid !", "Le douche est froide !"]
+
+  - id: b1-13
+    speaker: margaux
+    batch: 1
+    t: Vous vous réveillez à quelle heure ?
+    en: What time do you wake up?
+    lemmas: [réveiller]
+    acceptT: ["{Vous vous réveillez|Tu te réveilles} à quelle heure ?", "À quelle heure {vous réveillez-vous|te réveilles-tu|est-ce que vous vous réveillez|est-ce que tu te réveilles|vous vous réveillez|tu te réveilles} ?"]
+    acceptEn: ["{What time|At what time|When} do you wake up?"]
+    grammar: ["fr:g:pronominal"]
+    cloze: réveillez
+    clozeWrong: [réveillons, réveillent]
+
+  - id: b1-14
+    speaker: theo
+    batch: 1
+    t: Je prends une serviette et je me douche.
+    en: I take a towel and I shower.
+    lemmas: [doucher]
+    acceptEn: ["I {take|grab|get} a towel and (I) {shower|take a shower|have a shower}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b1-15
+    speaker: chloe
+    batch: 1
+    t: Ils se lèvent à six heures et demie.
+    en: They get up at half past six.
+    acceptT: ["{Ils|Elles} se lèvent à {six heures et demie|six heures trente|6 h 30|6h30}."]
+    acceptEn: ["They get up at {half past six|six thirty|6:30|half six|6:30 am|6:30 a.m.}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: lèvent
+    clozeWrong: [lève, levez]
+
+  - id: b1-16
+    speaker: margaux
+    batch: 1
+    t: Je me lève et je vais dans la salle de bains.
+    en: I get up and go to the bathroom.
+    acceptT: ["Je me lève et je vais dans la salle de {bains|bain}.", "Je me lève et je vais à la salle de {bains|bain}."]
+    acceptEn: ["I get up and (I) go {to|into} the bathroom."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b1-17
+    speaker: theo
+    batch: 1
+    t: Le réveil sonne, mais je ne me lève pas.
+    en: The alarm clock goes off, but I don't get up.
+    acceptEn: ["The $ALARM {goes off|rings}{,|} but I {do not|don't} get up."]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+
+  - id: b1-18
+    speaker: chloe
+    batch: 1
+    t: Je suis debout depuis six heures.
+    en: I've been up since six.
+    acceptT: ["Je suis debout depuis {six heures|6 h|6h}."]
+    acceptEn: ["I have been {up|awake} since {six|six o'clock|6|6:00|6 am|6 a.m.}."]
+    minLevel: 2
+    why: "Depuis + present for something that started in the past and is still going on. English says 'I've been'."
+
+  - id: b1-19
+    speaker: theo
+    batch: 1
+    t: Je prends ma serviette et je vais sous la douche.
+    en: I take my towel and get in the shower.
+    lemmas: [douche]
+    acceptEn: ["I {take|grab|get} my towel and {get in|get into|go in|step into|jump in|hop in} the shower.", "I {take|grab|get} my towel and (I) {take|have} a shower."]
+    wrongT: ["Je prends mon serviette et je vais sous la douche.", "Je prends ma serviette et je vais sous le douche."]
+
+  - id: b1-20
+    speaker: chloe
+    batch: 1
+    t: Le réveil sonne ! Tout le monde debout !
+    en: The alarm clock is going off! Everyone up!
+    acceptEn: ["The $ALARM is {going off|ringing}! {Everyone|Everybody} up!", "The $ALARM {goes off|rings}! {Everyone|Everybody} up!", "The $ALARM is {going off|ringing}! {Everyone|Everybody} get up!"]
+
+  - id: b1-21
+    speaker: margaux
+    batch: 1
+    t: Théo se douche à midi.
+    en: Théo showers at noon.
+    lemmas: [doucher]
+    acceptT: ["Théo se douche à midi.", "Théo prend sa douche à midi."]
+    acceptEn: ["Théo {showers|takes a shower|has a shower|is showering} at {noon|midday|12}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b1-22
+    speaker: chloe
+    batch: 1
+    t: La douche est libre !
+    en: The shower is free!
+    lemmas: [douche]
+    acceptEn: ["The shower is {free|available|empty}!"]
+    wrongT: ["Le douche est libre !", "La douche sont libre !"]
+
+  # ---------------------------------------------------------------- batch 2
+  - id: b2-01
+    speaker: chloe
+    batch: 2
+    t: Je me lave les mains.
+    en: I wash my hands.
+    lemmas: [laver]
+    acceptEn: ["I {wash|am washing} my hands."]
+    grammar: ["fr:g:pronominal"]
+    cloze: lave
+    clozeWrong: [laves, lavons]
+    wrongT: ["Je me lave mes mains.", "Je lave me les mains."]
+    why: "Body parts take les, not mes: the pronoun me already says whose hands they are."
+
+  - id: b2-02
+    speaker: margaux
+    batch: 2
+    t: Je me brosse les dents.
+    en: I brush my teeth.
+    lemmas: [brosser]
+    acceptT: ["Je me {brosse|lave} les dents."]
+    acceptEn: ["I {brush|am brushing|clean} my teeth."]
+    grammar: ["fr:g:pronominal"]
+    cloze: brosse
+    clozeWrong: [brosses, brossons]
+    wrongT: ["Je me brosse mes dents.", "Je brosse me les dents."]
+
+  - id: b2-03
+    speaker: theo
+    batch: 2
+    t: Je m'habille vite.
+    en: I get dressed quickly.
+    acceptT: ["Je m'habille {vite|rapidement}."]
+    acceptEn: ["I {get dressed|dress|am getting dressed} {quickly|fast}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: habille
+    clozeWrong: [habilles, habillons]
+    wrongT: ["Je me habille vite.", "Je s'habille vite."]
+    why: "Me becomes m' before a vowel or a silent h: je m'habille."
+
+  - id: b2-04
+    speaker: chloe
+    batch: 2
+    t: Tu te coiffes devant le miroir ?
+    en: Do you do your hair in front of the mirror?
+    acceptT: ["{Tu te coiffes|Vous vous coiffez|Te coiffes-tu|Vous coiffez-vous|Est-ce que tu te coiffes|Est-ce que vous vous coiffez} devant le miroir ?"]
+    acceptEn: ["{Do you do|Do you brush|Do you comb|Are you doing|Do you fix|Are you fixing} your hair in front of the mirror?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b2-05
+    speaker: margaux
+    batch: 2
+    t: Où est le savon ?
+    en: Where is the soap?
+    acceptEn: ["Where is the soap?"]
+    wrongT: ["Où est la savon ?", "Où sont le savon ?"]
+
+  - id: b2-06
+    speaker: theo
+    batch: 2
+    t: Je ne me coiffe pas. Pas le temps !
+    en: I don't do my hair. No time!
+    acceptEn: ["I {do not|don't} {do|brush|comb} my hair. No time!", "I {do not|don't} {do|brush|comb} my hair. {I have no|I don't have|I haven't got} time!"]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+
+  - id: b2-07
+    speaker: chloe
+    batch: 2
+    t: Elle s'habille en noir.
+    en: She dresses in black.
+    acceptEn: ["She {dresses|is dressed|is dressing|is getting dressed|wears|is wearing} (in) black."]
+    grammar: ["fr:g:pronominal"]
+    wrongT: ["Elle se habille en noir.", "Elle s'habillent en noir."]
+    minLevel: 1
+
+  - id: b2-08
+    speaker: margaux
+    batch: 2
+    t: Je mets mon pull rouge.
+    en: I'm putting on my red sweater.
+    acceptEn: ["I {am putting on|put on} my red $SWEATER.", "I {am putting|put} my red $SWEATER on.", "I {am wearing|wear} my red $SWEATER."]
+    wrongT: ["Je mets mon rouge pull.", "Je mets ma pull rouge."]
+    why: "Colors come after the noun: un pull rouge."
+
+  - id: b2-09
+    speaker: chloe
+    batch: 2
+    t: Nous nous brossons les dents ensemble.
+    en: We brush our teeth together.
+    lemmas: [brosser]
+    acceptT: ["{Nous nous brossons|On se brosse} les dents ensemble."]
+    acceptEn: ["We {brush|clean} our teeth together."]
+    grammar: ["fr:g:pronominal"]
+    cloze: brossons
+    clozeWrong: [brossez, brossent]
+
+  - id: b2-10
+    speaker: theo
+    batch: 2
+    t: Tu te laves les cheveux ?
+    en: Are you washing your hair?
+    lemmas: [laver]
+    acceptT: ["{Tu te laves|Vous vous lavez|Te laves-tu|Vous lavez-vous|Est-ce que tu te laves|Est-ce que vous vous lavez} les cheveux ?"]
+    acceptEn: ["{Are you washing|Do you wash|Will you wash} your hair?"]
+    grammar: ["fr:g:pronominal"]
+    why: "Hair is plural in French: les cheveux."
+
+  - id: b2-11
+    speaker: margaux
+    batch: 2
+    t: Le miroir de la salle de bains est petit.
+    en: The bathroom mirror is small.
+    acceptT: ["Le miroir de la salle de {bains|bain} est petit."]
+    acceptEn: ["The bathroom mirror is {small|little|tiny}.", "The mirror in the bathroom is {small|little|tiny}."]
+
+  - id: b2-12
+    speaker: chloe
+    batch: 2
+    t: Elles se coiffent et elles s'habillent.
+    en: They do their hair and get dressed.
+    acceptT: ["{Elles|Ils} se coiffent et {elles|ils} s'habillent."]
+    acceptEn: ["They do their hair and (they) get dressed.", "They {brush|comb} their hair and (they) get dressed."]
+    grammar: ["fr:g:pronominal"]
+    cloze: coiffent
+    clozeWrong: [coiffe, coiffez]
+    minLevel: 1
+
+  - id: b2-13
+    speaker: theo
+    batch: 2
+    t: Mon pull est sur le lit.
+    en: My sweater is on the bed.
+    acceptEn: ["My $SWEATER is on the bed."]
+
+  - id: b2-14
+    speaker: margaux
+    batch: 2
+    t: Vous vous habillez pour l'école ?
+    en: Are you getting dressed for school?
+    acceptT: ["{Vous vous habillez|Tu t'habilles|Vous habillez-vous|T'habilles-tu|Est-ce que vous vous habillez|Est-ce que tu t'habilles} pour l'école ?"]
+    acceptEn: ["{Are you getting dressed|Do you get dressed|Are you dressing} for school?"]
+    grammar: ["fr:g:pronominal"]
+    cloze: habillez
+    clozeWrong: [habillons, habillent]
+
+  - id: b2-15
+    speaker: chloe
+    batch: 2
+    t: Je me lave avec du savon.
+    en: I wash with soap.
+    lemmas: [laver]
+    acceptEn: ["I wash (myself) with soap.", "I {wash|am washing} with (some) soap."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b2-16
+    speaker: theo
+    batch: 2
+    t: Il se regarde dans le miroir.
+    en: He looks at himself in the mirror.
+    acceptEn: ["He {looks|is looking} at himself in the mirror.", "He {checks|is checking} himself out in the mirror."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b2-17
+    speaker: margaux
+    batch: 2
+    t: J'ai les cheveux longs.
+    en: I have long hair.
+    acceptEn: ["I have long hair.", "I have got long hair.", "My hair is long."]
+    wrongT: ["J'ai le cheveux longs.", "J'ai les cheveux long."]
+    why: "French describes hair with avoir les cheveux + adjective, in the plural."
+
+  - id: b2-18
+    speaker: chloe
+    batch: 2
+    t: Je me brosse les cheveux.
+    en: I brush my hair.
+    lemmas: [brosser]
+    acceptT: ["Je me {brosse|coiffe} les cheveux."]
+    acceptEn: ["I {brush|am brushing|comb|am combing} my hair."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b2-19
+    speaker: margaux
+    batch: 2
+    t: Le savon et la serviette sont dans la salle de bains.
+    en: The soap and the towel are in the bathroom.
+    acceptT: ["Le savon et la serviette sont dans la salle de {bains|bain}."]
+    acceptEn: ["The soap and the towel are in the bathroom."]
+    wrongT: ["Le savon et la serviette est dans la salle de bains.", "La savon et la serviette sont dans la salle de bains."]
+
+  - id: b2-20
+    speaker: chloe
+    batch: 2
+    t: Il fait froid, je mets un pull.
+    en: It's cold, I'm putting on a sweater.
+    acceptT: ["Il fait froid{,|;} je mets un pull.", "Il fait froid, alors je mets un pull."]
+    acceptEn: ["It is cold{,|;} (so) I am putting on a $SWEATER.", "It is cold{,|;} (so) I {put on|will put on} a $SWEATER.", "It is cold{,|;} (so) I {am putting|put} a $SWEATER on."]
+
+  # ---------------------------------------------------------------- batch 3
+  - id: b3-01
+    speaker: chloe
+    batch: 3
+    t: Je me prépare pour le travail.
+    en: I'm getting ready for work.
+    lemmas: [préparer]
+    acceptEn: ["I {am getting ready|get ready|am preparing|prepare} for work."]
+    grammar: ["fr:g:pronominal"]
+    cloze: prépare
+    clozeWrong: [prépares, préparons]
+
+  - id: b3-02
+    speaker: margaux
+    batch: 3
+    t: Dépêche-toi, Théo !
+    en: Hurry up, Théo!
+    lemmas: [dépêcher]
+    acceptT: ["{Dépêche-toi|Dépêchez-vous}, Théo !", "Théo, {dépêche-toi|dépêchez-vous} !"]
+    acceptEn: ["Hurry (up), Théo!", "Théo, hurry (up)!", "Come on, Théo, hurry (up)!"]
+    why: "This is a command: the pronoun goes after the verb, and te becomes toi. Commands come later; keep this one as a phrase."
+
+  - id: b3-03
+    speaker: chloe
+    batch: 3
+    t: Je prends mon petit déjeuner à sept heures.
+    en: I have breakfast at seven.
+    acceptT: ["Je prends mon {petit déjeuner|petit-déjeuner} à {sept heures|7 h|7h}.", "Je prends le {petit déjeuner|petit-déjeuner} à {sept heures|7 h|7h}.", "Je déjeune à {sept heures|7 h|7h}."]
+    acceptEn: ["I {have|eat} (my) breakfast at {seven|seven o'clock|7|7:00|7 am|7 a.m.}."]
+    why: "In France the morning meal is le petit déjeuner. In Québec, Chloé would call it le déjeuner."
+
+  - id: b3-04
+    speaker: theo
+    batch: 3
+    t: Une tartine avec de la confiture, s'il te plaît.
+    en: A slice of bread with jam, please.
+    acceptT: ["Une tartine {avec de la|à la} confiture, s'il {te|vous} plaît."]
+    acceptEn: ["A {slice|piece} of bread {with|and} jam, please.", "{Some|A} bread {with|and} jam, please.", "A {slice|piece} of toast {with|and} jam, please.", "Bread and jam, please."]
+    why: "Une tartine is a slice of bread, often baguette, spread with butter or jam: the classic French breakfast."
+
+  - id: b3-05
+    speaker: margaux
+    batch: 3
+    t: D'abord je me lave, ensuite je m'habille.
+    en: First I wash, then I get dressed.
+    lemmas: [laver]
+    acceptT: ["D'abord{,|} je me lave{,|;} {ensuite|puis|après} je m'habille.", "D'abord{,|} je me lave{,|;} et {ensuite|puis|après} je m'habille."]
+    acceptEn: ["First{,|} I {wash|get washed|have a wash}{,|;} (and) then I get dressed."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b3-06
+    speaker: theo
+    batch: 3
+    t: Je me dépêche, je suis en retard !
+    en: I'm hurrying, I'm late!
+    lemmas: [dépêcher]
+    acceptT: ["Je me dépêche, je suis en retard !", "Je me dépêche parce que je suis en retard !"]
+    acceptEn: ["I am {hurrying|rushing}{,|;} I am {late|running late}!", "I am {hurrying|rushing} because I am late!"]
+    grammar: ["fr:g:pronominal"]
+    cloze: dépêche
+    clozeWrong: [dépêches, dépêchons]
+
+  - id: b3-07
+    speaker: chloe
+    batch: 3
+    t: Mon sac est prêt.
+    en: My bag is ready.
+    acceptEn: ["My bag is ready.", "My bag is packed."]
+    wrongT: ["Mon sac est prête.", "Ma sac est prêt."]
+
+  - id: b3-08
+    speaker: margaux
+    batch: 3
+    t: Nous prenons le funiculaire pour aller à Fourvière.
+    en: We take the funicular to go to Fourvière.
+    acceptT: ["{Nous prenons|On prend} le funiculaire pour aller à Fourvière."]
+    acceptEn: ["We {take|are taking|catch|ride} the funicular {to go to|to get to|up to|to go up to|to} Fourvière."]
+    why: "Lyon's funiculars are nicknamed la ficelle, 'the string'. One climbs the hill to Fourvière."
+
+  - id: b3-09
+    speaker: theo
+    batch: 3
+    t: L'arrêt de bus est devant la librairie.
+    en: The bus stop is in front of the bookshop.
+    acceptT: ["L'arrêt de bus est devant la librairie.", "L'arrêt du bus est devant la librairie."]
+    acceptEn: ["The bus stop is in front of the {bookshop|bookstore|book shop}.", "The bus stop is outside the {bookshop|bookstore|book shop}."]
+    wrongT: ["Le arrêt de bus est devant la librairie.", "L'arrêt de bus est derrière la librairie."]
+
+  - id: b3-10
+    speaker: chloe
+    batch: 3
+    t: Vous vous préparez vite le matin ?
+    en: Do you get ready quickly in the morning?
+    lemmas: [préparer]
+    acceptT: ["{Vous vous préparez|Tu te prépares|Vous préparez-vous|Te prépares-tu|Est-ce que vous vous préparez|Est-ce que tu te prépares} {vite|rapidement} le matin ?", "Le matin, {vous vous préparez|tu te prépares} {vite|rapidement} ?"]
+    acceptEn: ["Do you get ready {quickly|fast} in the morning?", "In the morning{,|} do you get ready {quickly|fast}?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b3-11
+    speaker: margaux
+    batch: 3
+    t: Je mange une tartine avant l'école.
+    en: I eat a slice of bread before school.
+    acceptEn: ["I {eat|have} a {slice|piece} of bread before school.", "I {eat|have} (some) bread {and jam|and butter|} before school.", "I {eat|have} a {slice|piece} of toast before school."]
+
+  - id: b3-12
+    speaker: theo
+    batch: 3
+    t: On se dépêche ? Le bus arrive !
+    en: Shall we hurry? The bus is coming!
+    lemmas: [dépêcher]
+    acceptT: ["{On se dépêche|Nous nous dépêchons} ? Le bus arrive !"]
+    acceptEn: ["{Shall we|Should we} hurry? The bus is {coming|arriving|here}!", "{Let's|We should} hurry{!|.} The bus is {coming|arriving|here}!", "Hurry up{!|.} The bus is coming!"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b3-13
+    speaker: chloe
+    batch: 3
+    t: Le petit déjeuner est prêt !
+    en: Breakfast is ready!
+    acceptT: ["Le {petit déjeuner|petit-déjeuner} est prêt !"]
+    acceptEn: ["Breakfast is ready!", "The breakfast is ready!"]
+
+  - id: b3-14
+    speaker: margaux
+    batch: 3
+    t: Je mets mes livres dans mon sac.
+    en: I put my books in my bag.
+    acceptEn: ["I {put|am putting|pack|am packing} my books {in|into} my bag."]
+
+  - id: b3-15
+    speaker: theo
+    batch: 3
+    t: D'abord un café, ensuite on parle.
+    en: First a coffee, then we talk.
+    acceptT: ["D'abord un café, {ensuite|puis|après} on parle.", "D'abord un café, {ensuite|puis|après} nous parlons."]
+    acceptEn: ["First (a) coffee{,|;} then we talk.", "Coffee first{,|;} then we talk.", "First (a) coffee{,|;} then we {can talk|will talk|'ll talk}."]
+
+  - id: b3-16
+    speaker: chloe
+    batch: 3
+    t: Ils se dépêchent pour prendre le funiculaire.
+    en: They hurry to catch the funicular.
+    lemmas: [dépêcher]
+    acceptT: ["{Ils|Elles} se dépêchent pour prendre le funiculaire."]
+    acceptEn: ["They {hurry|are hurrying|rush|are rushing} to {catch|take|get} the funicular."]
+    grammar: ["fr:g:pronominal"]
+    cloze: dépêchent
+    clozeWrong: [dépêche, dépêchez]
+    minLevel: 1
+
+  - id: b3-17
+    speaker: margaux
+    batch: 3
+    t: La confiture de ma grand-mère est très bonne.
+    en: My grandmother's jam is very good.
+    acceptEn: ["My $GRANDMA's jam is {very|really|so} {good|tasty|nice}.", "The jam my $GRANDMA makes is {very|really|so} good."]
+    wrongT: ["La confiture de ma grand-mère est très bon.", "Le confiture de ma grand-mère est très bonne."]
+
+  - id: b3-18
+    speaker: theo
+    batch: 3
+    t: Le bus s'arrête devant la librairie.
+    en: The bus stops in front of the bookshop.
+    acceptEn: ["The bus stops {in front of|outside} the {bookshop|bookstore|book shop}."]
+    grammar: ["fr:g:pronominal"]
+    why: "Arrêter is to stop something; s'arrêter is to stop (yourself)."
+
+  - id: b3-19
+    speaker: chloe
+    batch: 3
+    t: Il y a un arrêt de funiculaire près d'ici.
+    en: There's a funicular stop near here.
+    acceptT: ["Il y a un arrêt de funiculaire {près d'ici|pas loin d'ici|à côté}."]
+    acceptEn: ["There is a funicular {stop|station} {near here|nearby|close by|close to here}."]
+    minLevel: 1
+
+  - id: b3-20
+    speaker: chloe
+    batch: 3
+    t: D'abord je me prépare, ensuite je prends mon sac.
+    en: First I get ready, then I take my bag.
+    lemmas: [préparer]
+    acceptT: ["D'abord{,|} je me prépare{,|;} {ensuite|puis|après} je prends mon sac."]
+    acceptEn: ["First{,|} I get ready{,|;} (and) then I {take|grab|get|pick up} my bag."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b3-21
+    speaker: theo
+    batch: 3
+    t: Chloé attend à l'arrêt de bus.
+    en: Chloé is waiting at the bus stop.
+    acceptEn: ["Chloé {is waiting|waits} at the bus stop."]
+    wrongT: ["Chloé attend au arrêt de bus.", "Chloé attende à l'arrêt de bus."]
+
+  - id: b3-22
+    speaker: margaux
+    batch: 3
+    t: J'aime beaucoup la confiture.
+    en: I really like jam.
+    acceptT: ["J'aime beaucoup la confiture.", "J'adore la confiture."]
+    acceptEn: ["I {really like|love|like} jam {a lot|very much|}.", "I really like jam."]
+    wrongT: ["J'aime beaucoup de confiture.", "Je aime beaucoup la confiture."]
+    why: "Likes and dislikes take le, la, les: j'aime la confiture."
+
+  # ---------------------------------------------------------------- batch 4
+  - id: b4-01
+    speaker: chloe
+    batch: 4
+    t: Je me couche à dix heures.
+    en: I go to bed at ten.
+    lemmas: [coucher]
+    acceptT: ["Je me couche à {dix heures|10 h|10h|vingt-deux heures|22 h|22h}."]
+    acceptEn: ["I go to bed at {ten|ten o'clock|10|10:00|10 pm|10 p.m.}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: couche
+    clozeWrong: [couches, couchons]
+
+  - id: b4-02
+    speaker: theo
+    batch: 4
+    t: Je me couche après minuit.
+    en: I go to bed after midnight.
+    lemmas: [coucher]
+    acceptEn: ["I go to bed after midnight."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-03
+    speaker: margaux
+    batch: 4
+    t: Je m'endors vite.
+    en: I fall asleep quickly.
+    acceptT: ["Je m'endors {vite|rapidement|tout de suite}."]
+    acceptEn: ["I fall asleep {quickly|fast|right away}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: endors
+    clozeWrong: [endort, endormons]
+    wrongT: ["Je me endors vite.", "Je m'endort vite."]
+
+  - id: b4-04
+    speaker: chloe
+    batch: 4
+    t: Je mets mon pyjama.
+    en: I put on my pajamas.
+    acceptEn: ["I {put on|am putting on} my $PJS.", "I {put|am putting} my $PJS on."]
+    wrongT: ["Je mets ma pyjama.", "Je mets mon pyjamas."]
+    why: "Un pyjama is singular in French, even though English says pajamas."
+
+  - id: b4-05
+    speaker: margaux
+    batch: 4
+    t: À quatre heures et demie, c'est le goûter !
+    en: At half past four, it's snack time!
+    lemmas: [goûter]
+    acceptT: ["À {quatre heures et demie|seize heures trente|16 h 30|16h30}, c'est le goûter !", "C'est le goûter à {quatre heures et demie|seize heures trente|16 h 30|16h30} !"]
+    acceptEn: ["At {half past four|four thirty|4:30|half four}{,|} it is snack time!", "At {half past four|four thirty|4:30|half four}{,|} it is time for (an|the|our) {snack|afternoon snack}!", "It is snack time at {half past four|four thirty|4:30}!"]
+    why: "Le goûter is the after-school snack, around 4:30. Bread and chocolate is the classic."
+
+  - id: b4-06
+    speaker: theo
+    batch: 4
+    t: Je me repose un peu.
+    en: I'm resting a bit.
+    lemmas: [reposer]
+    acceptEn: ["I {am resting|rest|am taking a rest|am having a rest|will rest} (for) a {bit|little|little bit|while}.", "I {am taking|take} a {short|little} {rest|break}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-07
+    speaker: chloe
+    batch: 4
+    t: Tu te couches déjà ?
+    en: Are you going to bed already?
+    lemmas: [coucher]
+    acceptT: ["{Tu te couches|Vous vous couchez|Te couches-tu|Vous couchez-vous|Est-ce que tu te couches|Est-ce que vous vous couchez} déjà ?"]
+    acceptEn: ["{Are you going|You are going|Going} to bed already?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-08
+    speaker: margaux
+    batch: 4
+    t: Gnafron s'endort sur mon lit.
+    en: Gnafron falls asleep on my bed.
+    acceptEn: ["Gnafron {falls asleep|is falling asleep|dozes off|goes to sleep} on my bed."]
+    grammar: ["fr:g:pronominal"]
+    cloze: endort
+    clozeWrong: [endors, endorment]
+
+  - id: b4-09
+    speaker: theo
+    batch: 4
+    t: Le dimanche, nous nous reposons.
+    en: On Sundays, we rest.
+    lemmas: [reposer]
+    acceptT: ["Le dimanche, {nous nous reposons|on se repose}.", "{Nous nous reposons|On se repose} le dimanche."]
+    acceptEn: ["{On Sundays|Sundays}{,|} we {rest|relax|take it easy}.", "We {rest|relax|take it easy} {on Sundays|Sundays}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: reposons
+    clozeWrong: [reposez, reposent]
+
+  - id: b4-10
+    speaker: chloe
+    batch: 4
+    t: Ils ne se couchent jamais avant minuit.
+    en: They never go to bed before midnight.
+    lemmas: [coucher]
+    acceptT: ["{Ils|Elles} ne se couchent jamais avant minuit."]
+    acceptEn: ["They never go to bed before midnight."]
+    grammar: ["fr:g:pronominal"]
+    wrongT: ["Ils se ne couchent jamais avant minuit.", "Ils ne couchent se jamais avant minuit."]
+    why: "Ne… jamais wraps around the pronoun and the verb, just like ne… pas."
+
+  - id: b4-11
+    speaker: margaux
+    batch: 4
+    t: Je ne m'endors pas, j'ai peur du noir.
+    en: I can't fall asleep, I'm afraid of the dark.
+    acceptEn: ["I {can't|cannot|don't|am not falling} {fall |}asleep{,|;} I am {afraid|scared} of the dark.", "I {can't|cannot} {get to sleep|sleep}{,|;} I am {afraid|scared} of the dark."]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+    minLevel: 1
+
+  - id: b4-12
+    speaker: theo
+    batch: 4
+    t: Après le goûter, on se repose.
+    en: After the snack, we rest.
+    lemmas: [goûter, reposer]
+    acceptT: ["Après le goûter, {on se repose|nous nous reposons}.", "{On se repose|Nous nous reposons} après le goûter."]
+    acceptEn: ["After the {snack|afternoon snack}{,|} we {rest|relax|have a rest}.", "We {rest|relax|have a rest} after the {snack|afternoon snack}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-13
+    speaker: chloe
+    batch: 4
+    t: Mon pyjama est dans la salle de bains.
+    en: My pajamas are in the bathroom.
+    acceptT: ["Mon pyjama est dans la salle de {bains|bain}."]
+    acceptEn: ["My $PJS {are|is} in the bathroom."]
+
+  - id: b4-14
+    speaker: margaux
+    batch: 4
+    t: Vous vous couchez à quelle heure ?
+    en: What time do you go to bed?
+    lemmas: [coucher]
+    acceptT: ["{Vous vous couchez|Tu te couches} à quelle heure ?", "À quelle heure {vous couchez-vous|te couches-tu|est-ce que vous vous couchez|est-ce que tu te couches|vous vous couchez|tu te couches} ?"]
+    acceptEn: ["{What time|At what time|When} do you go to bed?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-15
+    speaker: theo
+    batch: 4
+    t: Il est minuit ! Je me couche.
+    en: It's midnight! I'm going to bed.
+    lemmas: [coucher]
+    acceptEn: ["It is midnight! I am going to bed.", "It is midnight! I am off to bed.", "It is midnight! I go to bed."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-16
+    speaker: chloe
+    batch: 4
+    t: Je m'endors toujours devant la télévision.
+    en: I always fall asleep in front of the TV.
+    acceptT: ["Je m'endors toujours devant la {télévision|télé}."]
+    acceptEn: ["I always fall asleep in front of the {TV|television|telly}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b4-17
+    speaker: margaux
+    batch: 4
+    t: Le goûter, c'est une tartine et un fruit.
+    en: The snack is a slice of bread and a piece of fruit.
+    lemmas: [goûter]
+    acceptT: ["Le goûter, c'est une tartine et un fruit.", "Pour le goûter, c'est une tartine et un fruit."]
+    acceptEn: ["The {snack|afternoon snack} is a {slice|piece} of bread and {a piece of fruit|a fruit|some fruit}.", "{For|At} {snack time|the snack}{,|} it is a {slice|piece} of bread and {a piece of fruit|a fruit|some fruit}."]
+    minLevel: 1
+
+  - id: b4-18
+    speaker: chloe
+    batch: 4
+    t: Théo est encore en pyjama à midi !
+    en: Théo is still in his pajamas at noon!
+    acceptEn: ["Théo is still in his $PJS at {noon|midday|12}!", "At {noon|midday|12}{,|} Théo is still in his $PJS!"]
+    why: "Être en pyjama: to be in your pajamas. Encore here means still."
+
+  # ---------------------------------------------------------------- batch 5
+  - id: b5-01
+    speaker: chloe
+    batch: 5
+    t: Je m'appelle Chloé.
+    en: My name is Chloé.
+    lemmas: [appeler]
+    acceptEn: ["My name is Chloé.", "I am Chloé.", "I am called Chloé.", "Call me Chloé."]
+    grammar: ["fr:g:pronominal"]
+    cloze: appelle
+    clozeWrong: [appelles, appelons]
+    why: "S'appeler, literally 'to call yourself', is how French gives names. Double l in the singular: je m'appelle."
+
+  - id: b5-02
+    speaker: theo
+    batch: 5
+    t: On se promène dans le quartier ?
+    en: Shall we go for a walk around the neighborhood?
+    lemmas: [promener]
+    acceptT: ["{On se promène|Nous nous promenons} dans le quartier ?", "Est-ce qu'on se promène dans le quartier ?"]
+    acceptEn: ["{Shall we|Should we|Do you want to|Want to} {go for|take|have} a walk {around|in|through} the {neighborhood|neighbourhood|area}?", "{Shall we|Should we} walk {around|through} the {neighborhood|neighbourhood|area}?", "{Let's|We} {go for|take} a walk {around|in} the {neighborhood|neighbourhood|area}?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-03
+    speaker: margaux
+    batch: 5
+    t: Je m'ennuie !
+    en: I'm bored!
+    lemmas: [ennuyer]
+    acceptEn: ["I am bored!", "I am so bored!", "I am getting bored!"]
+    grammar: ["fr:g:pronominal"]
+    cloze: ennuie
+    clozeWrong: [ennuies, ennuyez]
+    wrongT: ["Je suis ennuyeux !", "Je me ennuie !"]
+    why: "I'm bored is je m'ennuie. Je suis ennuyeux means 'I am boring'."
+
+  - id: b5-04
+    speaker: chloe
+    batch: 5
+    t: Nous nous amusons beaucoup.
+    en: We have a lot of fun.
+    lemmas: [amuser]
+    acceptT: ["{Nous nous amusons|On s'amuse} beaucoup."]
+    acceptEn: ["We have {a lot of|lots of|so much|great} fun.", "We {are having|have} {a lot of|lots of|so much} fun.", "We enjoy ourselves {a lot|very much}.", "We have a {great|really good} time."]
+    grammar: ["fr:g:pronominal"]
+    cloze: amusons
+    clozeWrong: [amusez, amusent]
+
+  - id: b5-05
+    speaker: theo
+    batch: 5
+    t: Tu te souviens de Chloé ?
+    en: Do you remember Chloé?
+    lemmas: [souvenir]
+    acceptT: ["{Tu te souviens|Vous vous souvenez|Te souviens-tu|Vous souvenez-vous|Est-ce que tu te souviens|Est-ce que vous vous souvenez} de Chloé ?"]
+    acceptEn: ["Do you remember Chloé?"]
+    grammar: ["fr:g:pronominal"]
+    wrongT: ["Tu te souviens Chloé ?", "Tu souviens de Chloé ?"]
+    why: "Se souvenir de: to remember. It's conjugated like venir: je me souviens, ils se souviennent."
+
+  - id: b5-06
+    speaker: margaux
+    batch: 5
+    t: Théo et Chloé se disputent.
+    en: Théo and Chloé are arguing.
+    lemmas: [disputer]
+    acceptEn: ["Théo and Chloé {are arguing|argue|are fighting|fight|are quarreling|quarrel|are bickering|bicker}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-07
+    speaker: chloe
+    batch: 5
+    t: Je me sens fatiguée.
+    en: I feel tired.
+    lemmas: [sentir, fatigué]
+    acceptT: ["Je me sens {fatiguée|fatigué}."]
+    acceptEn: ["I {feel|am feeling} tired."]
+    grammar: ["fr:g:pronominal"]
+    cloze: sens
+    clozeWrong: [sent, sentons]
+    why: "Chloé writes fatiguée with an extra e because she is a woman. Se sentir is like partir: je me sens."
+
+  - id: b5-08
+    speaker: theo
+    batch: 5
+    t: Comment s'appelle le chat ?
+    en: What's the cat's name?
+    lemmas: [appeler]
+    acceptT: ["Comment s'appelle le chat ?", "Le chat s'appelle comment ?", "Comment le chat s'appelle-t-il ?"]
+    acceptEn: ["What is the cat's name?", "What is the cat called?", "What is the name of the cat?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-09
+    speaker: margaux
+    batch: 5
+    t: On s'amuse bien avec Gnafron.
+    en: We have fun with Gnafron.
+    lemmas: [amuser]
+    acceptT: ["{On s'amuse|Nous nous amusons} bien avec Gnafron."]
+    acceptEn: ["We have {fun|a lot of fun|great fun|a good time} with Gnafron.", "We {really |}enjoy ourselves with Gnafron."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-10
+    speaker: chloe
+    batch: 5
+    t: Je ne me souviens pas.
+    en: I don't remember.
+    lemmas: [souvenir]
+    acceptEn: ["I {do not|don't|cannot|can't} remember."]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+    cloze: souviens
+    clozeWrong: [souvient, souvenons]
+
+  - id: b5-11
+    speaker: theo
+    batch: 5
+    t: Vous vous ennuyez à la radio ?
+    en: Do you get bored at the radio station?
+    lemmas: [ennuyer]
+    acceptT: ["{Vous vous ennuyez|Tu t'ennuies|Vous ennuyez-vous|T'ennuies-tu|Est-ce que vous vous ennuyez|Est-ce que tu t'ennuies} à la radio ?"]
+    acceptEn: ["{Do you get|Are you|Are you getting} bored at the radio (station)?"]
+    grammar: ["fr:g:pronominal"]
+    cloze: ennuyez
+    clozeWrong: [ennuiez, ennuient]
+
+  - id: b5-12
+    speaker: margaux
+    batch: 5
+    t: Je me promène avec ma grand-mère.
+    en: I go for a walk with my grandmother.
+    lemmas: [promener]
+    acceptEn: ["I {go for a walk|take a walk|walk|am walking|am going for a walk|am taking a walk|go walking} with my $GRANDMA."]
+    grammar: ["fr:g:pronominal"]
+    cloze: promène
+    clozeWrong: [promènes, promenons]
+
+  - id: b5-13
+    speaker: chloe
+    batch: 5
+    t: Mes parents se disputent souvent.
+    en: My parents often argue.
+    lemmas: [disputer]
+    acceptEn: ["My parents {often|frequently} {argue|fight|quarrel|bicker}.", "My parents {argue|fight|quarrel} {a lot|often}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: disputent
+    clozeWrong: [dispute, disputez]
+
+  - id: b5-14
+    speaker: theo
+    batch: 5
+    t: Tu te sens bien ?
+    en: Are you feeling okay?
+    lemmas: [sentir]
+    acceptT: ["{Tu te sens|Vous vous sentez|Te sens-tu|Vous sentez-vous|Est-ce que tu te sens|Est-ce que vous vous sentez} bien ?"]
+    acceptEn: ["{Are you feeling|Do you feel} {okay|well|all right|alright|good|fine}?", "Are you {okay|all right|alright}?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-15
+    speaker: margaux
+    batch: 5
+    t: Comment s'appellent tes amis ?
+    en: What are your friends' names?
+    lemmas: [appeler]
+    acceptT: ["Comment s'appellent {tes|vos} amis ?", "{Tes|Vos} amis s'appellent comment ?", "{Tes|Vos} amis, ils s'appellent comment ?"]
+    acceptEn: ["What are your friends' names?", "What are your friends called?"]
+    grammar: ["fr:g:pronominal"]
+    cloze: appellent
+    clozeWrong: [appelle, appelez]
+
+  - id: b5-16
+    speaker: chloe
+    batch: 5
+    t: Je me souviens de mon premier jour à Lyon.
+    en: I remember my first day in Lyon.
+    lemmas: [souvenir]
+    acceptEn: ["I remember my first day in Lyon."]
+    grammar: ["fr:g:pronominal"]
+    minLevel: 1
+
+  - id: b5-17
+    speaker: theo
+    batch: 5
+    t: On ne s'ennuie jamais ici !
+    en: We never get bored here!
+    lemmas: [ennuyer]
+    acceptT: ["{On ne s'ennuie|Nous ne nous ennuyons} jamais ici !"]
+    acceptEn: ["{We|You} never get bored here!", "{We|You} are never bored here!", "It is never boring here!"]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+
+  - id: b5-18
+    speaker: margaux
+    batch: 5
+    t: Nous nous promenons le dimanche.
+    en: We go for walks on Sundays.
+    lemmas: [promener]
+    acceptT: ["{Nous nous promenons|On se promène} le dimanche.", "Le dimanche, {nous nous promenons|on se promène}."]
+    acceptEn: ["We {go for walks|go for a walk|take walks|take a walk|walk} {on Sundays|Sundays}.", "{On Sundays|Sundays}{,|} we {go for walks|go for a walk|take a walk|walk}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-19
+    speaker: margaux
+    batch: 5
+    t: Les enfants s'amusent dans le parc.
+    en: The children are having fun in the park.
+    lemmas: [amuser]
+    acceptEn: ["(The) {children|kids} {are having|have} fun in the park.", "(The) {children|kids} {are playing|play} in the park.", "(The) {children|kids} {are enjoying|enjoy} themselves in the park."]
+    grammar: ["fr:g:pronominal"]
+    cloze: amusent
+    clozeWrong: [amuse, amusez]
+
+  - id: b5-20
+    speaker: chloe
+    batch: 5
+    t: Pourquoi vous vous disputez ?
+    en: Why are you arguing?
+    lemmas: [disputer]
+    acceptT: ["Pourquoi {vous vous disputez|tu te disputes|vous disputez-vous|est-ce que vous vous disputez|est-ce que tu te disputes} ?"]
+    acceptEn: ["Why {are you|are you two|are you guys|do you} {arguing|argue|fighting|fight|quarreling|quarrel}?"]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b5-21
+    speaker: theo
+    batch: 5
+    t: Je ne me sens pas bien.
+    en: I don't feel well.
+    lemmas: [sentir]
+    acceptEn: ["I {do not|don't} feel {well|good|okay|very well|great}.", "I am not feeling {well|good|great}."]
+    grammar: ["fr:g:pronominal", "fr:g:negation-basic"]
+
+  # ---------------------------------------------------------------- batch 6
+  - id: b6-01
+    speaker: chloe
+    batch: 6
+    t: D'habitude, je me lève à six heures.
+    en: Usually, I get up at six.
+    acceptT: ["D'habitude{,|} je me lève à {six heures|6 h|6h}.", "Je me lève d'habitude à {six heures|6 h|6h}.", "Je me lève à {six heures|6 h|6h} d'habitude."]
+    acceptEn: ["$USUALLY{,|} I get up at {six|six o'clock|6|6:00|6 am|6 a.m.}.", "I {usually|normally|generally} get up at {six|six o'clock|6|6:00|6 am|6 a.m.}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b6-02
+    speaker: theo
+    batch: 6
+    t: On se retrouve au café ?
+    en: Shall we meet at the café?
+    lemmas: [retrouver]
+    acceptT: ["{On se retrouve|Nous nous retrouvons} au café ?", "Est-ce qu'on se retrouve au café ?"]
+    acceptEn: ["{Shall we|Should we|Do you want to|Want to} meet (up) {at|in} the {café|cafe}?", "{Let's|We} meet (up) {at|in} the {café|cafe}?", "{Meet|See you} at the {café|cafe}?"]
+    grammar: ["fr:g:pronominal"]
+    why: "Se retrouver is to meet up, by arrangement."
+
+  - id: b6-03
+    speaker: margaux
+    batch: 6
+    t: En semaine, je me couche à neuf heures.
+    en: On weekdays, I go to bed at nine.
+    lemmas: [coucher]
+    acceptT: ["En semaine{,|} je me couche à {neuf heures|9 h|9h}.", "Je me couche à {neuf heures|9 h|9h} en semaine."]
+    acceptEn: ["$WEEKDAYS{,|} I go to bed at {nine|nine o'clock|9|9:00|9 pm|9 p.m.}.", "I go to bed at {nine|nine o'clock|9|9:00|9 pm} {on weekdays|during the week}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b6-04
+    speaker: chloe
+    batch: 6
+    t: Je me réveille à sept heures et quart.
+    en: I wake up at a quarter past seven.
+    lemmas: [réveiller]
+    acceptT: ["Je me réveille à {sept heures et quart|sept heures quinze|7 h 15|7h15}."]
+    acceptEn: ["I wake up at {a quarter past seven|quarter past seven|seven fifteen|7:15|7:15 am|a quarter after seven|quarter after seven}."]
+    grammar: ["fr:g:pronominal"]
+    why: "Et quart is a quarter past, moins le quart is a quarter to: huit heures moins le quart = 7:45."
+
+  - id: b6-05
+    speaker: theo
+    batch: 6
+    t: Je suis pressé, je ne prends pas de petit déjeuner.
+    en: I'm in a hurry, I'm not having breakfast.
+    acceptT: ["Je suis {pressé|pressée}, je ne prends pas de {petit déjeuner|petit-déjeuner}."]
+    acceptEn: ["I am in a {hurry|rush}{,|;} I am not {having|eating} breakfast.", "I am in a {hurry|rush}{,|;} I {don't|won't} have breakfast.", "I am in a {hurry|rush}{,|;} (so) no breakfast {for me|today}."]
+    grammar: ["fr:g:negation-basic"]
+    why: "After ne… pas, un, une and du become de: pas de petit déjeuner."
+
+  - id: b6-06
+    speaker: margaux
+    batch: 6
+    t: Parle plus lentement, s'il te plaît !
+    en: Speak more slowly, please!
+    lemmas: [plus]
+    acceptT: ["{Parle|Parlez} plus lentement, s'il {te|vous} plaît !"]
+    acceptEn: ["{Speak|Talk} {more slowly|slower}, please!", "Please {speak|talk} {more slowly|slower}!"]
+    why: "Lentement means slowly: lent (slow) + -ement, like -ly in English."
+
+  - id: b6-07
+    speaker: chloe
+    batch: 6
+    t: Le week-end, on se retrouve au marché.
+    en: On weekends, we meet up at the market.
+    lemmas: [retrouver]
+    acceptT: ["Le week-end, {on se retrouve|nous nous retrouvons} au marché.", "{On se retrouve|Nous nous retrouvons} au marché le week-end.", "La fin de semaine, on se retrouve au marché."]
+    acceptEn: ["{On weekends|At weekends|On the weekend|At the weekend|Weekends}{,|} we meet (up) at the market.", "We meet (up) at the market {on weekends|at weekends|on the weekend}."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b6-08
+    speaker: theo
+    batch: 6
+    t: Il est huit heures moins le quart.
+    en: It's a quarter to eight.
+    acceptT: ["Il est {huit heures moins le quart|sept heures quarante-cinq|7 h 45|7h45}."]
+    acceptEn: ["It is {a quarter to eight|quarter to eight|seven forty-five|7:45|a quarter of eight|quarter of eight}."]
+    minLevel: 1
+
+  - id: b6-09
+    speaker: margaux
+    batch: 6
+    t: Gnafron marche lentement.
+    en: Gnafron walks slowly.
+    acceptEn: ["Gnafron {walks|is walking} slowly."]
+    wrongT: ["Gnafron marche lent.", "Gnafron marchent lentement."]
+
+  - id: b6-10
+    speaker: chloe
+    batch: 6
+    t: D'habitude, nous nous retrouvons à midi.
+    en: We usually meet at noon.
+    lemmas: [retrouver]
+    acceptT: ["D'habitude{,|} {nous nous retrouvons|on se retrouve} à midi.", "{Nous nous retrouvons|On se retrouve} à midi d'habitude."]
+    acceptEn: ["We {usually|normally|generally} meet (up) at {noon|midday|12}.", "$USUALLY{,|} we meet (up) at {noon|midday|12}."]
+    grammar: ["fr:g:pronominal"]
+    cloze: retrouvons
+    clozeWrong: [retrouvez, retrouvent]
+
+  - id: b6-11
+    speaker: theo
+    batch: 6
+    t: Je suis toujours pressé le matin.
+    en: I'm always in a hurry in the morning.
+    acceptT: ["Je suis toujours {pressé|pressée} le matin.", "Le matin, je suis toujours {pressé|pressée}."]
+    acceptEn: ["I am always in a {hurry|rush} in the morning{s|}.", "In the morning{s|}{,|} I am always in a {hurry|rush}."]
+
+  - id: b6-12
+    speaker: margaux
+    batch: 6
+    t: En semaine, il y a école.
+    en: On weekdays, there's school.
+    acceptT: ["En semaine{,|} il y a école.", "Il y a école en semaine."]
+    acceptEn: ["$WEEKDAYS{,|} there is school.", "There is school {on weekdays|during the week}.", "{On weekdays|During the week}{,|} I have school."]
+
+  - id: b6-13
+    speaker: chloe
+    batch: 6
+    t: Elle est pressée, elle part à sept heures et quart.
+    en: She's in a hurry, she's leaving at a quarter past seven.
+    acceptT: ["Elle est pressée, elle part à {sept heures et quart|sept heures quinze|7 h 15|7h15}."]
+    acceptEn: ["She is in a {hurry|rush}{,|;} she {is leaving|leaves} at {a quarter past seven|quarter past seven|seven fifteen|7:15|a quarter after seven}."]
+    grammar: ["fr:g:present-ir"]
+    minLevel: 1
+
+  - id: b6-14
+    speaker: theo
+    batch: 6
+    t: Je me lève lentement.
+    en: I get up slowly.
+    acceptEn: ["I {get|am getting} up slowly."]
+    grammar: ["fr:g:pronominal"]
+
+  - id: b6-15
+    speaker: margaux
+    batch: 6
+    t: D'habitude, Théo est en retard.
+    en: Théo is usually late.
+    acceptT: ["D'habitude{,|} Théo est en retard.", "Théo est en retard d'habitude."]
+    acceptEn: ["Théo is {usually|normally|generally} late.", "$USUALLY{,|} Théo is late."]
+
+  - id: b6-16
+    speaker: chloe
+    batch: 6
+    t: En semaine, je me dépêche ; le week-end, je me repose.
+    en: On weekdays I rush; on weekends I rest.
+    lemmas: [dépêcher, reposer]
+    acceptT: ["En semaine{,|} je me dépêche{ ;|,|.} le week-end{,|} je me repose."]
+    acceptEn: ["$WEEKDAYS{,|} I {rush|hurry}{;|,|.} {on weekends|at weekends|on the weekend|at the weekend}{,|} I {rest|relax}."]
+    grammar: ["fr:g:pronominal"]
+    minLevel: 2
+
+  - id: b6-17
+    speaker: theo
+    batch: 6
+    t: Nous nous retrouvons à huit heures moins le quart.
+    en: We're meeting at a quarter to eight.
+    lemmas: [retrouver]
+    acceptT: ["{Nous nous retrouvons|On se retrouve} à {huit heures moins le quart|sept heures quarante-cinq|7 h 45|7h45}."]
+    acceptEn: ["We {are meeting|meet|will meet} (up) at {a quarter to eight|quarter to eight|seven forty-five|7:45|a quarter of eight}."]
+    grammar: ["fr:g:pronominal"]
+
+drills:
+  - { id: c1, type: chat, batch: 1, speaker: theo, prompt: "Tu te lèves à quelle heure ?", promptEn: "What time do you get up?", options: ["Je me lève à six heures.", "Je te lève à six heures.", "Je lève à six heures."], answer: 0, explain: "You are talking about yourself: je me lève.", grammar: ["fr:g:pronominal"] }
+  - { id: c2, type: chat, batch: 2, speaker: margaux, prompt: "Tu t'habilles ?", promptEn: "Are you getting dressed?", options: ["Oui, je m'habille.", "Oui, je me habille.", "Oui, tu t'habilles."], answer: 0, explain: "Me becomes m' before habille.", grammar: ["fr:g:pronominal"] }
+  - { id: c3, type: chat, batch: 3, speaker: chloe, prompt: "On se dépêche ?", promptEn: "Shall we hurry?", options: ["Oui, le bus arrive !", "Oui, on nous dépêche !", "Oui, je dépêche !"], answer: 0, explain: "The other answers drop or garble the pronoun.", grammar: ["fr:g:pronominal"] }
+  - { id: c4, type: chat, batch: 4, speaker: chloe, prompt: "Tu te couches déjà ?", promptEn: "Are you going to bed already?", options: ["Oui, je suis fatigué.", "Oui, je te couche.", "Oui, je couche."], answer: 0, explain: "Je te couche means 'I put you to bed', and je couche has no pronoun at all.", grammar: ["fr:g:pronominal"] }
+  - { id: c5, type: chat, batch: 5, speaker: chloe, prompt: "Tu te souviens de moi ?", promptEn: "Do you remember me?", options: ["Bien sûr, je me souviens de toi !", "Bien sûr, tu te souviens de moi !", "Bien sûr, je souviens de toi !"], answer: 0, explain: "Je me souviens: the pronoun matches je.", grammar: ["fr:g:pronominal"] }
+  - { id: c6, type: chat, batch: 6, speaker: margaux, prompt: "Vous vous retrouvez où ?", promptEn: "Where are you meeting?", options: ["On se retrouve au café.", "On nous retrouve au café.", "On retrouve se au café."], answer: 0, explain: "On takes se: on se retrouve.", grammar: ["fr:g:pronominal"] }
+
+  - { id: f1, type: form, batch: 1, sentence: "Nous nous ___ à six heures.", en: "We get up at six.", answer: levons, wrong: [lèvent, levez], grammar: ["fr:g:pronominal"] }
+  - { id: f2, type: form, batch: 1, sentence: "Tu ___ réveilles tôt ?", en: "Do you wake up early?", answer: te, wrong: [se, me], grammar: ["fr:g:pronominal"], lemmas: [réveiller] }
+  - { id: f3, type: form, batch: 2, sentence: "Je ___ vite.", en: "I get dressed quickly.", answer: "m'habille", wrong: ["me habille", "s'habille"], grammar: ["fr:g:pronominal"] }
+  - { id: f4, type: form, batch: 2, sentence: "Elles se ___ les dents.", en: "They brush their teeth.", answer: brossent, wrong: [brosse, brossez], grammar: ["fr:g:pronominal"], lemmas: [brosser] }
+  - { id: f5, type: form, batch: 3, sentence: "Vous vous ___ vite ?", en: "Do you get ready quickly?", answer: préparez, wrong: [préparons, préparent], grammar: ["fr:g:pronominal"], lemmas: [préparer] }
+  - { id: f6, type: form, batch: 4, sentence: "Il s'___ vite.", en: "He falls asleep quickly.", answer: endort, wrong: [endors, endorment], grammar: ["fr:g:pronominal"] }
+  - { id: f7, type: form, batch: 4, sentence: "Je ne me ___ pas avant minuit.", en: "I don't go to bed before midnight.", answer: couche, wrong: [couches, couchons], grammar: ["fr:g:pronominal"], lemmas: [coucher] }
+  - { id: f8, type: form, batch: 5, sentence: "Ils s'___ Léo et Lina.", en: "Their names are Léo and Lina.", answer: appellent, wrong: [appelle, appelons], grammar: ["fr:g:pronominal"], lemmas: [appeler] }
+  - { id: f9, type: form, batch: 5, sentence: "Tu te ___ de Chloé ?", en: "Do you remember Chloé?", answer: souviens, wrong: [souvient, souvenons], grammar: ["fr:g:pronominal"], lemmas: [souvenir] }
+  - { id: f10, type: form, batch: 6, sentence: "On se ___ au café ?", en: "Shall we meet at the café?", answer: retrouve, wrong: [retrouves, retrouvons], grammar: ["fr:g:pronominal"], lemmas: [retrouver] }
+
+  - { id: t1, type: transform, batch: 1, minLevel: 1, instruction: "Rewrite with nous.", from: "Je me lève tôt.", to: ["Nous nous levons tôt.", "On se lève tôt."], grammar: ["fr:g:pronominal"] }
+  - { id: t2, type: transform, batch: 2, minLevel: 1, instruction: "Rewrite with il.", from: "Je m'habille vite.", to: ["Il s'habille vite."], grammar: ["fr:g:pronominal"] }
+  - { id: t3, type: transform, batch: 3, minLevel: 2, instruction: "Start with Je dois…", from: "Je me prépare.", to: ["Je dois me préparer."], grammar: ["fr:g:pronominal", "fr:g:present-modals"], lemmas: [préparer] }
+  - { id: t4, type: transform, batch: 4, minLevel: 1, instruction: "Make it negative.", from: "Je me couche tard.", to: ["Je ne me couche pas tard."], grammar: ["fr:g:pronominal"], lemmas: [coucher] }
+  - { id: t5, type: transform, batch: 5, minLevel: 2, instruction: "Rewrite with vous.", from: "Tu te souviens de Margaux ?", to: ["Vous vous souvenez de Margaux ?", "Vous souvenez-vous de Margaux ?", "Est-ce que vous vous souvenez de Margaux ?"], grammar: ["fr:g:pronominal"], lemmas: [souvenir] }
+
+  - { id: e1, type: spot-error, batch: 1, minLevel: 1, sentence: "Je *se* lève à six heures.", fix: "Je me lève à six heures.", explain: "With je, the pronoun is me.", grammar: ["fr:g:pronominal"] }
+  - { id: e2, type: spot-error, batch: 2, minLevel: 1, sentence: "Je me brosse *mes* dents.", fix: "Je me brosse les dents.", explain: "Body parts take les: the pronoun already says whose.", grammar: ["fr:g:pronominal"], lemmas: [brosser] }
+  - { id: e3, type: spot-error, batch: 2, minLevel: 1, sentence: "Je *me* habille.", fix: "Je m'habille.", explain: "Me becomes m' before a vowel or silent h.", grammar: ["fr:g:pronominal"] }
+  - { id: e4, type: spot-error, batch: 4, minLevel: 2, sentence: "Je *me ne* couche pas.", fix: "Je ne me couche pas.", explain: "Ne comes before the pronoun.", grammar: ["fr:g:pronominal"], lemmas: [coucher] }
+  - { id: e5, type: spot-error, batch: 5, minLevel: 1, sentence: "Nous nous *amusez* beaucoup.", fix: "Nous nous amusons beaucoup.", explain: "Nous takes -ons.", grammar: ["fr:g:pronominal"], lemmas: [amuser] }
+
+  - { id: m1, type: minimal-pair, batch: 2, say: "je me lave", options: ["je me lave", "je me lève"], answer: 0 }
+  - { id: m2, type: minimal-pair, batch: 1, say: "vous vous levez", options: ["nous nous levons", "vous vous levez"], answer: 1 }
+  - { id: m3, type: minimal-pair, batch: 2, say: "ils s'habillent", options: ["ils s'habillent", "ils habillent"], answer: 0 }
+  - { id: m4, type: minimal-pair, batch: 4, say: "je me couche", options: ["je me douche", "je me couche"], answer: 1 }
+
+  - { id: r1, type: register, batch: 3, instruction: "Théo, 24, is dawdling and you're about to miss the funicular. What do you say?", options: ["Dépêche-toi !", "Dépêchez-vous, monsieur !", "Je me dépêche."], answer: 0, explain: "With Théo, tu is natural: dépêche-toi." }
+  - { id: r2, type: register, batch: 5, instruction: "You run into Hélène, 62, whom you've only just met. Ask if she remembers you.", options: ["Vous vous souvenez de moi ?", "Tu te souviens de moi ?", "Souviens-toi de moi !"], answer: 0, explain: "With an older person you've just met, use vous." }

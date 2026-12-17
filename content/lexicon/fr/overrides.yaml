@@ -11,7 +11,8 @@ add:
   - { id: sous, pos: prep, en: [under] }
   - { id: "quelqu'un", pos: pron, en: [someone, somebody, anyone] }
   - { id: "s'il", pos: conj, en: [if he, if it], forms: ["s'ils"] }
-known: [demi, demie, sauf, vacance]
+  - { id: puis, pos: adv, en: [then, next] }
+known: [demi, demie, sauf, vacance, treize, quatorze, quinze, seize, quarante, cinquante, soixante]
 forms:
   ce: [cet]
 dropForms:

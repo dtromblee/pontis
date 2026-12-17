@@ -1272,5 +1272,1258 @@
   "voice": "fr-FR:unassigned",
   "pitch": 4,
   "locale": "fr-FR"
+ },
+ {
+  "id": "e0cca446b6363a1f",
+  "text": "se réveiller",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "fc43747859570bd8",
+  "text": "se lever",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4a4d7118f5f70440",
+  "text": "se doucher",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8a4d6ed4a9588a1b",
+  "text": "sonner",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "0efd6a3a582a8cbf",
+  "text": "douche",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "638f068cb0f5342e",
+  "text": "réveil",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8c7ac9f1ed93c840",
+  "text": "serviette",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8e1ceec52d53deae",
+  "text": "debout",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d30f0814bae19d8d",
+  "text": "se laver",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f46c1b4ed12a79f9",
+  "text": "se brosser",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "68904b071f61fa5d",
+  "text": "s'habiller",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "29dfbd12a7173f7e",
+  "text": "se coiffer",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f57c5053079af8bd",
+  "text": "miroir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4de69b16a1d79d50",
+  "text": "savon",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bfc49509c6b90fe9",
+  "text": "les cheveux",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a8d224da89c63f7d",
+  "text": "pull",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "dfefb5d02835b6da",
+  "text": "se préparer",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f9f943d24219ac92",
+  "text": "se dépêcher",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d9873f72cded28fb",
+  "text": "Dépêche-toi !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "858e4d1c64ac6468",
+  "text": "tartine",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bb87f8beca80d290",
+  "text": "confiture",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "560bc5ee5c08cff0",
+  "text": "sac",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ceebf567764d335b",
+  "text": "arrêt",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3b294dd5181a8a4f",
+  "text": "funiculaire",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6c2e465c0f38b08d",
+  "text": "se coucher",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "00aef6687e0ff285",
+  "text": "s'endormir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "147de99792180a3f",
+  "text": "se reposer",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b77d597ddeb3c65e",
+  "text": "pyjama",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "27c752b68a92e6cd",
+  "text": "minuit",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b70ad0d85acb93ac",
+  "text": "le goûter",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4b6363484a98c672",
+  "text": "se promener",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e1cb3b5b9f22b4fa",
+  "text": "s'amuser",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "61b97def03f208d2",
+  "text": "s'ennuyer",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7ff2aa2f0b0c3bfb",
+  "text": "se disputer",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ca1152e3d8d5db2a",
+  "text": "s'appeler",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3ea40a979eefef41",
+  "text": "se souvenir de",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2d6a8ead16f2e4c0",
+  "text": "se sentir",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e4966eb1bba3e7bb",
+  "text": "se retrouver",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "54c2fa9fd243fbb6",
+  "text": "lentement",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8625a66539e6311f",
+  "text": "pressé",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9d2b19c980ecee2b",
+  "text": "quart",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9d3868011bf3c33f",
+  "text": "salle de bains",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4d0e3968b1e5ad0c",
+  "text": "petit déjeuner",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "13a9f6b10924fde9",
+  "text": "d'abord",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9e60734cad5d54c9",
+  "text": "d'habitude",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "198fe3048ed9580e",
+  "text": "en semaine",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "004b273c9fe8a4c3",
+  "text": "Je me réveille à six heures.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "dbea79c8fc4a4a4f",
+  "text": "Je me lève à onze heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a4ca7d9a915de174",
+  "text": "Théo ne se lève pas !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "493982b07aa0bb14",
+  "text": "Je me douche le matin.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "e7ea1280ee315456",
+  "text": "La salle de bains est occupée !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "11c949e3c346eeca",
+  "text": "Mon réveil sonne à sept heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7d2ab0554e51170a",
+  "text": "Tu te lèves tôt ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "be326eb6e003baaa",
+  "text": "Où est ma serviette ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b33e993396e03dfa",
+  "text": "Chloé est debout à six heures !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "44484e86436fed59",
+  "text": "Nous nous levons ensemble.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0a9ea12626bbb9a7",
+  "text": "Je ne me réveille pas avant dix heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8ad151d37015d925",
+  "text": "La douche est froide !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0a2dbfcf56b579bb",
+  "text": "Vous vous réveillez à quelle heure ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "24537af0769fc57d",
+  "text": "Je prends une serviette et je me douche.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ba6ae217918311e6",
+  "text": "Ils se lèvent à six heures et demie.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "646ec922c5beb5a3",
+  "text": "Je me lève et je vais dans la salle de bains.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c7547ed22542c32a",
+  "text": "Le réveil sonne, mais je ne me lève pas.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6b8575268749859d",
+  "text": "Je suis debout depuis six heures.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "acc432adede23ebb",
+  "text": "Je prends ma serviette et je vais sous la douche.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "be2f4906983e44f0",
+  "text": "Le réveil sonne ! Tout le monde debout !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "a6d889e5a40a06b5",
+  "text": "Théo se douche à midi.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "835ccfb3cc853fe2",
+  "text": "La douche est libre !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "4c16cce154eb2288",
+  "text": "Je me lave les mains.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "ef096081e0ce98f6",
+  "text": "Je me brosse les dents.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b9bb8c66ea87fb59",
+  "text": "Je m'habille vite.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f04245edd62ba23c",
+  "text": "Tu te coiffes devant le miroir ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "f49e0f8d4249e0c1",
+  "text": "Où est le savon ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2d16655cbe131cf3",
+  "text": "Je ne me coiffe pas. Pas le temps !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "19a6d5998f7a8cb6",
+  "text": "Elle s'habille en noir.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "332ebc4618f22404",
+  "text": "Je mets mon pull rouge.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "abc40026b17d8459",
+  "text": "Nous nous brossons les dents ensemble.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0d9be35414f667ba",
+  "text": "Tu te laves les cheveux ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "207424e7276a1461",
+  "text": "Le miroir de la salle de bains est petit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d5630b3350518468",
+  "text": "Elles se coiffent et elles s'habillent.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "b96e9db0de157270",
+  "text": "Mon pull est sur le lit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "41c0da067586e504",
+  "text": "Vous vous habillez pour l'école ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "09956339bd0aa727",
+  "text": "Je me lave avec du savon.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "5c4aae7c109e5428",
+  "text": "Il se regarde dans le miroir.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a806cc6a5106f5d5",
+  "text": "J'ai les cheveux longs.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6579b528ea1000bb",
+  "text": "Je me brosse les cheveux.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "d92561f5b7c271eb",
+  "text": "Le savon et la serviette sont dans la salle de bains.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "137bbc21e946b394",
+  "text": "Il fait froid, je mets un pull.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "9fb45b0cc01aebaf",
+  "text": "Je me prépare pour le travail.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "8c695fe3ac94932c",
+  "text": "Dépêche-toi, Théo !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e6439fa0869c9c2e",
+  "text": "Je prends mon petit déjeuner à sept heures.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "fd06c0e05df3a65a",
+  "text": "Une tartine avec de la confiture, s'il te plaît.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3e7b4be536701866",
+  "text": "D'abord je me lave, ensuite je m'habille.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "47d018fd6548e700",
+  "text": "Je me dépêche, je suis en retard !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6818e1807e6fd2bd",
+  "text": "Mon sac est prêt.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "9f915dfe78ee0e3e",
+  "text": "Nous prenons le funiculaire pour aller à Fourvière.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "20e7b3cfea5abc9c",
+  "text": "L'arrêt de bus est devant la librairie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d9a34fc9a870019d",
+  "text": "Vous vous préparez vite le matin ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0852b06a07692bb2",
+  "text": "Je mange une tartine avant l'école.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "fbd8bb27c2dbd936",
+  "text": "On se dépêche ? Le bus arrive !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "dd8c53c82d87c2a1",
+  "text": "Le petit déjeuner est prêt !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "2178759c13436f49",
+  "text": "Je mets mes livres dans mon sac.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e798a5fea62e7b50",
+  "text": "D'abord un café, ensuite on parle.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b9cffc2c443e68b4",
+  "text": "Ils se dépêchent pour prendre le funiculaire.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "be65ad5946dd36e6",
+  "text": "La confiture de ma grand-mère est très bonne.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b7007f609c76b0ff",
+  "text": "Le bus s'arrête devant la librairie.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "4315022684030918",
+  "text": "Il y a un arrêt de funiculaire près d'ici.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "7d42ad1517f1acf1",
+  "text": "D'abord je me prépare, ensuite je prends mon sac.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "48f922697cdaf289",
+  "text": "Chloé attend à l'arrêt de bus.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "de3430f373c25655",
+  "text": "J'aime beaucoup la confiture.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "edb05ac74805c272",
+  "text": "Je me couche à dix heures.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "d555e2381dc9a157",
+  "text": "Je me couche après minuit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "8e83a6bda44880a5",
+  "text": "Je m'endors vite.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "246b61d7bedb2bbb",
+  "text": "Je mets mon pyjama.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "cff68e9f66c2d10c",
+  "text": "À quatre heures et demie, c'est le goûter !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1b021501482244f1",
+  "text": "Je me repose un peu.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "9ccd3a7894127c63",
+  "text": "Tu te couches déjà ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0e8a492105ef295f",
+  "text": "Gnafron s'endort sur mon lit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ebf31985d7b6043e",
+  "text": "Le dimanche, nous nous reposons.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "7c36c56ac0fb10b2",
+  "text": "Ils ne se couchent jamais avant minuit.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "5a0c530daa66e2ca",
+  "text": "Je ne m'endors pas, j'ai peur du noir.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6ec07dc80bd550e4",
+  "text": "Après le goûter, on se repose.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "231f190452f88e73",
+  "text": "Mon pyjama est dans la salle de bains.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "c6f248a2f0da5a7c",
+  "text": "Vous vous couchez à quelle heure ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "f5088ee601437eea",
+  "text": "Il est minuit ! Je me couche.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "065e6a5008e5d590",
+  "text": "Je m'endors toujours devant la télévision.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "1d9f251239030223",
+  "text": "Le goûter, c'est une tartine et un fruit.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "49dd2915d5c532eb",
+  "text": "Théo est encore en pyjama à midi !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "e2957ad57961d1d0",
+  "text": "Je m'appelle Chloé.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "cdc952830aefd9dd",
+  "text": "On se promène dans le quartier ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "87287882aa931a99",
+  "text": "Je m'ennuie !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "34a5e9eb280b03c7",
+  "text": "Nous nous amusons beaucoup.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "51acc80a71679698",
+  "text": "Tu te souviens de Chloé ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b4f6acf2291ffaec",
+  "text": "Théo et Chloé se disputent.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2fc4c53b3567adf4",
+  "text": "Je me sens fatiguée.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "ca7c7e67fd4008a8",
+  "text": "Comment s'appelle le chat ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "814ac219659bb048",
+  "text": "On s'amuse bien avec Gnafron.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "493ce3c44917b4f4",
+  "text": "Je ne me souviens pas.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "45805009f9df91da",
+  "text": "Vous vous ennuyez à la radio ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "bddd7416eff8f001",
+  "text": "Je me promène avec ma grand-mère.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2f3f98c68dfec6a7",
+  "text": "Mes parents se disputent souvent.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "d7714a844120dc66",
+  "text": "Tu te sens bien ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "dca56d2987fbec41",
+  "text": "Comment s'appellent tes amis ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "10f0451b2bcb67ca",
+  "text": "Je me souviens de mon premier jour à Lyon.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "75b3f6ba25802a37",
+  "text": "On ne s'ennuie jamais ici !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "2d319eb657684c8a",
+  "text": "Nous nous promenons le dimanche.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "391b5b9a227c3141",
+  "text": "Les enfants s'amusent dans le parc.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ea35c73adc853e64",
+  "text": "Pourquoi vous vous disputez ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "872dbb5dd062a2a8",
+  "text": "Je ne me sens pas bien.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b8436376a9b05c1e",
+  "text": "D'habitude, je me lève à six heures.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "124e92b28acda6ac",
+  "text": "On se retrouve au café ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a525b6326bcf5f34",
+  "text": "En semaine, je me couche à neuf heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "30e80da976b151ea",
+  "text": "Je me réveille à sept heures et quart.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "636713c8b461b99f",
+  "text": "Je suis pressé, je ne prends pas de petit déjeuner.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "df186a28dba2f395",
+  "text": "Parle plus lentement, s'il te plaît !",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a069d9fea6275984",
+  "text": "Le week-end, on se retrouve au marché.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0db969bc83cc3390",
+  "text": "Il est huit heures moins le quart.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e2065581cba10ece",
+  "text": "Gnafron marche lentement.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "d86ee8fe1ef3aa7b",
+  "text": "D'habitude, nous nous retrouvons à midi.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "21862cbe87d2249e",
+  "text": "Je suis toujours pressé le matin.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "48b63fc7c5c1a793",
+  "text": "En semaine, il y a école.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b7f300bfa1822424",
+  "text": "Elle est pressée, elle part à sept heures et quart.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0886813ff6dc117c",
+  "text": "Je me lève lentement.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "aa202a857eff589f",
+  "text": "D'habitude, Théo est en retard.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "ebf6a3171ff3f31c",
+  "text": "En semaine, je me dépêche ; le week-end, je me repose.",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "8d271dfbe900e47c",
+  "text": "Nous nous retrouvons à huit heures moins le quart.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "a63d3ef2e88b6a54",
+  "text": "Tu te lèves à quelle heure ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "326407d9e6c952c2",
+  "text": "Tu t'habilles ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "1626ca2c21ef4d9a",
+  "text": "On se dépêche ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "b057ba8a0d6f9785",
+  "text": "Tu te souviens de moi ?",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "0130da0fdaf72d7c",
+  "text": "Vous vous retrouvez où ?",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "6b0ecf7b1dc8e2d5",
+  "text": "je me lave",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "934b1f426d4fd320",
+  "text": "vous vous levez",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "e5af84c51baa7992",
+  "text": "ils s'habillent",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3e49f4ad8156838d",
+  "text": "je me couche",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "c87af19947dffd05",
+  "text": "Dans l'immeuble, Chloé se lève à six heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "3d11d9d7375f81cd",
+  "text": "Théo, lui, se lève à onze heures.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 4,
+  "locale": "fr-FR"
+ },
+ {
+  "id": "b6b5b4e211259b48",
+  "text": "Théo ! Le funiculaire part dans dix minutes !",
+  "voice": "fr-CA:unassigned",
+  "pitch": 0,
+  "locale": "fr-CA"
+ },
+ {
+  "id": "5f49400433d71179",
+  "text": "Mmm… Je dors.",
+  "voice": "fr-FR:unassigned",
+  "pitch": 0,
+  "locale": "fr-FR"
  }
 ]

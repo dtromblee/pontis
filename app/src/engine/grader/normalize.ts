@@ -163,6 +163,11 @@ export function tokenize(text: string, lang: GradeLang): string[] {
       if (t === 'can' && out[i + 1] === 'not') { toks.push('cannot'); i++; continue; }
       toks.push(EN_NUMBERS[t] ?? EN_SPELLING[t] ?? t);
     }
+    // forty five -> 45 (hyphens are already spaces)
+    for (let i = 0; i + 1 < toks.length; i++) {
+      const tens = Number(toks[i]), unit = Number(toks[i + 1]);
+      if (/^[2-9]0$/.test(toks[i]!) && /^[1-9]$/.test(toks[i + 1]!)) toks.splice(i, 2, String(tens + unit));
+    }
   } else {
     toks = lang === 'es' ? foldEs(toks) : foldFr(toks);
   }
