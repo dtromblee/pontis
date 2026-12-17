@@ -1,0 +1,158 @@
+lang: es
+setting:
+  name: La Fonda de Chela
+  place: Colonia Roma, Ciudad de México
+  premise: >
+    You've just moved into the apartment above a small family fonda in Colonia
+    Roma. Chela, who has run it for forty years, adopts you on day one. Her
+    granddaughter Valeria has quit her architecture job to keep the place alive,
+    and the whole extended family seems to eat lunch there.
+arc:
+  s1: >
+    Arrival. You learn the rhythm of the fonda — the morning market run, the
+    comida corrida at two, who sits where. Everyday present tense, plans, and
+    "¿qué hiciste ayer?".
+  s2: >
+    A box of letters in the storeroom reveals Chela's youth in Oaxaca and a mole
+    recipe her grandmother Tomasa never wrote down. Álvaro, a chef from Madrid,
+    arrives for a three-month stint. Storytelling in the past; plans and promises.
+  s3: >
+    The landlord announces a rent increase. Valeria wants to fight; Chela wants
+    to retire; Lucía covers the neighborhood's gentrification on her podcast.
+    A trip to Oaxaca to find someone who remembers Tomasa. Wishes, advice, doubt.
+  s4: >
+    "Si no hubiéramos abierto esa caja…" The fonda enters a cooking contest in
+    Madrid, Valeria writes to the alcaldía, the neighborhood debates tradition
+    versus change, and Chela finally decides what she wants. Hypotheticals,
+    argument, formal register.
+characters:
+  - id: chela
+    name: Graciela "Chela" Ríos
+    shortName: Chela
+    age: 68
+    origin: Born in Oaxaca, in Mexico City since 1979
+    bio: >
+      Has run the fonda for forty years. Generous, nosy, and certain about
+      everything that involves food. Treats you like a grandchild within a week.
+      Never wastes a tortilla or a refrán.
+    register: Warm usted with strangers, tú with family; old-fashioned vocabulary; refranes.
+    teaches: [usted, refranes, imperfect and preterite narratives, food vocabulary]
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#b07a55', hair: '#d9d4cc', shirt: '#c2410c', accent: '#f59e0b' }
+    look: { hair: bun, glasses: true }
+  - id: valeria
+    name: Valeria Ríos
+    shortName: Valeria
+    age: 27
+    origin: Mexico City
+    bio: >
+      Chela's granddaughter. Quit a corporate architecture firm to save the
+      fonda and keeps a spreadsheet for everything. Ambitious, quick, a little
+      bossy, secretly terrified the fonda will close on her watch.
+    register: Neutral urban Mexican Spanish; tú; business vocabulary.
+    teaches: [future, conditional, ojalá, plans, work vocabulary]
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#c68b62', hair: '#2b1d16', shirt: '#0f766e', accent: '#14b8a6' }
+    look: { hair: ponytail }
+  - id: mateo
+    name: Mateo Kuri
+    shortName: Mateo
+    age: 16
+    origin: Mexico City (Lebanese-Mexican family)
+    bio: >
+      Valeria's cousin. Streams video games, does homework at the fonda's back
+      table, and narrates his life in slang. Pretends not to care about the
+      family business; knows every regular's order by heart.
+    register: Teen informal tú; slang (neta, chido, qué onda, no manches); texting.
+    teaches: [informal register, slang, texting]
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#d1a17c', hair: '#1c1410', shirt: '#4338ca', accent: '#818cf8' }
+    look: { hair: curly, extra: headphones }
+  - id: sofi
+    name: Sofía "Sofi" Kuri
+    shortName: Sofi
+    age: 8
+    origin: Mexico City
+    bio: >
+      Mateo's little sister. Asks forty questions an hour and corrects adults'
+      Spanish with total confidence. The fonda's cat, Chicharrón, is her best friend.
+    register: Simple, direct questions and commands.
+    teaches: [questions, commands, A2 everyday language]
+    voiceLocale: es-US
+    voice: null
+    voicePitch: 4
+    palette: { skin: '#d1a17c', hair: '#3b2418', shirt: '#db2777', accent: '#f9a8d4' }
+    look: { hair: long, extra: hairclip }
+  - id: alvaro
+    name: Álvaro Sanz
+    shortName: Álvaro
+    age: 34
+    origin: Madrid, Spain
+    bio: >
+      A Madrid chef doing a three-month stint at the fonda to learn traditional
+      Mexican cooking. Talks fast, says "vale" constantly, and keeps getting
+      corrected by Sofi ("¡aquí se dice carro, no coche!").
+    register: Peninsular Spanish — vosotros, distinción (ceceo), vale, guay, coche, ordenador.
+    teaches: [Spain Spanish recognition, vosotros, regional vocabulary]
+    voiceLocale: es-ES
+    voice: null
+    palette: { skin: '#e0b48f', hair: '#5b3a24', shirt: '#1e3a8a', accent: '#60a5fa' }
+    look: { hair: short, beard: true }
+  - id: lucia
+    name: Lucía Bermúdez
+    shortName: Lucía
+    age: 41
+    origin: Medellín, Colombia
+    bio: >
+      Journalist who hosts "Voces del Barrio", a podcast about Colonia Roma.
+      Interviews everyone, believes nothing until it's confirmed twice, and has
+      been eating at the fonda since she moved to Mexico ten years ago.
+    register: Clear, careful, journalistic; reported speech; opinion and debate.
+    teaches: [reported speech, opinions, connectors, media vocabulary]
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#8d5a3b', hair: '#1a1210', shirt: '#7c2d12', accent: '#fb923c' }
+    look: { hair: afro, glasses: true }
+  - id: ernesto
+    name: Don Ernesto Paredes
+    shortName: Don Ernesto
+    age: 75
+    origin: Puebla, in Mexico City since the 1960s
+    bio: >
+      Retired history teacher and Chela's chess rival for twenty years. Speaks in
+      complete paragraphs, loves the subjunctive, and can turn any question about
+      tacos into a lecture on the Porfiriato.
+    register: Formal, elaborate, usted with everyone; subjunctive and passives.
+    teaches: [formal register, subjunctive, passive, history]
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#a8714f', hair: '#ececec', shirt: '#57534e', accent: '#a8a29e' }
+    look: { hair: bald, glasses: true, beard: true }
+  - id: camila
+    name: Camila Ferreyra
+    shortName: Camila
+    age: 29
+    origin: Buenos Aires, Argentina
+    bio: >
+      Valeria's cousin in Buenos Aires. Never sends voice notes ("¡odio escucharme!"),
+      so she only ever appears in text messages — full of vos, che and re-.
+    register: Rioplatense voseo in writing; texting.
+    teaches: [voseo recognition, Río de la Plata vocabulary]
+    voiceLocale: null
+    textOnly: true
+    palette: { skin: '#e8c3a0', hair: '#a0522d', shirt: '#65a30d', accent: '#bef264' }
+    look: { hair: wavy }
+  - id: narrator
+    name: Narrador
+    shortName: Narrador
+    origin: ''
+    bio: Neutral narrator voice for stories and generic sentences.
+    register: Neutral Latin American Spanish.
+    teaches: []
+    voiceLocale: es-US
+    voice: null
+    palette: { skin: '#cccccc', hair: '#888888', shirt: '#444444', accent: '#999999' }
+    look: { hair: short }

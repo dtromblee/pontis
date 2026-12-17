@@ -1,0 +1,417 @@
+# French curriculum inventory: mid-beginner (A1 done) → advanced intermediate (B1+/B2-)
+# Sources: France Éducation International, Inventaire linguistique des contenus
+# clés des niveaux du CECRL; Beacco et al. Référentiels (A1–B2); frequency data
+# (OpenSubtitles via hermitdave/FrequencyWords, wordfreq, Lexique). Standard
+# France French is primary; Québec and Belgian forms are taught for recognition.
+lang: fr
+entryAssumes:
+  - Articles (le/la/les, un/une/des) and noun gender
+  - être and avoir in the present
+  - Regular -er verbs in the present
+  - aller and faire in the present
+  - Numbers 0–100, time, days, months
+  - Questions with est-ce que and intonation
+  - Basic adjective agreement
+  - Possessive adjectives (mon, ton, son, notre, votre, leur)
+  - ne … pas
+  - il y a
+
+grammar:
+  # --- entry (A1, assumed) ---
+  - { id: 'fr:g:articles', title: Articles and gender, cefr: A1, summary: 'le/la/l''/les, un/une/des; contractions au/aux/du/des.' }
+  - { id: 'fr:g:etre-avoir', title: être and avoir, cefr: A1, summary: 'Present forms and core expressions (avoir faim, avoir … ans).' }
+  - { id: 'fr:g:present-er', title: Regular -er present, cefr: A1, summary: 'parle, parles, parle, parlons, parlez, parlent — and silent endings.' }
+  - { id: 'fr:g:aller-faire', title: aller and faire, cefr: A1, summary: 'vais, vas, va, allons, allez, vont; fais, fait, faisons, faites, font.' }
+  - { id: 'fr:g:est-ce-que', title: Questions with est-ce que, cefr: A1, summary: 'Est-ce que tu viens ? Qu''est-ce que tu fais ? Intonation questions.' }
+  - { id: 'fr:g:agreement-basic', title: Adjective agreement, cefr: A1, summary: 'Gender/number agreement: petit/petite/petits/petites.' }
+  - { id: 'fr:g:possessives', title: Possessive adjectives, cefr: A1, summary: 'mon/ma/mes, ton/ta/tes, son/sa/ses, notre/nos, votre/vos, leur/leurs; mon before vowel (mon amie).' }
+  - { id: 'fr:g:negation-basic', title: ne … pas, cefr: A1, summary: 'ne … pas around the conjugated verb; n'' before vowels.' }
+  - { id: 'fr:g:il-y-a', title: il y a, cefr: A1, summary: 'il y a / il n''y a pas de.' }
+  # --- S1 (A2) ---
+  - { id: 'fr:g:present-irregular', title: 'Present: irregular verbs', cefr: A2, summary: 'venir/tenir (viens, viennent), prendre (prends, prenons, prennent), mettre, boire, voir, croire, dire.' }
+  - { id: 'fr:g:present-modals', title: 'Present: pouvoir, vouloir, devoir', cefr: A2, summary: 'peux/peut/pouvons/peuvent, veux/voulons/veulent, dois/devons/doivent; + infinitive.' }
+  - { id: 'fr:g:savoir-connaitre', title: savoir vs connaître, cefr: A2, summary: 'savoir: facts, skills (+ inf.), que/si clauses; connaître: people, places, works.' }
+  - { id: 'fr:g:present-ir', title: 'Present: -ir verbs', cefr: A2, summary: 'finir type (finissons) vs partir/sortir/dormir type (pars, partons).' }
+  - { id: 'fr:g:pronominal', title: Pronominal verbs, cefr: A2, summary: 'je me lève, tu te couches, il s''habille; ne … pas around pronoun + verb (je ne me lève pas).' }
+  - { id: 'fr:g:partitive', title: Partitive articles, cefr: A2, summary: 'du pain, de la soupe, de l''eau, des pâtes; uncountables vs countables.' }
+  - { id: 'fr:g:negation-de', title: de after negation, cefr: A2, summary: 'Je n''ai pas de voiture; il n''y a plus de pain (but: ce n''est pas du vin).' }
+  - { id: 'fr:g:quantities', title: Quantities, cefr: A2, summary: 'beaucoup de, un peu de, assez de, trop de, un kilo de, une bouteille de — always de.' }
+  - { id: 'fr:g:futur-proche', title: Near future, cefr: A2, summary: 'aller + infinitive: je vais partir; negation je ne vais pas partir.' }
+  - { id: 'fr:g:passe-recent', title: Recent past, cefr: A2, summary: 'venir de + infinitive: je viens de manger.' }
+  - { id: 'fr:g:questions-inversion', title: Inversion questions, cefr: A2, summary: 'Viens-tu ? Où habitez-vous ? A-t-il… ? — formal/written; all three question styles accepted.' }
+  - { id: 'fr:g:quel', title: quel / lequel, cefr: A2, summary: 'quel/quelle/quels/quelles + noun; lequel/laquelle as pronoun.' }
+  - { id: 'fr:g:cod', title: Direct object pronouns, cefr: A2, summary: 'me/te/le/la/l''/nous/vous/les before the verb; je le vois, je vais le voir.' }
+  - { id: 'fr:g:coi', title: Indirect object pronouns, cefr: A2, summary: 'me/te/lui/nous/vous/leur; verbs with à: parler à, téléphoner à, donner à, dire à, demander à.' }
+  - { id: 'fr:g:passe-compose-avoir', title: Passé composé with avoir, cefr: A2, summary: 'j''ai mangé, tu as fini, il a vendu; placement of ne … pas (je n''ai pas mangé).' }
+  - { id: 'fr:g:participles-irregular', title: Irregular past participles, cefr: A2, summary: 'fait, pris, mis, dit, écrit, vu, bu, eu, été, pu, voulu, dû, su, lu, ouvert.' }
+  - { id: 'fr:g:passe-compose-etre', title: Passé composé with être, cefr: A2, summary: 'Movement/change-of-state verbs and all pronominal verbs: je suis allé(e), elle est née, nous nous sommes levés.' }
+  - { id: 'fr:g:pc-agreement-etre', title: Agreement with être, cefr: A2, summary: 'Participle agrees with the subject: elle est partie, ils sont venus.' }
+  - { id: 'fr:g:prepositions-places', title: Prepositions with places, cefr: A2, summary: 'à + city, en + feminine country/continent, au + masculine country, aux + plural (aux États-Unis).' }
+  - { id: 'fr:g:imperative', title: Imperative, cefr: A2, summary: 'Prends, prenons, prenez; -er verbs drop -s (mange!), except before y/en (manges-en); être/avoir/savoir irregular.' }
+  - { id: 'fr:g:comparative', title: Comparatives, cefr: A2, summary: 'plus/moins/aussi … que; autant de … que.' }
+  - { id: 'fr:g:superlative', title: Superlatives, cefr: A2, summary: 'le/la/les plus … de; repeated article after the noun (le restaurant le plus cher).' }
+  - { id: 'fr:g:meilleur-mieux', title: meilleur vs mieux, cefr: A2, summary: 'meilleur (adjective, good) vs mieux (adverb, well); pire.' }
+  - { id: 'fr:g:adjective-placement', title: Adjective placement, cefr: A2, summary: 'Most after the noun; BAGS before (beau, jeune, petit, bon…); bel/nouvel/vieil before vowels.' }
+  - { id: 'fr:g:il-faut', title: il faut / devoir, cefr: A2, summary: 'il faut + infinitive or noun; devoir + infinitive; il ne faut pas = must not.' }
+  - { id: 'fr:g:avoir-mal', title: avoir mal à, cefr: A2, summary: 'J''ai mal à la tête / au dos / aux dents.' }
+  # --- S2 (B1.1) ---
+  - { id: 'fr:g:imparfait', title: Imparfait, cefr: B1, summary: 'From nous stem + -ais/-ait/-ions/-iez/-aient; être → ét-; habits, descriptions, background.' }
+  - { id: 'fr:g:imparfait-vs-pc', title: Imparfait vs passé composé, cefr: B1, summary: 'Background vs events; interrupted actions (je lisais quand il est arrivé); pendant que, soudain, tout à coup.' }
+  - { id: 'fr:g:pronoun-y', title: The pronoun y, cefr: B1, summary: 'Replaces à + place/thing: j''y vais, j''y pense, on y va.' }
+  - { id: 'fr:g:pronoun-en', title: The pronoun en, cefr: B1, summary: 'Replaces de + noun and quantities: j''en veux, j''en ai trois, il en parle.' }
+  - { id: 'fr:g:double-pronouns', title: Double pronouns, cefr: B1, summary: 'me/te/nous/vous → le/la/les → lui/leur → y → en: il me le donne, je le lui ai dit, il y en a.' }
+  - { id: 'fr:g:imperative-pronouns', title: Imperative with pronouns, cefr: B1, summary: 'Donne-le-moi, vas-y, parle-lui; negative keeps normal order (ne me le donne pas).' }
+  - { id: 'fr:g:futur-simple', title: Futur simple, cefr: B1, summary: 'Infinitive + -ai/-as/-a/-ons/-ez/-ont; -re verbs drop e (prendrai).' }
+  - { id: 'fr:g:futur-irregular', title: Irregular future stems, cefr: B1, summary: 'ser-, aur-, ir-, fer-, pourr-, voudr-, devr-, saur-, viendr-, verr-, enverr-, faudr-.' }
+  - { id: 'fr:g:quand-futur', title: quand + futur, cefr: B1, summary: 'French uses the future after quand/dès que/lorsque for future time: quand tu arriveras, appelle-moi.' }
+  - { id: 'fr:g:conditionnel', title: Conditionnel présent, cefr: B1, summary: 'Future stem + imparfait endings: je voudrais, tu pourrais, il faudrait.' }
+  - { id: 'fr:g:conditionnel-politeness', title: Conditional for politeness and advice, cefr: B1, summary: 'Je voudrais…, Pourriez-vous… ?, Tu devrais…, À ta place, je….' }
+  - { id: 'fr:g:relatives-basic', title: 'Relatives: qui, que, où', cefr: B1, summary: 'qui (subject), que/qu'' (object), où (place and time: le jour où).' }
+  - { id: 'fr:g:relative-dont', title: The relative dont, cefr: B1, summary: 'Replaces de + noun: le livre dont je parle, la femme dont le fils….' }
+  - { id: 'fr:g:negation-advanced', title: Advanced negation, cefr: B1, summary: 'ne … jamais/rien/personne/plus/que/aucun(e)/nulle part, ni … ni; personne ne…, rien ne…; spoken drop of ne recognised.' }
+  - { id: 'fr:g:stressed-pronouns', title: Stressed pronouns, cefr: B1, summary: 'moi, toi, lui, elle, nous, vous, eux, elles: chez moi, c''est lui, moi aussi.' }
+  - { id: 'fr:g:possessive-pronouns', title: Possessive pronouns, cefr: B1, summary: 'le mien, la tienne, les leurs.' }
+  - { id: 'fr:g:demonstrative-pronouns', title: Demonstrative pronouns, cefr: B1, summary: 'celui/celle/ceux/celles (-ci/-là, + qui/que/de); ce qui, ce que.' }
+  - { id: 'fr:g:time-depuis', title: depuis / pendant / il y a, cefr: B1, summary: 'J''habite ici depuis 2020 (present!); pendant deux ans; il y a trois jours; ça fait … que.' }
+  - { id: 'fr:g:periphrases', title: Verbal periphrases, cefr: B1, summary: 'être en train de, être sur le point de, se mettre à, venir de, finir par.' }
+  - { id: 'fr:g:adverbs-ment', title: Adverbs in -ment, cefr: B1, summary: 'Feminine + -ment (lentement), -amment/-emment (couramment, évidemment); placement after the verb, between auxiliary and participle.' }
+  - { id: 'fr:g:tout-chaque', title: tout, chaque, plusieurs, cefr: B1, summary: 'tout/toute/tous/toutes (tous pronounced /tus/ as pronoun), chaque, chacun, plusieurs, quelques, certains.' }
+  - { id: 'fr:g:reciprocal', title: Reciprocal verbs, cefr: B1, summary: 'On se voit demain, ils s''aiment, nous nous écrivons.' }
+  - { id: 'fr:g:pc-pronominal-agreement', title: Pronominal verbs in the passé composé, cefr: B1, summary: 'Elle s''est levée; ils se sont parlé (no agreement: indirect).' }
+  # --- S3 (B1.2) ---
+  - { id: 'fr:g:subjonctif-forms', title: Subjonctif (forms), cefr: B1, summary: 'ils stem + -e/-es/-e/-ions/-iez/-ent: qu''il parte, que nous partions.' }
+  - { id: 'fr:g:subjonctif-irregular', title: Subjonctif (irregular), cefr: B1, summary: 'être (sois), avoir (aie), aller (aille), faire (fasse), pouvoir (puisse), savoir (sache), vouloir (veuille).' }
+  - { id: 'fr:g:subjonctif-necessity', title: Subjunctive of necessity and will, cefr: B1, summary: 'il faut que, vouloir/souhaiter/préférer que, exiger que, il est important que; same subject → infinitive.' }
+  - { id: 'fr:g:subjonctif-emotion', title: Subjunctive of emotion, cefr: B1, summary: 'être content/triste/surpris que, avoir peur que, regretter que, c''est dommage que.' }
+  - { id: 'fr:g:subjonctif-doubt', title: Subjunctive of doubt and opinion, cefr: B1, summary: 'douter que, je ne pense/crois pas que + subj.; je pense que + indicative; il est possible que + subj. vs il est probable que + ind.' }
+  - { id: 'fr:g:subjonctif-conjunctions', title: Subjunctive after conjunctions, cefr: B1, summary: 'pour que, afin que, avant que, bien que, à moins que, jusqu''à ce que, sans que; après que + indicative.' }
+  - { id: 'fr:g:ne-expletif', title: Expletive ne (recognition), cefr: B1, summary: 'avant qu''il ne parte, à moins qu''il ne pleuve, j''ai peur qu''il ne soit en retard — not a negation.' }
+  - { id: 'fr:g:plus-que-parfait', title: Plus-que-parfait, cefr: B1, summary: 'avais/étais + participle: quand je suis arrivé, il était déjà parti.' }
+  - { id: 'fr:g:discours-indirect', title: Reported speech, cefr: B1, summary: 'Il dit que… (no change); il a dit que + imparfait / plus-que-parfait / conditionnel; pronoun and time shifts (demain → le lendemain).' }
+  - { id: 'fr:g:passive', title: The passive, cefr: B1, summary: 'être + participle (agreement), par (agent) / de (states: aimé de tous); alternatives: on, se faire.' }
+  - { id: 'fr:g:se-faire', title: se faire + infinitive, cefr: B1, summary: 'Je me suis fait couper les cheveux; il s''est fait voler son vélo.' }
+  - { id: 'fr:g:pronominal-passive', title: Pronominal passive, cefr: B1, summary: 'Ça se dit, ce vin se boit frais, ça ne se fait pas.' }
+  - { id: 'fr:g:connectors-basic', title: Connectors (basic), cefr: B1, summary: 'mais, donc, alors, pourtant, cependant, par contre, d''abord/ensuite/enfin, alors que, comme.' }
+  - { id: 'fr:g:futur-anterieur', title: Futur antérieur, cefr: B1, summary: 'aurai fini / serai parti: completed before a future point; conjecture (il aura oublié).' }
+  - { id: 'fr:g:conditionnel-passe-regret', title: Conditionnel passé for regrets, cefr: B1, summary: 'J''aurais dû, tu aurais pu, j''aurais aimé.' }
+  - { id: 'fr:g:gerondif', title: Gérondif, cefr: B1, summary: 'en + present participle: en marchant, en faisant; simultaneity, manner, condition.' }
+  - { id: 'fr:g:participe-present', title: Present participle, cefr: B1, summary: 'ayant, étant, sachant; written register (les personnes souhaitant…).' }
+  - { id: 'fr:g:formal-letters', title: Formal correspondence, cefr: B1, summary: 'Madame, Monsieur, Je vous écris afin de…, Je vous prie d''agréer… / Cordialement; vous throughout.' }
+  - { id: 'fr:g:opinion', title: Expressing opinions, cefr: B1, summary: 'à mon avis, selon moi, je trouve que, il me semble que + ind.; je ne trouve pas que + subj.; être d''accord avec.' }
+  # --- S4 (B2.1) ---
+  - { id: 'fr:g:si-hypothesis', title: si + imparfait → conditionnel, cefr: B2, summary: 'Si j''avais le temps, je voyagerais. Never conditional after si.' }
+  - { id: 'fr:g:si-irreal-past', title: si + plus-que-parfait → conditionnel passé, cefr: B2, summary: 'Si j''avais su, je serais venu.' }
+  - { id: 'fr:g:si-mixed', title: Mixed hypotheses, cefr: B2, summary: 'Si j''avais fait médecine, je serais médecin aujourd''hui.' }
+  - { id: 'fr:g:conditionnel-passe', title: Conditionnel passé, cefr: B2, summary: 'aurais/serais + participle: reproach (tu aurais pu me le dire), unrealised past.' }
+  - { id: 'fr:g:conditionnel-journalistic', title: Journalistic conditional, cefr: B2, summary: 'Unconfirmed information: l''incendie aurait fait trois blessés; selon…, le maire démissionnerait.' }
+  - { id: 'fr:g:subjonctif-passe', title: Subjonctif passé, cefr: B2, summary: 'que j''aie fini, qu''elle soit partie: completed action relative to the main verb.' }
+  - { id: 'fr:g:subjonctif-relative', title: Subjunctive in relative clauses, cefr: B2, summary: 'Je cherche quelqu''un qui sache…; c''est le meilleur livre que j''aie lu; il n''y a personne qui puisse….' }
+  - { id: 'fr:g:relatives-compound', title: Compound relatives, cefr: B2, summary: 'lequel/laquelle after prepositions, auquel/à laquelle/auxquels, duquel / à côté duquel, ce dont, ce à quoi.' }
+  - { id: 'fr:g:concession', title: Concession and opposition, cefr: B2, summary: 'bien que/quoique + subj., même si + ind., malgré + noun, avoir beau + inf., tandis que, en revanche, néanmoins.' }
+  - { id: 'fr:g:cause-consequence', title: Cause and consequence, cefr: B2, summary: 'puisque, comme (fronted), étant donné que, vu que, faute de, grâce à / à cause de; si bien que, de sorte que, c''est pourquoi, par conséquent.' }
+  - { id: 'fr:g:faire-causatif', title: Causative faire, cefr: B2, summary: 'faire + inf.: je fais réparer ma voiture; je la fais réparer; faire faire.' }
+  - { id: 'fr:g:laisser-inf', title: laisser + infinitive, cefr: B2, summary: 'Laisse-moi faire; je les ai laissés partir.' }
+  - { id: 'fr:g:verb-prepositions', title: Verbs + à / de + infinitive, cefr: B2, summary: 'commencer à, réussir à, hésiter à, s''habituer à; décider de, essayer de, oublier de, refuser de, s''arrêter de.' }
+  - { id: 'fr:g:mise-en-relief', title: Emphasis (mise en relief), cefr: B2, summary: 'C''est … qui/que, ce qui … c''est, ce que … c''est; dislocation (Moi, je…, Le café, je l''adore).' }
+  - { id: 'fr:g:nominalisation', title: Nominalisation, cefr: B2, summary: 'construire → la construction, augmenter → l''augmentation: written and journalistic style.' }
+  - { id: 'fr:g:discours-indirect-advanced', title: Advanced reported speech, cefr: B2, summary: 'Questions (il m''a demandé si / ce que / où), orders (il m''a dit de + inf.), reporting verbs (affirmer, nier, reconnaître, prévenir, avouer).' }
+  - { id: 'fr:g:registers', title: Registers, cefr: B2, summary: 'Familier/courant/soutenu: bagnole/voiture/automobile, boulot/travail/emploi; spoken ne-drop, ça, on.' }
+  - { id: 'fr:g:verlan', title: Verlan and slang (recognition), cefr: B2, summary: 'ouf (fou), relou (lourd), chelou (louche), meuf, vénère; when not to use them.' }
+  - { id: 'fr:g:passe-simple', title: Passé simple (recognition), cefr: B2, summary: 'Narrative literary past: il fut, elle alla, ils firent, il vint — recognise in books and tales.' }
+
+domains:
+  - { id: identity, title: Identity and description }
+  - { id: family, title: Family and relationships }
+  - { id: housing, title: Housing and neighbors }
+  - { id: routines, title: Routines and time }
+  - { id: food, title: Food, cooking and restaurants }
+  - { id: shopping, title: Shopping, money and clothes }
+  - { id: health, title: Health and the body }
+  - { id: education, title: Education }
+  - { id: work, title: Work and jobs }
+  - { id: leisure, title: Leisure, sport and culture }
+  - { id: travel, title: Travel, transport and lodging }
+  - { id: city, title: City and services }
+  - { id: nature, title: Nature, weather and environment }
+  - { id: tech, title: Technology and communication }
+  - { id: media, title: Media and news }
+  - { id: society, title: Society }
+  - { id: emotions, title: Emotions, opinions and abstract ideas }
+  - { id: history, title: History and science }
+  - { id: celebrations, title: Celebrations and traditions }
+
+functions:
+  - { id: greet, title: Greet, introduce, take leave }
+  - { id: inform, title: Ask for and give information }
+  - { id: describe, title: Describe people, places and things }
+  - { id: narrate, title: Narrate past events }
+  - { id: preferences, title: Express likes and preferences }
+  - { id: agree, title: Agree and disagree }
+  - { id: opinion, title: Give and justify opinions }
+  - { id: advise, title: Advise and recommend }
+  - { id: request, title: Request, offer, invite, accept, refuse }
+  - { id: complain, title: Complain }
+  - { id: apologize, title: Apologize and respond to apologies }
+  - { id: feelings, title: Express feelings }
+  - { id: hypothesize, title: Hypothesize }
+  - { id: plan, title: Plan and predict }
+  - { id: instruct, title: Give instructions }
+  - { id: compare, title: Compare }
+  - { id: report, title: Summarize and report }
+  - { id: discourse, title: Structure discourse }
+  - { id: persuade, title: Persuade }
+  - { id: correspond, title: Phone and email conventions }
+
+sections:
+  - id: s0
+    title: Révisions
+    titleEn: A1 refresher
+    cefr: A1
+    canDo:
+      - Introduce yourself and others, and say where people are from
+      - Talk about what you have, what there is, and what you like
+    skills:
+      - { id: fr-a1u01, title: Présentations, titleEn: Introductions, icon: '👋', row: 1, grammar: ['fr:g:etre-avoir', 'fr:g:articles', 'fr:g:agreement-basic'], domains: [identity], functions: [greet, describe], characters: [helene, theo], storyBeat: You arrive at Le Chat qui Lit., lemmaTarget: 0 }
+      - { id: fr-a1u02, title: La famille, titleEn: Family, icon: '👪', row: 2, grammar: ['fr:g:possessives', 'fr:g:aller-faire'], domains: [family], functions: [describe, inform], characters: [helene, margaux], storyBeat: Margaux explains who's who., lemmaTarget: 0 }
+      - { id: fr-a1u03, title: Il y a, titleEn: What there is, icon: '🏠', row: 2, grammar: ['fr:g:il-y-a', 'fr:g:present-er'], domains: [housing], functions: [describe], characters: [chloe], storyBeat: Chloé shows you around the building., lemmaTarget: 0 }
+      - { id: fr-a1u04, title: J'aime, titleEn: Likes, icon: '❤️', row: 3, grammar: ['fr:g:est-ce-que', 'fr:g:negation-basic'], domains: [food, leisure], functions: [preferences], characters: [theo], storyBeat: Théo's radio "get to know you" quiz., lemmaTarget: 0 }
+
+  - id: s1
+    title: Le quotidien
+    titleEn: Everyday life
+    cefr: A2
+    canDo:
+      - Describe your daily routine and those of others
+      - Order food and drink, talk about quantities and what hurts
+      - Make plans and say what you did yesterday and last weekend
+      - Ask for and follow directions; talk about where you've been
+    skills:
+      - id: fr-s1u01
+        title: Verbes irréguliers
+        titleEn: Irregular present
+        icon: '🔁'
+        row: 1
+        grammar: ['fr:g:present-irregular', 'fr:g:present-modals', 'fr:g:savoir-connaitre', 'fr:g:present-ir']
+        domains: [routines, food, work]
+        functions: [inform, preferences]
+        pronunciation: [silent endings in -ent, vient/viennent nasal vs denasal]
+        culture: [café culture, opening hours]
+        characters: [helene, theo, margaux]
+        storyBeat: Your first morning at Le Chat qui Lit — Hélène explains who does what, who can do what, and what everyone wants.
+        lemmaTarget: 50
+      - id: fr-s1u02
+        title: La routine
+        titleEn: Daily routine
+        icon: '⏰'
+        row: 2
+        grammar: ['fr:g:pronominal']
+        domains: [routines, housing]
+        functions: [describe, inform]
+        pronunciation: [liaison in nous nous levons, vous vous]
+        culture: [TCL métro and the funiculaire, school hours, le goûter]
+        characters: [chloe, theo, margaux]
+        storyBeat: A morning in the building — Chloé is up at six; Théo is up at eleven.
+        lemmaTarget: 50
+      - id: fr-s1u03
+        title: Au bouchon
+        titleEn: At the bouchon
+        icon: '🍷'
+        row: 2
+        grammar: ['fr:g:partitive', 'fr:g:negation-de', 'fr:g:quantities']
+        domains: [food, shopping]
+        functions: [request, preferences]
+        pronunciation: [du/des/deux, nasal vowels in pain/vin/bon]
+        culture: [bouchons lyonnais, quenelles, cervelle de canut, l'addition, pourboire]
+        characters: [julien, helene, awa]
+        storyBeat: Lunch at Julien's bouchon — ordering, quantities, and what's off the menu.
+        lemmaTarget: 55
+      - id: fr-s1u04
+        title: Bientôt, tout à l'heure
+        titleEn: Near future and recent past
+        icon: '📅'
+        row: 3
+        grammar: ['fr:g:futur-proche', 'fr:g:passe-recent']
+        domains: [leisure, routines]
+        functions: [plan, inform]
+        culture: [weekends at Parc de la Tête d'Or, the quais]
+        characters: [theo, awa, chloe]
+        storyBeat: Planning the first radio segment — who's about to do what, and who just did it.
+        lemmaTarget: 48
+      - id: fr-s1u05
+        title: Les questions
+        titleEn: Asking questions
+        icon: '❓'
+        row: 3
+        grammar: ['fr:g:questions-inversion', 'fr:g:quel']
+        domains: [identity, leisure]
+        functions: [inform]
+        pronunciation: [t euphonique in a-t-il]
+        culture: [tu vs vous in interviews]
+        characters: [theo, lacombe]
+        storyBeat: Your first radio interview — with the very formal Monsieur Lacombe.
+        lemmaTarget: 46
+      - id: fr-s1u06
+        title: Le, la, les
+        titleEn: Direct object pronouns
+        icon: '🎯'
+        row: 4
+        grammar: ['fr:g:cod']
+        domains: [shopping, housing]
+        functions: [inform, request]
+        characters: [helene, margaux]
+        storyBeat: Unpacking a delivery of books — where does each one go?
+        lemmaTarget: 46
+      - id: fr-s1u07
+        title: Lui, leur
+        titleEn: Indirect object pronouns
+        icon: '📨'
+        row: 4
+        grammar: ['fr:g:coi']
+        domains: [tech, family]
+        functions: [inform, request]
+        culture: [texting conventions, SMS abbreviations]
+        characters: [chloe, theo]
+        storyBeat: Chloé texts her family in Montréal; Théo answers listener messages.
+        lemmaTarget: 46
+      - id: fr-s1u08
+        title: Hier (avoir)
+        titleEn: Passé composé with avoir
+        icon: '⏪'
+        row: 5
+        grammar: ['fr:g:passe-compose-avoir', 'fr:g:participles-irregular']
+        domains: [leisure, routines]
+        functions: [narrate]
+        pronunciation: [j'ai vs je (mangé/manger homophony)]
+        characters: [margaux, theo]
+        storyBeat: Monday morning — what everyone did this weekend, according to Margaux.
+        lemmaTarget: 50
+      - id: fr-s1u09
+        title: Hier (être)
+        titleEn: Passé composé with être
+        icon: '🚪'
+        row: 5
+        grammar: ['fr:g:passe-compose-etre', 'fr:g:pc-agreement-etre']
+        domains: [travel, family]
+        functions: [narrate]
+        characters: [awa, helene]
+        storyBeat: Awa tells the story of the day she arrived in Lyon from Dakar.
+        lemmaTarget: 46
+      - id: fr-s1u10
+        title: En ville
+        titleEn: In the city
+        icon: '🗺️'
+        row: 6
+        grammar: ['fr:g:prepositions-places', 'fr:g:imperative']
+        domains: [city, travel]
+        functions: [instruct, inform]
+        culture: [traboules, Vieux-Lyon, Fourvière, TCL]
+        characters: [julien, chloe]
+        storyBeat: Chloé gets lost in the traboules; Julien guides her by phone.
+        lemmaTarget: 52
+      - id: fr-s1u11
+        title: Comparer
+        titleEn: Comparisons and adjectives
+        icon: '📊'
+        row: 6
+        grammar: ['fr:g:comparative', 'fr:g:superlative', 'fr:g:meilleur-mieux', 'fr:g:adjective-placement']
+        domains: [food, city, shopping]
+        functions: [compare, opinion]
+        characters: [julien, chloe, awa]
+        storyBeat: Lyon vs Marseille vs Montréal vs Dakar — a very scientific debate at the bouchon.
+        lemmaTarget: 48
+      - id: fr-s1u12
+        title: Chez le médecin
+        titleEn: Obligations and health
+        icon: '🩺'
+        row: 7
+        grammar: ['fr:g:il-faut', 'fr:g:avoir-mal']
+        domains: [health]
+        functions: [advise, request]
+        culture: [pharmacie, médecin traitant, carte Vitale]
+        characters: [helene, lacombe]
+        storyBeat: Hélène's back gives out lifting a box of encyclopedias.
+        lemmaTarget: 52
+
+  - id: s2
+    title: Souvenirs
+    titleEn: Memories
+    cefr: B1.1
+    canDo:
+      - Tell a story in the past, distinguishing background from events
+      - Talk about childhood and how things used to be
+      - Make predictions, promises and polite requests
+      - Avoid repetition with y, en and double pronouns
+    skills:
+      - { id: fr-s2u01, title: Quand j'étais petite, titleEn: The imparfait, icon: '🧸', row: 1, grammar: ['fr:g:imparfait'], domains: [family, history], functions: [describe, narrate], culture: [the canuts, Lyon in the 1960s], characters: [helene, margaux], storyBeat: Hélène's childhood on the hill., lemmaTarget: 48 }
+      - { id: fr-s2u02, title: Il était une fois, titleEn: Imparfait vs passé composé, icon: '📖', row: 2, grammar: ['fr:g:imparfait-vs-pc'], domains: [history, emotions], functions: [narrate], characters: [helene, margaux], storyBeat: Margaux finds the silk-pattern book in the cellar., lemmaTarget: 48 }
+      - { id: fr-s2u03, title: J'y vais, j'en veux, titleEn: y and en, icon: '📍', row: 2, grammar: ['fr:g:pronoun-y', 'fr:g:pronoun-en'], domains: [city, food], functions: [inform], characters: [julien, theo], storyBeat: A trip to the Halles Paul Bocuse., lemmaTarget: 44 }
+      - { id: fr-s2u04, title: Donne-le-moi, titleEn: Double pronouns, icon: '🎁', row: 3, grammar: ['fr:g:double-pronouns', 'fr:g:imperative-pronouns'], domains: [shopping, celebrations], functions: [request], characters: [margaux, chloe], storyBeat: Margaux's birthday — who gave what to whom., lemmaTarget: 44 }
+      - { id: fr-s2u05, title: Le futur, titleEn: Futur simple, icon: '🔮', row: 3, grammar: ['fr:g:futur-simple', 'fr:g:futur-irregular', 'fr:g:quand-futur'], domains: [work, emotions], functions: [plan], characters: [awa, theo], storyBeat: Awa's thesis plans; Théo's (fewer) plans., lemmaTarget: 48 }
+      - { id: fr-s2u06, title: Je voudrais, titleEn: The conditional, icon: '💭', row: 4, grammar: ['fr:g:conditionnel', 'fr:g:conditionnel-politeness'], domains: [emotions, work], functions: [advise, request], characters: [helene, chloe], storyBeat: Everyone gives Théo advice about the radio., lemmaTarget: 46 }
+      - { id: fr-s2u07, title: Qui, que, où, dont, titleEn: Relative pronouns, icon: '🔗', row: 4, grammar: ['fr:g:relatives-basic', 'fr:g:relative-dont'], domains: [identity, history], functions: [describe], characters: [helene, awa], storyBeat: Identifying the people in an old photo found in the book., lemmaTarget: 46 }
+      - { id: fr-s2u08, title: Personne, rien, jamais, titleEn: Advanced negation, icon: '🚫', row: 5, grammar: ['fr:g:negation-advanced'], domains: [housing, emotions], functions: [inform], characters: [theo, margaux], storyBeat: The book vanishes overnight. Nobody saw anything., lemmaTarget: 44 }
+      - { id: fr-s2u09, title: Le mien, celui-ci, titleEn: Pronouns galore, icon: '👉', row: 5, grammar: ['fr:g:stressed-pronouns', 'fr:g:possessive-pronouns', 'fr:g:demonstrative-pronouns'], domains: [shopping, identity], functions: [describe, compare], characters: [chloe, julien], storyBeat: Sorting the lost-and-found box at the shop., lemmaTarget: 44 }
+      - { id: fr-s2u10, title: Le travail, titleEn: Work and studies, icon: '💼', row: 6, grammar: ['fr:g:time-depuis', 'fr:g:periphrases'], domains: [work, education], functions: [inform, describe], culture: [CV, lettre de motivation, the French school system], characters: [awa, theo], storyBeat: Théo applies for a real job at a national radio station., lemmaTarget: 52 }
+      - { id: fr-s2u11, title: Tout et chacun, titleEn: Adverbs and quantifiers, icon: '📏', row: 6, grammar: ['fr:g:adverbs-ment', 'fr:g:tout-chaque'], domains: [routines, leisure], functions: [describe], characters: [helene, julien], storyBeat: The bookshop's slow, careful inventory day., lemmaTarget: 44 }
+      - { id: fr-s2u12, title: Émotions, titleEn: Emotions and relationships, icon: '🫀', row: 7, grammar: ['fr:g:reciprocal', 'fr:g:pc-pronominal-agreement'], domains: [emotions, family], functions: [feelings, narrate], characters: [helene, chloe, theo], storyBeat: Hélène reads a love letter tucked into the pattern book., lemmaTarget: 50 }
+
+  - id: s3
+    title: Changements
+    titleEn: Changes
+    cefr: B1.2
+    canDo:
+      - Express necessity, wishes, emotions and doubts involving other people
+      - Report what other people said
+      - Follow news and debate with connectors
+      - Write formal emails and deal with administration
+    skills:
+      - { id: fr-s3u01, title: Le subjonctif, titleEn: Subjunctive forms, icon: '🌱', row: 1, grammar: ['fr:g:subjonctif-forms', 'fr:g:subjonctif-irregular'], domains: [housing], functions: [request], characters: [helene, lacombe], storyBeat: The building is put up for sale., lemmaTarget: 44 }
+      - { id: fr-s3u02, title: Il faut que…, titleEn: Necessity and will, icon: '📌', row: 2, grammar: ['fr:g:subjonctif-necessity'], domains: [housing, society], functions: [advise, request], characters: [theo, awa], storyBeat: The petition — what needs to happen., lemmaTarget: 44 }
+      - { id: fr-s3u03, title: J'ai peur que…, titleEn: Emotions, icon: '🎭', row: 2, grammar: ['fr:g:subjonctif-emotion'], domains: [emotions], functions: [feelings], characters: [helene, margaux], storyBeat: Margaux is afraid the shop will close., lemmaTarget: 44 }
+      - { id: fr-s3u04, title: Je ne pense pas que…, titleEn: Doubt and opinion, icon: '🤔', row: 3, grammar: ['fr:g:subjonctif-doubt', 'fr:g:opinion'], domains: [society, media], functions: [opinion, agree], characters: [awa, lacombe], storyBeat: Awa and M. Lacombe disagree, politely, on air., lemmaTarget: 46 }
+      - { id: fr-s3u05, title: Pour que…, titleEn: Conjunctions, icon: '🧩', row: 3, grammar: ['fr:g:subjonctif-conjunctions', 'fr:g:ne-expletif'], domains: [work, society], functions: [plan], characters: [theo, chloe], storyBeat: Organising a benefit night before the sale goes through., lemmaTarget: 46 }
+      - { id: fr-s3u06, title: Il était déjà parti, titleEn: Plus-que-parfait, icon: '⏮️', row: 4, grammar: ['fr:g:plus-que-parfait'], domains: [history], functions: [narrate], characters: [helene, awa], storyBeat: At the municipal archives, someone had been there first., lemmaTarget: 44 }
+      - { id: fr-s3u07, title: Il a dit que…, titleEn: Reported speech, icon: '🗣️', row: 4, grammar: ['fr:g:discours-indirect'], domains: [media, family], functions: [report], characters: [margaux, theo], storyBeat: Margaux reports (inaccurately) the meeting she overheard., lemmaTarget: 44 }
+      - { id: fr-s3u08, title: La voix passive, titleEn: The passive, icon: '🏛️', row: 5, grammar: ['fr:g:passive', 'fr:g:se-faire', 'fr:g:pronominal-passive'], domains: [history, city, media], functions: [inform], characters: [lacombe, awa], storyBeat: How the Croix-Rousse was built — and how it's being sold., lemmaTarget: 46 }
+      - { id: fr-s3u09, title: Les infos, titleEn: News and opinion, icon: '🎙️', row: 5, grammar: ['fr:g:connectors-basic', 'fr:g:opinion'], domains: [media, society], functions: [opinion, discourse], characters: [theo, awa], storyBeat: The radio show on housing goes viral., lemmaTarget: 50 }
+      - { id: fr-s3u10, title: J'aurais dû, titleEn: Regrets and future perfect, icon: '🕰️', row: 6, grammar: ['fr:g:futur-anterieur', 'fr:g:conditionnel-passe-regret'], domains: [emotions], functions: [feelings, plan], characters: [helene, theo], storyBeat: What Hélène should have done thirty years ago., lemmaTarget: 40 }
+      - { id: fr-s3u11, title: En marchant, titleEn: Gérondif and participles, icon: '🚶', row: 6, grammar: ['fr:g:gerondif', 'fr:g:participe-present'], domains: [city, routines], functions: [describe, instruct], characters: [chloe, julien], storyBeat: A walking tour of the traboules for the radio., lemmaTarget: 44 }
+      - { id: fr-s3u12, title: Les démarches, titleEn: Formal procedures, icon: '📋', row: 7, grammar: ['fr:g:formal-letters', 'fr:g:conditionnel-politeness'], domains: [city, work], functions: [correspond, request, complain], culture: [French bureaucracy, mairie d'arrondissement], characters: [lacombe, helene], storyBeat: The form to file the form to oppose the sale., lemmaTarget: 48 }
+
+  - id: s4
+    title: Débats
+    titleEn: Debates
+    cefr: B2.1
+    canDo:
+      - Speculate about unreal situations in the present and past
+      - Argue a position with nuance, concession and cause/effect
+      - Recognise literary and journalistic language
+      - Shift register appropriately, from slang to formal
+    skills:
+      - { id: fr-s4u01, title: Si j'avais…, titleEn: Hypotheses, icon: '💸', row: 1, grammar: ['fr:g:si-hypothesis'], domains: [work, society], functions: [hypothesize], characters: [theo, julien], storyBeat: What would you do if you bought the building?, lemmaTarget: 42 }
+      - { id: fr-s4u02, title: Si j'avais su…, titleEn: Unreal past, icon: '🕳️', row: 2, grammar: ['fr:g:si-irreal-past', 'fr:g:si-mixed', 'fr:g:conditionnel-passe'], domains: [emotions, history], functions: [hypothesize, feelings], characters: [helene, awa], storyBeat: If the map had never been drawn…, lemmaTarget: 40 }
+      - { id: fr-s4u03, title: Selon nos informations, titleEn: Journalistic conditional, icon: '📰', row: 2, grammar: ['fr:g:conditionnel-journalistic'], domains: [media], functions: [report], characters: [awa, theo], storyBeat: The local paper prints rumours about the sale., lemmaTarget: 40 }
+      - { id: fr-s4u04, title: Le seul qui…, titleEn: Subjunctive in relatives, icon: '🔎', row: 3, grammar: ['fr:g:subjonctif-passe', 'fr:g:subjonctif-relative'], domains: [work], functions: [request, describe], characters: [helene, chloe], storyBeat: Looking for someone who can read 19th-century silk patterns., lemmaTarget: 40 }
+      - { id: fr-s4u05, title: Lequel, auquel, titleEn: Compound relatives, icon: '🧵', row: 3, grammar: ['fr:g:relatives-compound'], domains: [history, media], functions: [describe, discourse], characters: [helene, awa], storyBeat: The archivist's notes, written in perfect administrative French., lemmaTarget: 40 }
+      - { id: fr-s4u06, title: Bien que…, titleEn: Concession, icon: '⚖️', row: 4, grammar: ['fr:g:concession'], domains: [society, media], functions: [persuade, opinion], characters: [awa, lacombe], storyBeat: Preparing for the live debate., lemmaTarget: 42 }
+      - { id: fr-s4u07, title: Puisque…, titleEn: Cause and consequence, icon: '➡️', row: 4, grammar: ['fr:g:cause-consequence'], domains: [society, nature], functions: [persuade, discourse], characters: [awa, theo], storyBeat: Awa's argument about heat islands and green courtyards., lemmaTarget: 42 }
+      - { id: fr-s4u08, title: Faire faire, titleEn: Causative and verb prepositions, icon: '🛠️', row: 5, grammar: ['fr:g:faire-causatif', 'fr:g:laisser-inf', 'fr:g:verb-prepositions'], domains: [housing, work], functions: [request, instruct], characters: [julien, lacombe], storyBeat: Getting the shop's façade repaired before the inspection., lemmaTarget: 42 }
+      - { id: fr-s4u09, title: C'est elle qui…, titleEn: Emphasis and nominalisation, icon: '🔦', row: 5, grammar: ['fr:g:mise-en-relief', 'fr:g:nominalisation'], domains: [media, society], functions: [discourse, persuade], characters: [awa, helene], storyBeat: Writing the open letter to the mairie., lemmaTarget: 42 }
+      - { id: fr-s4u10, title: Il m'a demandé si…, titleEn: Advanced reported speech, icon: '📝', row: 6, grammar: ['fr:g:discours-indirect-advanced'], domains: [media, work], functions: [report], characters: [theo, margaux], storyBeat: Editing the debate recording for the podcast., lemmaTarget: 42 }
+      - { id: fr-s4u11, title: Les registres, titleEn: Registers and slang, icon: '🎚️', row: 6, grammar: ['fr:g:registers', 'fr:g:verlan'], domains: [identity, leisure], functions: [greet, describe], culture: [verlan, spoken vs written French], characters: [theo, lacombe], storyBeat: Théo has to present the national radio audition in formal French., lemmaTarget: 44 }
+      - { id: fr-s4u12, title: Il était une fois (passé simple), titleEn: Passé simple and idioms, icon: '📜', row: 7, grammar: ['fr:g:passe-simple'], domains: [history, celebrations, emotions], functions: [narrate, describe], culture: [Fête des Lumières, expressions idiomatiques], characters: [helene, julien], storyBeat: Hélène reads the story of the map aloud at the Fête des Lumières., lemmaTarget: 44 }
+
+  - id: bonus
+    title: Bonus
+    titleEn: Bonus skills
+    cefr: A2–B2
+    canDo: [Explore slang, regional varieties and culture]
+    skills:
+      - { id: fr-b01, title: Québécois, titleEn: Québec French, icon: '🍁', row: 1, grammar: [], domains: [identity, leisure], functions: [greet], characters: [chloe], storyBeat: Chloé's survival guide to Montréal., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: fr-b02, title: Argot et verlan, titleEn: Slang and verlan, icon: '🛹', row: 1, grammar: ['fr:g:verlan'], domains: [leisure], functions: [feelings], characters: [theo], storyBeat: Théo's slang dictionary., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: fr-b03, title: Belgique et Suisse, titleEn: Belgium and Switzerland, icon: '🧇', row: 1, grammar: [], domains: [identity], functions: [inform], characters: [bastien], storyBeat: Bastien's emails from Brussels., lemmaTarget: 25, bonus: true, price: 30 }
+      - { id: fr-b04, title: Gastronomie lyonnaise, titleEn: Lyon food, icon: '🥘', row: 2, grammar: [], domains: [food], functions: [request, describe], characters: [julien], storyBeat: Julien's bouchon masterclass., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: fr-b05, title: Les fêtes, titleEn: Festivals, icon: '🕯️', row: 2, grammar: [], domains: [celebrations], functions: [describe], characters: [helene, margaux], storyBeat: Chandeleur crêpes and the Fête des Lumières., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: fr-b06, title: Faux amis, titleEn: False friends, icon: '🪤', row: 2, grammar: [], domains: [identity], functions: [inform], characters: [chloe, awa], storyBeat: 'Librairie, actuellement, sensible — traps.', lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: fr-b07, title: Proverbes, titleEn: Proverbs, icon: '🪶', row: 3, grammar: [], domains: [emotions], functions: [advise], characters: [helene], storyBeat: A proverb for every occasion., lemmaTarget: 25, bonus: true, price: 30 }
+      - { id: fr-b08, title: Français d'Afrique, titleEn: African French, icon: '🌍', row: 3, grammar: [], domains: [identity, society], functions: [greet, describe], characters: [awa], storyBeat: Awa's Dakar French, explained., lemmaTarget: 30, bonus: true, price: 30 }

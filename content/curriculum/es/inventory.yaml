@@ -1,0 +1,424 @@
+# Spanish curriculum inventory: mid-beginner (A1 done) → advanced intermediate (B1+/B2-)
+# Sources: Instituto Cervantes, Plan Curricular — Niveles de referencia (grammar,
+# functions, general/specific notions A1–B2); frequency data (OpenSubtitles via
+# hermitdave/FrequencyWords, wordfreq). Latin American Spanish is primary; Spain
+# forms are taught for recognition and always accepted.
+lang: es
+entryAssumes:
+  - Articles and noun gender (el/la/los/las, un/una)
+  - Regular present tense (-ar, -er, -ir)
+  - ser vs estar for identity, origin, location and basic states
+  - tener, ir, hacer in the present
+  - Numbers 0–100, time, days, months
+  - Question words (qué, quién, dónde, cuándo, cómo, cuánto, por qué)
+  - Possessive adjectives (mi, tu, su, nuestro)
+  - hay
+  - gustar with singular/plural nouns
+  - Adjective agreement and basic negation (no)
+
+grammar:
+  # --- entry (A1, assumed; tested in the refresher and placement) ---
+  - { id: 'es:g:articles-gender', title: Articles and gender, cefr: A1, summary: 'el/la/los/las, un/una/unos/unas; -o/-a tendencies and common exceptions (el día, la mano, el problema).' }
+  - { id: 'es:g:present-regular', title: Regular present, cefr: A1, summary: '-ar/-er/-ir endings in the present.' }
+  - { id: 'es:g:ser-estar-basic', title: ser vs estar (basics), cefr: A1, summary: 'ser for identity, origin, profession; estar for location and temporary states.' }
+  - { id: 'es:g:tener-ir-hacer', title: tener, ir, hacer, cefr: A1, summary: 'Present forms and core expressions (tener hambre, tener … años, hace calor).' }
+  - { id: 'es:g:questions', title: Questions, cefr: A1, summary: 'Question words with accents; inverted punctuation ¿?.' }
+  - { id: 'es:g:possessives', title: Possessive adjectives, cefr: A1, summary: 'mi/tu/su/nuestro/vuestro; su ambiguity.' }
+  - { id: 'es:g:hay', title: hay, cefr: A1, summary: 'hay vs está(n) for existence vs location.' }
+  - { id: 'es:g:gustar-basic', title: gustar (basics), cefr: A1, summary: 'me gusta + singular/infinitive, me gustan + plural.' }
+  - { id: 'es:g:adjective-agreement', title: Adjective agreement, cefr: A1, summary: 'Gender and number agreement; position after the noun.' }
+  # --- S1 (A2) ---
+  - { id: 'es:g:present-stem-e-ie', title: 'Present: e→ie', cefr: A2, summary: 'querer, pensar, empezar, preferir, entender, cerrar: quiero, quieres, quiere, queremos, quieren (nosotros/vosotros keep e).' }
+  - { id: 'es:g:present-stem-o-ue', title: 'Present: o→ue (u→ue)', cefr: A2, summary: 'poder, volver, dormir, encontrar, costar, recordar; jugar → juego.' }
+  - { id: 'es:g:present-stem-e-i', title: 'Present: e→i', cefr: A2, summary: 'pedir, servir, repetir, seguir (sigo), vestirse.' }
+  - { id: 'es:g:present-yo-go', title: 'Present: -go verbs', cefr: A2, summary: 'tengo, vengo, pongo, salgo, hago, digo, traigo, oigo — irregular yo, often with stem change elsewhere (tienes, dices).' }
+  - { id: 'es:g:present-yo-irregular', title: 'Present: other irregular yo forms', cefr: A2, summary: 'conozco, sé, doy, veo, estoy; -cer/-cir → -zco (ofrezco, conduzco).' }
+  - { id: 'es:g:reflexive-verbs', title: Reflexive verbs, cefr: A2, summary: 'me levanto, te duchas, se viste; pronoun before the conjugated verb or attached to infinitive/gerund.' }
+  - { id: 'es:g:reflexive-meaning', title: Reflexive changes meaning, cefr: A2, summary: 'ir/irse, dormir/dormirse, llamar/llamarse, quedar/quedarse.' }
+  - { id: 'es:g:ser-estar-extended', title: 'ser vs estar (extended)', cefr: A2, summary: 'ser for events (la fiesta es en…), time, material; estar + gerund, results of change; estar for food taste (está rico).' }
+  - { id: 'es:g:ser-estar-meaning', title: 'ser/estar change the meaning', cefr: A2, summary: 'ser listo/estar listo, ser aburrido/estar aburrido, ser rico/estar rico, ser malo/estar malo.' }
+  - { id: 'es:g:gustar-like-verbs', title: 'Verbs like gustar', cefr: A2, summary: 'encantar, interesar, molestar, importar, quedar (bien/mal), faltar, parecer; a mí me…, a ella le….' }
+  - { id: 'es:g:doler', title: doler, cefr: A2, summary: 'me duele la cabeza / me duelen los pies; article with body parts, not possessive.' }
+  - { id: 'es:g:ir-a-inf', title: 'ir a + infinitive', cefr: A2, summary: 'Near future and plans: voy a comer, vamos a ver.' }
+  - { id: 'es:g:time-expressions', title: Time expressions, cefr: A2, summary: 'mañana, pasado mañana, el próximo lunes, dentro de dos días, esta tarde, siempre/a veces/nunca.' }
+  - { id: 'es:g:direct-object-pronouns', title: Direct object pronouns, cefr: A2, summary: 'lo/la/los/las, me/te/nos; placement before conjugated verb or attached (voy a comprarlo / lo voy a comprar).' }
+  - { id: 'es:g:indirect-object-pronouns', title: Indirect object pronouns, cefr: A2, summary: 'me/te/le/nos/les; redundant le (le di el libro a Ana).' }
+  - { id: 'es:g:personal-a', title: Personal a, cefr: A2, summary: 'Conozco a Chela; busco a mi hermano vs busco un taxi.' }
+  - { id: 'es:g:comparatives', title: Comparatives, cefr: A2, summary: 'más/menos … que, tan … como, tanto/a/os/as … como; mejor/peor/mayor/menor; más de + number.' }
+  - { id: 'es:g:superlatives', title: Superlatives, cefr: A2, summary: 'el/la más … de; -ísimo (riquísimo, poquito → poquísimo).' }
+  - { id: 'es:g:preterite-regular', title: Preterite (regular), cefr: A2, summary: 'hablé, hablaste, habló, hablamos, hablaron; comí/viví; accents matter (hablo vs habló).' }
+  - { id: 'es:g:preterite-spelling', title: Preterite spelling changes, cefr: A2, summary: 'busqué, llegué, empecé; leyó, oyó, creyó.' }
+  - { id: 'es:g:past-time-markers', title: Past time markers, cefr: A2, summary: 'ayer, anoche, anteayer, la semana pasada, hace dos días, el año pasado, en 2019.' }
+  - { id: 'es:g:preterite-irregular', title: Preterite (irregular), cefr: A2, summary: 'Strong preterites without accents: tuve, estuve, pude, puse, supe, quise, vine, hice (hizo), dije (dijeron), traje.' }
+  - { id: 'es:g:preterite-ser-ir', title: Preterite of ser and ir, cefr: A2, summary: 'fui, fuiste, fue… shared by ser and ir; context decides.' }
+  - { id: 'es:g:preterite-stem-ir', title: Preterite -ir stem changes, cefr: A2, summary: 'pidió/pidieron, durmió/durmieron, sintió, prefirió (third person only).' }
+  - { id: 'es:g:imperative-tu', title: Affirmative tú commands, cefr: A2, summary: 'habla, come, sube; irregular: ven, ten, pon, sal, haz, di, ve, sé; attached pronouns (dímelo).' }
+  - { id: 'es:g:prepositions-place', title: Prepositions of place, cefr: A2, summary: 'enfrente de, al lado de, detrás de, entre, a la derecha/izquierda de, al final de, en la esquina.' }
+  - { id: 'es:g:present-progressive', title: estar + gerund, cefr: A2, summary: 'estoy comiendo; irregular gerunds (leyendo, durmiendo, diciendo); pronoun attachment (estoy haciéndolo).' }
+  - { id: 'es:g:seguir-gerund', title: seguir/continuar + gerund, cefr: A2, summary: 'sigue lloviendo, ¿sigues trabajando ahí?' }
+  - { id: 'es:g:weather', title: Weather expressions, cefr: A2, summary: 'hace frío/calor/sol, hay niebla, está nublado, llueve/está lloviendo, nieva.' }
+  - { id: 'es:g:obligation', title: Obligation and necessity, cefr: A2, summary: 'tener que, hay que, deber, necesitar; no hay que vs no tener que.' }
+  - { id: 'es:g:poder-permission', title: 'poder for permission and requests', cefr: A2, summary: '¿Puedo…? ¿Me puede…? Se puede…' }
+  # --- S2 (B1.1) ---
+  - { id: 'es:g:imperfect', title: Imperfect, cefr: B1, summary: 'hablaba, comía, vivía; habitual past, description, age/time in the past.' }
+  - { id: 'es:g:imperfect-irregular', title: Imperfect (irregular), cefr: B1, summary: 'Only three: era, iba, veía.' }
+  - { id: 'es:g:preterite-vs-imperfect', title: Preterite vs imperfect, cefr: B1, summary: 'Completed events vs background/ongoing; interrupted actions (estaba cocinando cuando llegó); change of meaning (conocí/conocía, supe/sabía, quise/quería).' }
+  - { id: 'es:g:mientras-cuando', title: mientras and cuando in narratives, cefr: B1, summary: 'mientras + imperfect for simultaneous background; cuando + preterite for the interrupting event.' }
+  - { id: 'es:g:double-object-pronouns', title: Double object pronouns, cefr: B1, summary: 'me lo, te la, se lo (le/les → se before lo/la/los/las).' }
+  - { id: 'es:g:pronoun-placement', title: Pronoun placement, cefr: B1, summary: 'Before conjugated verbs, attached to infinitives, gerunds and affirmative commands, with written accent when needed (dáselo, comiéndolo).' }
+  - { id: 'es:g:por-para', title: por vs para, cefr: B1, summary: 'para: purpose, destination, deadline, recipient, opinion; por: cause, exchange, duration, through/along, means, per, agent.' }
+  - { id: 'es:g:future-simple', title: Simple future, cefr: B1, summary: 'hablaré, comerás, vivirá; endings on the infinitive.' }
+  - { id: 'es:g:future-irregular', title: Irregular future stems, cefr: B1, summary: 'tendr-, vendr-, pondr-, saldr-, podr-, sabr-, habr-, querr-, har-, dir-.' }
+  - { id: 'es:g:future-probability', title: Future of probability, cefr: B1, summary: '¿Dónde estará Mateo? — Estará en la escuela. (conjecture about the present)' }
+  - { id: 'es:g:conditional', title: Conditional, cefr: B1, summary: 'hablaría, comería; same irregular stems as future.' }
+  - { id: 'es:g:conditional-politeness', title: Conditional for politeness and advice, cefr: B1, summary: '¿Podría…? Me gustaría… Yo que tú, iría. Deberías…' }
+  - { id: 'es:g:imperative-negative', title: Negative commands, cefr: B1, summary: 'no hables, no comas, no vayas, no digas — subjunctive forms; pronouns before the verb (no me lo digas).' }
+  - { id: 'es:g:imperative-formal', title: usted/ustedes commands, cefr: B1, summary: 'hable, coman, vengan, siéntese, pásenle; used for recipes, instructions, service.' }
+  - { id: 'es:g:imperative-pronouns', title: Commands with pronouns, cefr: B1, summary: 'dímelo / no me lo digas; siéntate / no te sientes; written accents on attached forms.' }
+  - { id: 'es:g:present-perfect', title: Present perfect, cefr: B1, summary: 'he comido, has visto; experiences (¿has ido a…?), ya/todavía no, alguna vez, nunca.' }
+  - { id: 'es:g:participles-irregular', title: Irregular participles, cefr: B1, summary: 'hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto, cubierto, resuelto.' }
+  - { id: 'es:g:perfect-vs-preterite-region', title: Perfect vs preterite by region, cefr: B1, summary: 'Mexico and most of Latin America prefer the preterite for today (¿Ya comiste?); Spain uses the perfect for today (¿Ya has comido?). Both accepted.' }
+  - { id: 'es:g:relatives-basic', title: 'Relatives: que, quien, donde, lo que', cefr: B1, summary: 'el chico que vive arriba; la persona con quien hablé; el lugar donde nací; lo que quieras.' }
+  - { id: 'es:g:indefinites-negatives', title: Indefinites and negatives, cefr: B1, summary: 'alguien/nadie, algo/nada, algún/ningún, siempre/nunca, también/tampoco; double negation (no veo a nadie).' }
+  - { id: 'es:g:periphrases-basic', title: 'Verbal periphrases (basic)', cefr: B1, summary: 'acabar de + inf, volver a + inf, dejar de + inf, empezar/ponerse a + inf, soler + inf.' }
+  - { id: 'es:g:hace-que', title: 'hace … que / desde hace', cefr: B1, summary: 'Hace dos años que trabajo aquí; trabajo aquí desde hace dos años; ¿cuánto tiempo hace que…?' }
+  - { id: 'es:g:ponerse-quedarse', title: 'ponerse / quedarse + adjective', cefr: B1, summary: 'ponerse nervioso/rojo/triste (sudden change), quedarse sorprendido/callado/sin…' }
+  # --- S3 (B1.2) ---
+  - { id: 'es:g:subjunctive-forms', title: Present subjunctive (forms), cefr: B1, summary: 'Opposite vowel: hable, coma, viva; from yo stem (tenga, haga, conozca); stem changes (pueda, pida, duerma/durmamos).' }
+  - { id: 'es:g:subjunctive-irregular', title: Present subjunctive (irregular), cefr: B1, summary: 'sea, vaya, haya, sepa, esté, dé (DISHES).' }
+  - { id: 'es:g:subjunctive-wishes', title: Subjunctive for wishes, cefr: B1, summary: 'querer/esperar/preferir que + subj.; same subject → infinitive (quiero ir vs quiero que vayas).' }
+  - { id: 'es:g:ojala-present', title: ojalá + present subjunctive, cefr: B1, summary: '¡Ojalá (que) llueva! — hopes about present/future.' }
+  - { id: 'es:g:subjunctive-influence', title: Subjunctive for influence and advice, cefr: B1, summary: 'recomendar, aconsejar, pedir, sugerir, prohibir, dejar que; es importante/necesario/mejor que.' }
+  - { id: 'es:g:subjunctive-emotion', title: Subjunctive for emotions, cefr: B1, summary: 'me alegra/molesta/sorprende que, siento que, es una pena/lástima que, tengo miedo de que.' }
+  - { id: 'es:g:subjunctive-doubt', title: Subjunctive for doubt and denial, cefr: B1, summary: 'dudo que, no creo que, no es verdad que, es posible/probable que; creo que + indicative.' }
+  - { id: 'es:g:quizas', title: quizás / tal vez / a lo mejor, cefr: B1, summary: 'quizás/tal vez + subj. or ind.; a lo mejor + indicative only.' }
+  - { id: 'es:g:subjunctive-conjunctions', title: Subjunctive after conjunctions, cefr: B1, summary: 'para que, antes de que, sin que, a menos que, con tal de que (always subj.); para + inf. with same subject.' }
+  - { id: 'es:g:cuando-subjunctive', title: 'cuando/hasta que/en cuanto + subjunctive', cefr: B1, summary: 'Future reference → subjunctive (cuando llegues, llámame); habitual/past → indicative.' }
+  - { id: 'es:g:aunque-basic', title: aunque (basic), cefr: B1, summary: 'aunque + indicative = fact (although); aunque + subjunctive = hypothetical/irrelevant (even if).' }
+  - { id: 'es:g:pluperfect', title: Pluperfect, cefr: B1, summary: 'había comido — the past before the past (cuando llegué, ya se había ido).' }
+  - { id: 'es:g:future-perfect', title: Future perfect, cefr: B1, summary: 'habré terminado; conjecture about the recent past (habrá salido).' }
+  - { id: 'es:g:conditional-perfect', title: Conditional perfect, cefr: B1, summary: 'habría ido; regrets and unrealized past (yo habría llamado).' }
+  - { id: 'es:g:reported-speech', title: Reported speech (basic), cefr: B1, summary: 'dice que + same tense; dijo que + backshift (present → imperfect, preterite → pluperfect, future → conditional); deictic changes (aquí → allí, mañana → al día siguiente).' }
+  - { id: 'es:g:se-impersonal', title: Impersonal se, cefr: B1, summary: 'Se come bien aquí; ¿cómo se dice…?; se vive mejor en….' }
+  - { id: 'es:g:pasiva-refleja', title: Passive se, cefr: B1, summary: 'Se venden tortillas; se rentan departamentos; agreement with the noun.' }
+  - { id: 'es:g:passive-ser', title: Passive with ser, cefr: B1, summary: 'El edificio fue construido en 1920 (por…) — formal/written.' }
+  - { id: 'es:g:connectors-basic', title: Connectors (basic), cefr: B1, summary: 'sin embargo, además, por lo tanto, así que, en cambio, por eso, primero/luego/al final.' }
+  - { id: 'es:g:opinion', title: Expressing opinions, cefr: B1, summary: 'creo/pienso/me parece que + ind.; no creo que + subj.; en mi opinión, para mí, estoy de acuerdo con….' }
+  # --- S4 (B2.1) ---
+  - { id: 'es:g:imperfect-subjunctive', title: Imperfect subjunctive, cefr: B2, summary: 'From preterite ellos: hablaran/hablasen, tuviera, fuera, dijera; -ra and -se both accepted.' }
+  - { id: 'es:g:sequence-of-tenses', title: Sequence of tenses, cefr: B2, summary: 'Past trigger → imperfect subjunctive (quería que vinieras; me pidió que lo hiciera).' }
+  - { id: 'es:g:si-type2', title: 'Conditionals: si + imperfect subjunctive', cefr: B2, summary: 'Si tuviera tiempo, viajaría. (unlikely/contrary present)' }
+  - { id: 'es:g:si-type3', title: 'Conditionals: si + pluperfect subjunctive', cefr: B2, summary: 'Si hubiera sabido, habría venido / hubiera venido. (contrary past)' }
+  - { id: 'es:g:pluperfect-subjunctive', title: Pluperfect subjunctive, cefr: B2, summary: 'hubiera/hubiese + participle; also after past emotions (me alegró que hubieras venido).' }
+  - { id: 'es:g:si-mixed', title: Mixed conditionals, cefr: B2, summary: 'Si hubiera estudiado medicina, ahora sería médica.' }
+  - { id: 'es:g:como-si', title: como si, cefr: B2, summary: 'como si + imperfect/pluperfect subjunctive: habla como si fuera la dueña.' }
+  - { id: 'es:g:ojala-past', title: ojalá + past subjunctive, cefr: B2, summary: 'Ojalá tuviera… (unlikely present); ojalá hubiera… (regret about the past).' }
+  - { id: 'es:g:relatives-advanced', title: Advanced relatives, cefr: B2, summary: 'el/la que, el/la cual, lo cual, cuyo/a/os/as, preposition + relative (la mesa en la que, el motivo por el cual).' }
+  - { id: 'es:g:subjunctive-relative', title: Subjunctive in relative clauses, cefr: B2, summary: 'Unknown/non-existent antecedent: busco a alguien que sepa…; no hay nadie que…; vs conozco a alguien que sabe….' }
+  - { id: 'es:g:indefinite-quiera', title: '-quiera and reduplicated subjunctive', cefr: B2, summary: 'dondequiera que, cualquier/a, lo que sea, pase lo que pase, digan lo que digan.' }
+  - { id: 'es:g:periphrases-advanced', title: Verbal periphrases (advanced), cefr: B2, summary: 'llevar + gerund (llevo dos años viviendo aquí), ir + gerund, andar + gerund, estar a punto de, tener + participle, llegar a + inf.' }
+  - { id: 'es:g:verbs-of-change', title: Verbs of change, cefr: B2, summary: 'volverse (character), hacerse (effort/profession), convertirse en (transformation), llegar a ser, ponerse/quedarse (states).' }
+  - { id: 'es:g:concession', title: Concession, cefr: B2, summary: 'aunque + ind./subj., a pesar de (que), por más que, si bien, aun así, no obstante.' }
+  - { id: 'es:g:cause-consequence', title: Cause and consequence, cefr: B2, summary: 'puesto que, ya que, dado que, como (fronted), de modo/manera que, así que, por consiguiente.' }
+  - { id: 'es:g:formal-register', title: Formal written register, cefr: B2, summary: 'Estimado/a…, Le escribo para…, Quedo a la espera de su respuesta, Atentamente; nominalization (la renovación del contrato).' }
+  - { id: 'es:g:vosotros-recognition', title: vosotros (recognition), cefr: B2, summary: 'Peninsular vosotros forms across tenses: habláis, hablasteis, habléis, hablad.' }
+  - { id: 'es:g:reported-speech-advanced', title: Reported speech (advanced), cefr: B2, summary: 'Reported commands (me dijo que lo hiciera), questions (me preguntó si / dónde…), reporting verbs (aseguró, negó, reconoció, advirtió).' }
+
+domains:
+  - { id: identity, title: Identity and description }
+  - { id: family, title: Family and relationships }
+  - { id: housing, title: Housing and neighbors }
+  - { id: routines, title: Routines and time }
+  - { id: food, title: Food, cooking and restaurants }
+  - { id: shopping, title: Shopping, money and clothes }
+  - { id: health, title: Health and the body }
+  - { id: education, title: Education }
+  - { id: work, title: Work and jobs }
+  - { id: leisure, title: Leisure, sport and culture }
+  - { id: travel, title: Travel, transport and lodging }
+  - { id: city, title: City and services }
+  - { id: nature, title: Nature, weather and environment }
+  - { id: tech, title: Technology and communication }
+  - { id: media, title: Media and news }
+  - { id: society, title: Society }
+  - { id: emotions, title: Emotions, opinions and abstract ideas }
+  - { id: history, title: History and science }
+  - { id: celebrations, title: Celebrations and traditions }
+
+functions:
+  - { id: greet, title: Greet, introduce, take leave }
+  - { id: inform, title: Ask for and give information }
+  - { id: describe, title: Describe people, places and things }
+  - { id: narrate, title: Narrate past events }
+  - { id: preferences, title: Express likes and preferences }
+  - { id: agree, title: Agree and disagree }
+  - { id: opinion, title: Give and justify opinions }
+  - { id: advise, title: Advise and recommend }
+  - { id: request, title: Request, offer, invite, accept, refuse }
+  - { id: complain, title: Complain }
+  - { id: apologize, title: Apologize and respond to apologies }
+  - { id: feelings, title: Express feelings }
+  - { id: hypothesize, title: Hypothesize }
+  - { id: plan, title: Plan and predict }
+  - { id: instruct, title: Give instructions }
+  - { id: compare, title: Compare }
+  - { id: report, title: Summarize and report }
+  - { id: discourse, title: Structure discourse }
+  - { id: persuade, title: Persuade }
+  - { id: correspond, title: Phone and email conventions }
+
+sections:
+  - id: s0
+    title: Repaso
+    titleEn: A1 refresher
+    cefr: A1
+    canDo:
+      - Introduce yourself and others, and say where people are from
+      - Talk about what you have, what there is, and what you like
+    skills:
+      - { id: es-a1u01, title: Presentaciones, titleEn: Introductions, icon: '👋', row: 1, grammar: ['es:g:ser-estar-basic', 'es:g:articles-gender', 'es:g:adjective-agreement'], domains: [identity], functions: [greet, describe], characters: [chela, valeria], storyBeat: You arrive at the fonda and meet Chela., lemmaTarget: 0 }
+      - { id: es-a1u02, title: La familia, titleEn: Family, icon: '👪', row: 2, grammar: ['es:g:possessives', 'es:g:tener-ir-hacer'], domains: [family], functions: [describe, inform], characters: [chela, sofi], storyBeat: Sofi explains the family tree., lemmaTarget: 0 }
+      - { id: es-a1u03, title: Lo que hay, titleEn: What there is, icon: '🏠', row: 2, grammar: ['es:g:hay', 'es:g:present-regular'], domains: [housing], functions: [describe], characters: [valeria], storyBeat: Valeria shows you the apartment., lemmaTarget: 0 }
+      - { id: es-a1u04, title: Me gusta, titleEn: Likes, icon: '❤️', row: 3, grammar: ['es:g:gustar-basic', 'es:g:questions'], domains: [food, leisure], functions: [preferences], characters: [mateo], storyBeat: Mateo interrogates you about your tastes., lemmaTarget: 0 }
+
+  - id: s1
+    title: Vida diaria
+    titleEn: Everyday life
+    cefr: A2
+    canDo:
+      - Describe your daily routine and those of others
+      - Order food, say what you like and what hurts
+      - Make plans and say what you did yesterday and last weekend
+      - Ask for and follow directions in a city
+    skills:
+      - id: es-s1u01
+        title: Presente irregular
+        titleEn: Irregular present
+        icon: '🔁'
+        row: 1
+        grammar: ['es:g:present-stem-e-ie', 'es:g:present-stem-o-ue', 'es:g:present-stem-e-i', 'es:g:present-yo-go', 'es:g:present-yo-irregular']
+        domains: [routines, food]
+        functions: [inform, preferences]
+        pronunciation: [diphthongs ie/ue, stress in quiero vs queremos]
+        culture: [comida corrida at 2pm, fondas]
+        characters: [chela, valeria, sofi]
+        storyBeat: Your first full day at the fonda — Chela explains who wants what, who can do what, and when everyone comes for lunch.
+        lemmaTarget: 50
+      - id: es-s1u02
+        title: La rutina
+        titleEn: Daily routine
+        icon: '⏰'
+        row: 2
+        grammar: ['es:g:reflexive-verbs', 'es:g:reflexive-meaning', 'es:g:time-expressions']
+        domains: [routines, housing]
+        functions: [describe, inform]
+        pronunciation: [ll/y (yeísmo), soft d in levantado]
+        culture: [Mexico City commutes, desayuno vs almuerzo]
+        characters: [valeria, mateo, sofi]
+        storyBeat: A morning in the Kuri household — Sofi narrates everyone's routine while Mateo refuses to get up.
+        lemmaTarget: 50
+      - id: es-s1u03
+        title: Ser y estar
+        titleEn: ser and estar
+        icon: '⚖️'
+        row: 2
+        grammar: ['es:g:ser-estar-extended', 'es:g:ser-estar-meaning']
+        domains: [identity, emotions]
+        functions: [describe]
+        culture: [describing people politely]
+        characters: [chela, mateo, ernesto]
+        storyBeat: Don Ernesto arrives for chess and describes everyone in the fonda — accurately and rudely.
+        lemmaTarget: 48
+      - id: es-s1u04
+        title: En la fonda
+        titleEn: At the fonda
+        icon: '🌮'
+        row: 3
+        grammar: ['es:g:gustar-like-verbs', 'es:g:doler']
+        domains: [food, health]
+        functions: [preferences, request]
+        pronunciation: [r vs rr in perro/pero, burrito/barato]
+        culture: [ordering in a fonda, '¿me regala…?', 'la cuenta, por favor', propina]
+        characters: [chela, alvaro, lucia]
+        storyBeat: Lunch rush. Regulars order, complain, and over-share about what hurts.
+        lemmaTarget: 55
+      - id: es-s1u05
+        title: Planes
+        titleEn: Plans
+        icon: '📅'
+        row: 3
+        grammar: ['es:g:ir-a-inf', 'es:g:time-expressions']
+        domains: [leisure, routines]
+        functions: [plan, request]
+        culture: [weekend in Chapultepec and Coyoacán, invitations and polite refusals]
+        characters: [valeria, mateo, lucia]
+        storyBeat: Everyone has plans for the weekend; nobody's plans include helping at the fonda.
+        lemmaTarget: 48
+      - id: es-s1u06
+        title: Pronombres
+        titleEn: Object pronouns
+        icon: '🎯'
+        row: 4
+        grammar: ['es:g:direct-object-pronouns', 'es:g:indirect-object-pronouns', 'es:g:personal-a']
+        domains: [shopping, food]
+        functions: [request, inform]
+        characters: [chela, sofi]
+        storyBeat: The morning market run — who bought what, who forgot what, and who is going to carry it.
+        lemmaTarget: 46
+      - id: es-s1u07
+        title: Comparaciones
+        titleEn: Comparisons
+        icon: '📊'
+        row: 5
+        grammar: ['es:g:comparatives', 'es:g:superlatives']
+        domains: [shopping, food, city]
+        functions: [compare, opinion]
+        culture: [tianguis vs supermarket]
+        characters: [alvaro, sofi, chela]
+        storyBeat: Álvaro and Sofi argue about whether Madrid or Mexico City is better — on every possible measure.
+        lemmaTarget: 48
+      - id: es-s1u08
+        title: Ayer
+        titleEn: Yesterday (preterite)
+        icon: '⏪'
+        row: 5
+        grammar: ['es:g:preterite-regular', 'es:g:preterite-spelling', 'es:g:past-time-markers']
+        domains: [routines, leisure]
+        functions: [narrate]
+        pronunciation: [stress shift hablo/habló]
+        characters: [mateo, valeria]
+        storyBeat: Monday morning — what everybody did over the weekend, as reported (and exaggerated) by Mateo.
+        lemmaTarget: 50
+      - id: es-s1u09
+        title: Pretérito irregular
+        titleEn: Irregular preterite
+        icon: '🌀'
+        row: 6
+        grammar: ['es:g:preterite-irregular', 'es:g:preterite-ser-ir', 'es:g:preterite-stem-ir']
+        domains: [leisure, travel]
+        functions: [narrate]
+        characters: [lucia, chela, mateo]
+        storyBeat: Lucía interviews Chela for the podcast about the day she opened the fonda.
+        lemmaTarget: 46
+      - id: es-s1u10
+        title: La ciudad
+        titleEn: The city
+        icon: '🗺️'
+        row: 6
+        grammar: ['es:g:imperative-tu', 'es:g:prepositions-place']
+        domains: [city, travel]
+        functions: [instruct, inform]
+        culture: [Metro and Metrobús, colonias, 'la esquina de…', addresses]
+        characters: [valeria, alvaro]
+        storyBeat: Álvaro gets lost on his first day; Valeria gives directions over the phone.
+        lemmaTarget: 52
+      - id: es-s1u11
+        title: Ahora mismo
+        titleEn: Right now
+        icon: '🌦️'
+        row: 7
+        grammar: ['es:g:present-progressive', 'es:g:seguir-gerund', 'es:g:weather']
+        domains: [nature, shopping]
+        functions: [describe]
+        culture: [rainy season afternoons in CDMX]
+        characters: [sofi, mateo, valeria]
+        storyBeat: A sudden afternoon downpour traps everyone in the fonda; Sofi live-narrates what each person is doing.
+        lemmaTarget: 50
+      - id: es-s1u12
+        title: Con el doctor
+        titleEn: Obligations and the doctor
+        icon: '🩺'
+        row: 7
+        grammar: ['es:g:obligation', 'es:g:poder-permission']
+        domains: [health]
+        functions: [advise, request]
+        culture: [farmacias with doctors, Seguro Social]
+        characters: [chela, ernesto]
+        storyBeat: Chela's knee finally sends her to the doctor, who tells her what she has to do. She ignores all of it.
+        lemmaTarget: 52
+
+  - id: s2
+    title: Historias
+    titleEn: Stories
+    cefr: B1.1
+    canDo:
+      - Tell a story in the past, distinguishing background from events
+      - Talk about childhood and how things used to be
+      - Make predictions, promises and polite requests
+      - Give instructions and recipes, and talk about experiences
+    skills:
+      - { id: es-s2u01, title: Cuando era niña, titleEn: The imperfect, icon: '🧸', row: 1, grammar: ['es:g:imperfect', 'es:g:imperfect-irregular'], domains: [family, history], functions: [describe, narrate], culture: [Oaxaca in the 1960s], characters: [chela, sofi], storyBeat: The box of letters — Chela remembers her childhood in Oaxaca., lemmaTarget: 48 }
+      - { id: es-s2u02, title: Había una vez, titleEn: Preterite vs imperfect, icon: '📖', row: 2, grammar: ['es:g:preterite-vs-imperfect', 'es:g:mientras-cuando'], domains: [family, emotions], functions: [narrate], characters: [chela, valeria], storyBeat: The letters tell the story of how Chela left Oaxaca., lemmaTarget: 48 }
+      - { id: es-s2u03, title: Se lo doy, titleEn: Double pronouns, icon: '🎁', row: 2, grammar: ['es:g:double-object-pronouns', 'es:g:pronoun-placement'], domains: [shopping, celebrations], functions: [request, inform], characters: [mateo, sofi], storyBeat: Sofi's birthday — who gave what to whom., lemmaTarget: 44 }
+      - { id: es-s2u04, title: Por y para, titleEn: por vs para, icon: '🔀', row: 3, grammar: ['es:g:por-para'], domains: [travel, work], functions: [inform, plan], characters: [alvaro, valeria], storyBeat: Álvaro arrives from Madrid — why he came, how long, and what for., lemmaTarget: 46 }
+      - { id: es-s2u05, title: El futuro, titleEn: The future, icon: '🔮', row: 3, grammar: ['es:g:future-simple', 'es:g:future-irregular', 'es:g:future-probability'], domains: [work, emotions], functions: [plan], characters: [valeria, mateo], storyBeat: Valeria's five-year plan for the fonda; Mateo's five-year plan for himself., lemmaTarget: 48 }
+      - { id: es-s2u06, title: Yo que tú, titleEn: The conditional, icon: '💭', row: 4, grammar: ['es:g:conditional', 'es:g:conditional-politeness'], domains: [emotions, work], functions: [advise, request], characters: [lucia, ernesto], storyBeat: Everyone gives Valeria advice she didn't ask for., lemmaTarget: 46 }
+      - { id: es-s2u07, title: La receta, titleEn: Commands, icon: '👩‍🍳', row: 4, grammar: ['es:g:imperative-negative', 'es:g:imperative-formal', 'es:g:imperative-pronouns'], domains: [food], functions: [instruct], culture: [mole, salsa verde, tortillas], characters: [chela, alvaro], storyBeat: Chela teaches Álvaro to make salsa — and every step is an order., lemmaTarget: 50 }
+      - { id: es-s2u08, title: ¿Alguna vez…?, titleEn: Present perfect, icon: '✅', row: 5, grammar: ['es:g:present-perfect', 'es:g:participles-irregular', 'es:g:perfect-vs-preterite-region'], domains: [travel, leisure], functions: [inform], culture: [Mexico vs Spain past-tense habits], characters: [alvaro, sofi, mateo], storyBeat: '¿Has probado…? — Álvaro tries everything Sofi dares him to eat.', lemmaTarget: 46 }
+      - { id: es-s2u09, title: Lo que quiero decir, titleEn: Relative pronouns, icon: '🔗', row: 5, grammar: ['es:g:relatives-basic'], domains: [identity, housing], functions: [describe], characters: [lucia, chela], storyBeat: Lucía identifies people in an old photo from the fonda's opening., lemmaTarget: 44 }
+      - { id: es-s2u10, title: Nadie, nada, nunca, titleEn: Indefinites and negatives, icon: '🚫', row: 6, grammar: ['es:g:indefinites-negatives'], domains: [housing, emotions], functions: [inform], characters: [mateo, valeria], storyBeat: Someone took the last mole tamal. Nobody saw anything. Nobody ever does., lemmaTarget: 44 }
+      - { id: es-s2u11, title: El trabajo, titleEn: Work and studies, icon: '💼', row: 6, grammar: ['es:g:periphrases-basic', 'es:g:hace-que'], domains: [work, education], functions: [inform, describe], culture: [CV and job interviews in Mexico], characters: [valeria, mateo, lucia], storyBeat: Valeria interviews a new cook; Mateo decides what to study., lemmaTarget: 52 }
+      - { id: es-s2u12, title: Emociones, titleEn: Emotions and health, icon: '🫀', row: 7, grammar: ['es:g:ponerse-quedarse'], domains: [emotions, health], functions: [feelings], characters: [sofi, chela, ernesto], storyBeat: Chela reads the last letter and goes quiet., lemmaTarget: 50 }
+
+  - id: s3
+    title: Cambios
+    titleEn: Changes
+    cefr: B1.2
+    canDo:
+      - Express wishes, hopes, advice and requests involving other people
+      - React emotionally and express doubt or certainty
+      - Report what other people said
+      - Follow news and give opinions with connectors
+      - Solve problems while travelling and make formal complaints
+    skills:
+      - { id: es-s3u01, title: El subjuntivo, titleEn: Present subjunctive, icon: '🌱', row: 1, grammar: ['es:g:subjunctive-forms', 'es:g:subjunctive-irregular'], domains: [housing], functions: [request], characters: [valeria, chela], storyBeat: The landlord's letter arrives., lemmaTarget: 44 }
+      - { id: es-s3u02, title: Ojalá, titleEn: Wishes, icon: '🌠', row: 2, grammar: ['es:g:subjunctive-wishes', 'es:g:ojala-present'], domains: [emotions, housing], functions: [feelings, plan], characters: [valeria, sofi, mateo], storyBeat: Everyone's hopes for the fonda., lemmaTarget: 44 }
+      - { id: es-s3u03, title: Te recomiendo que…, titleEn: Advice and influence, icon: '🧭', row: 2, grammar: ['es:g:subjunctive-influence'], domains: [society, housing], functions: [advise], characters: [ernesto, lucia], storyBeat: Don Ernesto and Lucía recommend completely opposite strategies., lemmaTarget: 46 }
+      - { id: es-s3u04, title: Me alegra que…, titleEn: Emotional reactions, icon: '🎭', row: 3, grammar: ['es:g:subjunctive-emotion'], domains: [emotions, family], functions: [feelings], characters: [chela, alvaro], storyBeat: News, good and bad, and how everyone takes it., lemmaTarget: 44 }
+      - { id: es-s3u05, title: No creo que…, titleEn: Doubt and certainty, icon: '🤔', row: 3, grammar: ['es:g:subjunctive-doubt', 'es:g:quizas', 'es:g:opinion'], domains: [society, media], functions: [opinion, agree], characters: [lucia, ernesto], storyBeat: Is the rent increase legal? Lucía investigates., lemmaTarget: 46 }
+      - { id: es-s3u06, title: Para que…, titleEn: Conjunctions, icon: '🧩', row: 4, grammar: ['es:g:subjunctive-conjunctions', 'es:g:cuando-subjunctive', 'es:g:aunque-basic'], domains: [work, travel], functions: [plan], characters: [valeria, mateo], storyBeat: Planning the trip to Oaxaca so the fonda survives without them., lemmaTarget: 46 }
+      - { id: es-s3u07, title: Ya se había ido, titleEn: The pluperfect, icon: '⏮️', row: 4, grammar: ['es:g:pluperfect'], domains: [travel, history], functions: [narrate], characters: [chela, lucia], storyBeat: In Oaxaca, they arrive at Tomasa's old house — too late?, lemmaTarget: 44 }
+      - { id: es-s3u08, title: Habrá sido…, titleEn: Future and conditional perfect, icon: '🕰️', row: 5, grammar: ['es:g:future-perfect', 'es:g:conditional-perfect'], domains: [history, emotions], functions: [hypothesize], characters: [valeria, chela], storyBeat: Guessing what happened to the recipe., lemmaTarget: 40 }
+      - { id: es-s3u09, title: Dijo que…, titleEn: Reported speech, icon: '🗣️', row: 5, grammar: ['es:g:reported-speech'], domains: [media, family], functions: [report], characters: [lucia, sofi], storyBeat: Sofi relays (badly) what the old neighbor in Oaxaca said., lemmaTarget: 44 }
+      - { id: es-s3u10, title: Se dice que…, titleEn: Impersonal and passive se, icon: '📰', row: 6, grammar: ['es:g:se-impersonal', 'es:g:pasiva-refleja', 'es:g:passive-ser'], domains: [media, history, city], functions: [inform], characters: [ernesto, lucia], storyBeat: The history of Colonia Roma — how it was built and how it's changing., lemmaTarget: 46 }
+      - { id: es-s3u11, title: Las noticias, titleEn: News and opinion, icon: '🎙️', row: 6, grammar: ['es:g:connectors-basic', 'es:g:opinion'], domains: [media, society], functions: [opinion, discourse], characters: [lucia, valeria], storyBeat: The podcast episode about the fonda goes viral., lemmaTarget: 50 }
+      - { id: es-s3u12, title: De viaje, titleEn: Travel problems, icon: '🧳', row: 7, grammar: ['es:g:imperative-formal', 'es:g:conditional-politeness'], domains: [travel], functions: [complain, request, apologize], culture: [usted in service situations, ADO buses], characters: [valeria, mateo], storyBeat: A lost bag, a missed bus, and a hotel with no hot water., lemmaTarget: 48 }
+
+  - id: s4
+    title: Debates
+    titleEn: Debates
+    cefr: B2.1
+    canDo:
+      - Speculate about unreal situations in the present and past
+      - Argue a position with nuance, concession and cause/effect
+      - Write formal letters and complaints
+      - Report complex speech accurately
+      - Understand idiomatic and regional language
+    skills:
+      - { id: es-s4u01, title: Si yo fuera…, titleEn: Imperfect subjunctive, icon: '🪞', row: 1, grammar: ['es:g:imperfect-subjunctive', 'es:g:sequence-of-tenses'], domains: [emotions, family], functions: [hypothesize, feelings], characters: [chela, valeria], storyBeat: Chela admits what her mother wanted her to be., lemmaTarget: 42 }
+      - { id: es-s4u02, title: Si tuviera…, titleEn: Unreal present, icon: '💸', row: 2, grammar: ['es:g:si-type2'], domains: [work, society], functions: [hypothesize], characters: [mateo, alvaro], storyBeat: What would you do if you won the contest?, lemmaTarget: 40 }
+      - { id: es-s4u03, title: Si hubiera sabido…, titleEn: Unreal past, icon: '🕳️', row: 2, grammar: ['es:g:si-type3', 'es:g:pluperfect-subjunctive', 'es:g:si-mixed'], domains: [emotions, history], functions: [hypothesize], characters: [chela, ernesto], storyBeat: If they had never opened the box…, lemmaTarget: 40 }
+      - { id: es-s4u04, title: Como si nada, titleEn: como si / ojalá, icon: '🎪', row: 3, grammar: ['es:g:como-si', 'es:g:ojala-past'], domains: [emotions], functions: [feelings, describe], characters: [sofi, mateo], storyBeat: The new restaurant across the street acts like it owns the block., lemmaTarget: 40 }
+      - { id: es-s4u05, title: El cual, cuyo…, titleEn: Advanced relatives, icon: '🧵', row: 3, grammar: ['es:g:relatives-advanced'], domains: [history, media], functions: [describe, discourse], characters: [ernesto, lucia], storyBeat: Don Ernesto's written history of the fonda., lemmaTarget: 40 }
+      - { id: es-s4u06, title: Busco a alguien que…, titleEn: Subjunctive in relative clauses, icon: '🔎', row: 4, grammar: ['es:g:subjunctive-relative', 'es:g:indefinite-quiera'], domains: [work], functions: [request, describe], characters: [valeria, alvaro], storyBeat: Hiring for Madrid — someone who can make tortillas by hand., lemmaTarget: 40 }
+      - { id: es-s4u07, title: Llevo años…, titleEn: Advanced periphrases, icon: '⛓️', row: 4, grammar: ['es:g:periphrases-advanced'], domains: [work, routines], functions: [describe, narrate], characters: [chela, lucia], storyBeat: Forty years at the same stove., lemmaTarget: 42 }
+      - { id: es-s4u08, title: Volverse, hacerse…, titleEn: Verbs of change, icon: '🦋', row: 5, grammar: ['es:g:verbs-of-change'], domains: [society, city, emotions], functions: [describe], characters: [ernesto, mateo], storyBeat: How the neighborhood — and Mateo — changed., lemmaTarget: 40 }
+      - { id: es-s4u09, title: A pesar de todo, titleEn: Argument and concession, icon: '⚔️', row: 5, grammar: ['es:g:concession', 'es:g:cause-consequence'], domains: [society, media], functions: [persuade, opinion, discourse], characters: [lucia, valeria, ernesto], storyBeat: The public debate on tradition vs change., lemmaTarget: 44 }
+      - { id: es-s4u10, title: Estimados señores, titleEn: Formal register, icon: '✉️', row: 6, grammar: ['es:g:formal-register', 'es:g:vosotros-recognition'], domains: [city, society], functions: [correspond, complain], culture: [Spain vs Mexico formality], characters: [valeria, alvaro], storyBeat: The letter to the alcaldía; Álvaro's Madrid contest paperwork., lemmaTarget: 44 }
+      - { id: es-s4u11, title: Me pidió que…, titleEn: Advanced reported speech, icon: '📝', row: 6, grammar: ['es:g:reported-speech-advanced', 'es:g:sequence-of-tenses'], domains: [media, work], functions: [report], characters: [lucia, mateo], storyBeat: Lucía edits the interviews from Madrid., lemmaTarget: 42 }
+      - { id: es-s4u12, title: Dichos y refranes, titleEn: Idioms and sayings, icon: '🦜', row: 7, grammar: [], domains: [emotions, celebrations], functions: [describe, opinion], culture: [refranes mexicanos, Spain vs Mexico idioms], characters: [chela, alvaro], storyBeat: Chela's goodbye speech — entirely in refranes., lemmaTarget: 40 }
+
+  - id: bonus
+    title: Extras
+    titleEn: Bonus skills
+    cefr: A2–B2
+    canDo: [Explore slang, regional varieties and culture]
+    skills:
+      - { id: es-b01, title: Jerga chilanga, titleEn: Mexico City slang, icon: '🛹', row: 1, grammar: [], domains: [leisure], functions: [greet, feelings], characters: [mateo], storyBeat: Mateo's slang dictionary., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: es-b02, title: España para viajeros, titleEn: Spain for travellers, icon: '🇪🇸', row: 1, grammar: ['es:g:vosotros-recognition'], domains: [travel, food], functions: [request], characters: [alvaro], storyBeat: Álvaro prepares you for Madrid., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: es-b03, title: Che, ¿vos qué querés?, titleEn: Voseo and Río de la Plata, icon: '🧉', row: 1, grammar: [], domains: [identity], functions: [greet], characters: [camila], storyBeat: Camila's messages from Buenos Aires., lemmaTarget: 25, bonus: true, price: 30 }
+      - { id: es-b04, title: Día de Muertos, titleEn: Day of the Dead and fiestas, icon: '💀', row: 2, grammar: [], domains: [celebrations], functions: [describe], characters: [chela, sofi], storyBeat: Building the ofrenda for Tomasa., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: es-b05, title: Fútbol, titleEn: Football, icon: '⚽', row: 2, grammar: [], domains: [leisure], functions: [opinion], characters: [mateo, alvaro], storyBeat: América vs Pumas, with Álvaro supporting the wrong team., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: es-b06, title: Refranes de Chela, titleEn: Chela's proverbs, icon: '🪶', row: 2, grammar: [], domains: [emotions], functions: [advise], characters: [chela], storyBeat: A refrán for every occasion., lemmaTarget: 25, bonus: true, price: 30 }
+      - { id: es-b07, title: Ligar, titleEn: Small talk and flirting, icon: '💌', row: 3, grammar: [], domains: [leisure, emotions], functions: [greet, request], characters: [mateo, lucia], storyBeat: Mateo asks Lucía for advice (mistake)., lemmaTarget: 30, bonus: true, price: 30 }
+      - { id: es-b08, title: Falsos amigos, titleEn: False friends, icon: '🪤', row: 3, grammar: [], domains: [identity], functions: [inform], characters: [alvaro, valeria], storyBeat: 'Embarazada, constipado, éxito — traps.', lemmaTarget: 30, bonus: true, price: 30 }

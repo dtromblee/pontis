@@ -1,0 +1,157 @@
+lang: fr
+setting:
+  name: Le Chat qui Lit
+  place: La Croix-Rousse, Lyon
+  premise: >
+    You've signed up to volunteer at Le Chat qui Lit, a bookshop-café on the
+    slopes of the Croix-Rousse. Hélène runs the shop; her nephew Théo runs a
+    community radio show, Les Pentes, from the back room — and you've just
+    become his newest (unpaid) assistant.
+arc:
+  s1: >
+    Settling in. Opening the shop, lunch at Julien's bouchon next door, the
+    market on the boulevard, recording your first radio segment. Everyday
+    present, near future, and "qu'est-ce que tu as fait ce week-end ?".
+  s2: >
+    In the cellar, Margaux finds an old silk-pattern book with a hand-drawn map
+    of the traboules. Hélène tells stories of her canut ancestors and of Lyon
+    in the 1960s. The mystery begins. Imparfait vs passé composé, y/en, plans.
+  s3: >
+    The building is put up for sale. Petition, meetings with Monsieur Lacombe,
+    a radio debate on housing, video calls with Chloé in Montréal. Subjonctif
+    of necessity, emotion and doubt; passive; formal emails.
+  s4: >
+    The archives reveal who drew the map and why. A live radio debate, a letter
+    to the mairie, and a finale during the Fête des Lumières. Hypotheticals,
+    conditionnel passé, reported speech, nuance and register.
+characters:
+  - id: helene
+    name: Hélène Garnier
+    shortName: Hélène
+    age: 62
+    origin: Lyon (Croix-Rousse), descended from canuts (silk workers)
+    bio: >
+      Retired French teacher who opened the bookshop-café at 55. Kind,
+      exacting, allergic to sloppy grammar, and the best storyteller on the hill.
+      Reads Balzac and detective novels with equal pleasure.
+    register: Careful standard French; vous with customers; passé simple when she reads aloud.
+    teaches: [vous, imparfait and passé composé, passé simple recognition, literature]
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#e9c4a6', hair: '#cfcac3', shirt: '#7f1d1d', accent: '#f87171' }
+    look: { hair: short, glasses: true }
+  - id: theo
+    name: Théo Garnier
+    shortName: Théo
+    age: 24
+    origin: Villeurbanne
+    bio: >
+      Hélène's nephew, a sound engineer who runs the radio show Les Pentes out
+      of the back room. Endlessly enthusiastic, chronically late, always has
+      headphones around his neck.
+    register: Casual spoken French — drops ne, "on" for nous, light verlan (relou, chelou, ouf).
+    teaches: [spoken register, on, negation without ne, interviews]
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#f0c8a8', hair: '#3f2a1d', shirt: '#1d4ed8', accent: '#93c5fd' }
+    look: { hair: wavy, extra: headphones }
+  - id: awa
+    name: Awa Diop
+    shortName: Awa
+    age: 29
+    origin: Dakar, Senegal
+    bio: >
+      PhD student in urban ecology at the Université de Lyon and Théo's co-host.
+      Precise, funny, and impossible to out-argue. Brings data to every debate
+      and thiéboudienne to every party.
+    register: Precise, articulate standard French; argumentation; occasional Senegalese French expressions.
+    teaches: [argumentation, connectors, environment and society vocabulary, African French]
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#6b4226', hair: '#140d09', shirt: '#047857', accent: '#34d399' }
+    look: { hair: afro }
+  - id: julien
+    name: Julien Marchetti
+    shortName: Julien
+    age: 38
+    origin: Marseille
+    bio: >
+      Chef at the bouchon next door. Loud, generous, and convinced Marseille is
+      superior to Lyon in every respect except quenelles. Feeds the bookshop
+      staff whatever didn't sell at lunch.
+    register: Warm southern French; cooking imperatives; Marseille expressions (peuchère, fada).
+    teaches: [imperative, food and cooking, regional expressions]
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#d9a77f', hair: '#1f1a17', shirt: '#f8fafc', accent: '#ef4444' }
+    look: { hair: buzz, beard: true }
+  - id: chloe
+    name: Chloé Tremblay
+    shortName: Chloé
+    age: 31
+    origin: Montréal, Québec
+    bio: >
+      Game designer from Montréal on a six-month exchange at a Lyon studio.
+      Rents the room above the shop. Says "c'est le fun" unironically and is
+      baffled that nobody in Lyon knows what a dépanneur is.
+    register: Québec French — "-tu" questions, char, magasiner, fin de semaine, souper.
+    teaches: [Québec French recognition, regional vocabulary]
+    voiceLocale: fr-CA
+    voice: null
+    palette: { skin: '#f3d2b8', hair: '#b45309', shirt: '#6d28d9', accent: '#c4b5fd' }
+    look: { hair: long }
+  - id: margaux
+    name: Margaux Garnier
+    shortName: Margaux
+    age: 10
+    origin: Lyon
+    bio: >
+      Hélène's granddaughter. Comes to the shop after school, does her homework
+      at the counter, and is the one who finds the map. Wants to be a detective.
+    register: Simple questions, school vocabulary.
+    teaches: [questions, everyday A2 language, school]
+    voiceLocale: fr-FR
+    voice: null
+    voicePitch: 4
+    palette: { skin: '#efc9ab', hair: '#7c4a2a', shirt: '#ea580c', accent: '#fdba74' }
+    look: { hair: ponytail }
+  - id: lacombe
+    name: Bertrand Lacombe
+    shortName: M. Lacombe
+    age: 58
+    origin: Lyon
+    bio: >
+      The building's syndic (property manager) and a mid-level official at the
+      mairie du 4e. Not a villain — just a man who believes every problem has a
+      form. Writes emails that begin "Madame, Monsieur".
+    register: Administrative, formal; polite conditional; passive voice.
+    teaches: [formal register, administrative vocabulary, formal emails]
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#e6bf9e', hair: '#6b6b6b', shirt: '#334155', accent: '#94a3b8' }
+    look: { hair: short, glasses: true }
+  - id: bastien
+    name: Bastien Willems
+    shortName: Bastien
+    age: 33
+    origin: Brussels, Belgium
+    bio: >
+      Hélène's former student, now a bookseller in Brussels. Writes long, funny
+      emails and refuses to send voice messages, so he only ever appears in text.
+    register: Belgian French in writing — septante, nonante, s'il vous plaît for "here you are".
+    teaches: [Belgian French recognition]
+    voiceLocale: null
+    textOnly: true
+    palette: { skin: '#f1cfb5', hair: '#c2a878', shirt: '#b91c1c', accent: '#fde047' }
+    look: { hair: short, glasses: true }
+  - id: narrator
+    name: Narrateur
+    shortName: Narrateur
+    origin: ''
+    bio: Neutral narrator voice for stories and generic sentences.
+    register: Neutral standard French.
+    teaches: []
+    voiceLocale: fr-FR
+    voice: null
+    palette: { skin: '#cccccc', hair: '#888888', shirt: '#444444', accent: '#999999' }
+    look: { hair: short }
