@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import type { Cast, CompiledToken, Lang } from '../../content/schema';
 import type { CheckResult, HintMode } from '../../engine/exercises';
 import { Portrait, type Expression } from '../components/Portrait';
 import { Tokens } from '../components/Tokens';
 import { AccentBar } from '../components/AccentBar';
 import { speak, type Speakable } from '../audio/voice';
+import { smartType, type AccentIndex } from '../../engine/typing';
 
 export interface ExEnv {
   lang: Lang;
@@ -16,6 +17,8 @@ export interface ExEnv {
   onHint: () => void;
   submit: () => void;
   autoplay: boolean;
+  /** smart typing: off, or on with the accent index (none when strict accents are on) */
+  smart: { on: boolean; accents?: AccentIndex };
 }
 
 const isTyping = (t: EventTarget | null) => t instanceof HTMLElement && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
@@ -188,6 +191,21 @@ export function TextBox({ value, onChange, env, lang, ta, placeholder, rows }: {
   const own = useRef<HTMLTextAreaElement>(null);
   const ref = ta ?? own;
   useEffect(() => { if (!env.locked) ref.current?.focus(); }, [env.locked, ref]);
+  // smart typing: the last automatic fix, so Backspace right after it puts back what was typed
+  const lastFix = useRef<{ after: string; caret: number; before: string; beforeCaret: number } | null>(null);
+  const pendingCaret = useRef<number | null>(null);
+  const [note, setNote] = useState<{ from: string; to: string } | null>(null);
+  useLayoutEffect(() => {
+    if (pendingCaret.current != null && ref.current) { ref.current.setSelectionRange(pendingCaret.current, pendingCaret.current); pendingCaret.current = null; }
+  });
+  const handle = (next: string, caret: number) => {
+    const r = env.smart.on ? smartType(value, next, caret, (lang === 'en' ? 'en' : env.lang), lang === 'en' ? undefined : env.smart.accents) : null;
+    if (!r) { lastFix.current = null; onChange(next); return; }
+    lastFix.current = r.fix ? { after: r.text, caret: r.caret, before: r.fix.before, beforeCaret: r.fix.beforeCaret } : null;
+    if (r.fix?.from) setNote({ from: r.fix.from, to: r.fix.to });
+    pendingCaret.current = r.caret;
+    onChange(r.text);
+  };
   return (
     <div>
       <textarea
@@ -195,8 +213,19 @@ export function TextBox({ value, onChange, env, lang, ta, placeholder, rows }: {
         className="textarea"
         value={value}
         readOnly={env.locked}
-        onChange={(e) => onChange(e.target.value)}
-        onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); env.submit(); } }}
+        onChange={(e) => handle(e.target.value, e.target.selectionStart ?? e.target.value.length)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); env.submit(); return; }
+          const f = lastFix.current;
+          if (e.key === 'Backspace' && f && value === f.after && e.currentTarget.selectionStart === f.caret && e.currentTarget.selectionEnd === f.caret) {
+            // undo the automatic fix, keeping the character that triggered it
+            e.preventDefault();
+            lastFix.current = null;
+            setNote(null);
+            pendingCaret.current = f.beforeCaret;
+            onChange(f.before);
+          }
+        }}
         placeholder={placeholder}
         lang={lang}
         rows={rows ?? 3}
@@ -207,6 +236,7 @@ export function TextBox({ value, onChange, env, lang, ta, placeholder, rows }: {
         aria-label="Your answer"
       />
       {lang !== 'en' && !env.locked && <AccentBar lang={env.lang} target={() => ref.current} />}
+      {note && !env.locked && <div className="smart-fix" aria-live="polite">Auto-fixed <b lang={lang}>{note.from}</b> → <b lang={lang}>{note.to}</b> · Backspace to undo</div>}
     </div>
   );
 }

@@ -212,3 +212,72 @@ export function sentenceTiles(s: string, lang: GradeLang): string[] {
 export function sameAnswer(a: string, b: string, lang: GradeLang): boolean {
   return tokenize(a, lang).join(' ') === tokenize(b, lang).join(' ');
 }
+
+/* ------------------------------------------------------------- almost there */
+
+export type NearMissKind = 'order' | 'one-word' | 'ending' | 'missing' | 'extra' | 'two';
+
+export interface NearMiss {
+  kind: NearMissKind;
+  /** the learner's answer split into pieces, with the ones to look at again flagged; gap = a word is missing here */
+  pieces: { text: string; flag: boolean; gap?: boolean }[];
+}
+
+/** The learner's own answer, word by word, with the words that differ from the closest accepted answer flagged. */
+export function answerPieces(marks: TokenMark[]): NearMiss['pieces'] {
+  const out: NearMiss['pieces'] = [];
+  for (const m of marks) {
+    if (m.mark === 'missing') { if (!out.at(-1)?.gap) out.push({ text: '', flag: true, gap: true }); continue; }
+    const text = m.mark === 'extra' ? m.t : m.got ?? m.t;
+    const prev = out.at(-1);
+    // glue French elisions back together for display: j' + ai → j'ai
+    if (prev && !prev.gap && prev.text.endsWith("'")) { prev.text += text; prev.flag ||= m.mark === 'wrong' || m.mark === 'extra'; continue; }
+    out.push({ text, flag: m.mark === 'wrong' || m.mark === 'extra' });
+  }
+  return out;
+}
+
+const TEXT_KINDS = new Set(['type', 'dictation', 'transform', 'cloze-type', 'bank', 'listen-tap']);
+
+/** Common start of two words, for "right word, wrong ending" (como/comí, parle/parlez). */
+function sharedStem(a: string, b: string): number {
+  let i = 0;
+  while (i < a.length && i < b.length && a[i] === b[i]) i++;
+  return i;
+}
+
+/**
+ * A wrong typed answer that is close enough to deserve one more try before it counts: the right words in the
+ * wrong order, or one or two words off. Returns what to tell the learner without giving the answer away.
+ */
+export function nearMiss(ex: Exercise, result: CheckResult): NearMiss | null {
+  if (result.correct || !TEXT_KINDS.has(ex.kind) || !result.marks?.length) return null;
+  const marks = result.marks;
+  const isHard = (m: TokenMark | undefined) => !!m && (m.mark === 'wrong' || m.mark === 'missing' || m.mark === 'extra');
+  // an elided French word (m'endors, l'école) is two tokens but one word to the learner
+  const hard = marks.filter((m, i) => isHard(m) && !(m.t.endsWith("'") && isHard(marks[i + 1]) && marks[i + 1]!.mark === m.mark));
+  const expected = marks.filter((m) => m.mark !== 'extra').map((m) => m.t);
+  const given = marks.filter((m) => m.mark !== 'missing').map((m) => (m.mark === 'extra' ? m.t : m.got ?? m.t));
+  if (!given.length || !hard.length) return null;
+  const pieces = answerPieces(marks);
+  const norm = (a: string[]) => a.map((t) => t.toLowerCase()).sort().join(' ');
+  if (expected.length > 1 && norm(expected) === norm(given)) {
+    return { kind: 'order', pieces: given.map((t) => ({ text: t, flag: false })) };
+  }
+  const n = expected.length;
+  const subs = hard.filter((m) => m.mark === 'wrong');
+  if (hard.length === 1) {
+    const m = hard[0]!;
+    if (m.mark === 'wrong') {
+      const stem = sharedStem(m.t.toLowerCase(), (m.got ?? '').toLowerCase());
+      const ending = stem >= 3 && stem >= Math.min(m.t.length, (m.got ?? '').length) - 3;
+      // a one-word answer gets a second try only when the stem was right
+      if (!ending && n === 1) return null;
+      return { kind: ending ? 'ending' : 'one-word', pieces };
+    }
+    if (n >= 3) return { kind: m.mark === 'missing' ? 'missing' : 'extra', pieces };
+    return null;
+  }
+  if (hard.length === 2 && n >= 6 && subs.length >= 1) return { kind: 'two', pieces };
+  return null;
+}

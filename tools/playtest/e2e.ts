@@ -23,7 +23,20 @@ function loadPlaywright(): typeof import('playwright') {
 }
 
 interface Ex { kind: string; id: string; pairs?: { t: string; en: string }[] }
-interface Hook { ex: Ex; answer: { kind: string; index?: number; indices?: number[]; text?: string }; checked: { correct: boolean; best?: string } | null; status?: string }
+interface Hook { ex: Ex; answer: { kind: string; index?: number; indices?: number[]; text?: string }; checked: { correct: boolean; verdict?: string; best?: string } | null; status?: string; almost?: string | null }
+type Mode = 'right' | 'wrong' | 'almost' | 'smart';
+const hook = (page: Page) => page.evaluate(() => (window as unknown as { __pontisLesson?: Hook }).__pontisLesson ?? null) as Promise<Hook | null>;
+async function enter(page: Page, why: string) {
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(150);
+  if (process.env.E2E_DEBUG) {
+    const h = await hook(page);
+    const where = await page.evaluate(() => location.hash);
+    const complete = await page.locator('.complete h1').count();
+    console.log(`      ⏎ ${why} → ${where} ${complete ? 'COMPLETE' : ''} ${h ? `checked=${h.checked ? (h.checked.correct ? 'ok' : 'bad') : '-'} almost=${h.almost ?? '-'}` : 'no-hook'}`);
+  }
+}
+const stats = { almost: 0, smart: 0, smartFixed: 0, smartAccepted: 0 };
 
 const failures: string[] = [];
 const fail = (m: string) => { failures.push(m); console.log(`  ✗ ${m}`); };
@@ -49,7 +62,9 @@ async function onboard(page: Page, base: string, lang: 'es' | 'fr') {
 }
 
 /** Answers the current exercise through the UI (keyboard where the app supports it). Returns false when the lesson is over. */
-async function answerOne(page: Page, shots: Set<string>, tag: string, wrong = false): Promise<boolean> {
+async function answerOne(page: Page, shots: Set<string>, tag: string, mode: Mode | boolean = 'right'): Promise<boolean> {
+  if (typeof mode === 'boolean') mode = mode ? 'wrong' : 'right';
+  const wrong = mode === 'wrong';
   if (await page.locator('.complete h1').count()) return false;
   const st = await page.evaluate(() => (window as unknown as { __pontisLesson?: Hook }).__pontisLesson ?? null) as Hook | null;
   if (!st) { await page.waitForTimeout(150); return true; }
@@ -61,7 +76,8 @@ async function answerOne(page: Page, shots: Set<string>, tag: string, wrong = fa
     await page.screenshot({ path: path.join(OUT, `${key}.png`) });
   };
   await shoot('a');
-  if (ex.kind === 'intro') { await page.keyboard.press('Enter'); await page.waitForTimeout(120); return true; }
+  if (process.env.E2E_DEBUG) console.log(`    · ${tag} ${mode} ${ex.kind} ${ex.id} ${JSON.stringify(answer).slice(0, 80)}`);
+  if (ex.kind === 'intro') { await enter(page, 'enter'); await page.waitForTimeout(120); return true; }
   if (ex.kind === 'match') {
     for (const p of ex.pairs ?? []) {
       await page.locator('.match .col').nth(0).getByRole('button', { name: p.t, exact: false }).first().click();
@@ -70,23 +86,77 @@ async function answerOne(page: Page, shots: Set<string>, tag: string, wrong = fa
     await page.waitForTimeout(700);
     return true;
   }
+  const typed = answer.kind === 'text' && ['type', 'dictation', 'transform'].includes(ex.kind) && (await page.locator('textarea').count()) > 0;
+  if (mode === 'almost' && typed) {
+    // leave out a middle word: the app should offer one more try, then accept the fix
+    const words = (answer.text ?? '').split(/\s+/);
+    if (words.length >= 4) {
+      const broken = [...words.slice(0, 2), ...words.slice(3)].join(' ');
+      await page.locator('textarea').fill(broken);
+      await enter(page, 'enter');
+      const h = await hook(page);
+      if (!h?.almost) {
+        // a shorter answer can be a valid alternative ("the alarm goes off"); anything else should have had a second try
+        if (!h?.checked?.correct) fail(`${tag}: no "almost there" for "${broken}" (${ex.id}, verdict ${h?.checked?.verdict})`);
+        if (h?.checked) { await enter(page, 'enter'); await page.waitForTimeout(150); }
+        return true;
+      } else {
+        stats.almost++;
+        await shoot('almost');
+        if (await page.locator('.lesson-foot.almost .pieces .gap').count() === 0) fail(`${tag}: almost panel shows no gap for a missing word`);
+        await page.locator('textarea').fill(answer.text ?? '');
+        await enter(page, 'enter');
+        const h2 = await hook(page);
+        if (!h2?.checked?.correct) fail(`${tag}: fixed answer after "almost" not accepted (${ex.id})`);
+        await shoot('almost-fixed');
+        await enter(page, 'enter');
+        return true;
+      }
+    }
+  }
+  if (mode === 'smart' && typed && /[áéíóúñüàâçèêëîïôûœ]/i.test(answer.text ?? '')) {
+    // type without accents or ¿¡, one key at a time: smart typing should repair enough to be accepted
+    const plain = (answer.text ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[¿¡]/g, '');
+    await page.locator('textarea').fill('');
+    await page.locator('textarea').pressSequentially(plain, { delay: 5 });
+    const value = await page.locator('textarea').inputValue();
+    stats.smart++;
+    if (value !== plain) stats.smartFixed++;
+    await shoot('smart');
+    await enter(page, 'enter');
+    let h = await hook(page);
+    if (h?.almost) { await enter(page, 'enter'); await page.waitForTimeout(150); h = await hook(page); }
+    // ambiguous words (estas/estás) are left for the learner on purpose, so a rejection here is not a bug
+    if (h?.checked?.correct) stats.smartAccepted++;
+    else console.log(`    (smart typing left "${value}" for "${answer.text}": ambiguous accents are the learner's call)`);
+    await enter(page, 'enter');
+    return true;
+  }
   if (wrong) {
     if (answer.kind === 'choice') await page.keyboard.press(String(((answer.index ?? 0) + 1) % 3 + 1));
-    else if (answer.kind === 'multi') await page.keyboard.press('1');
+    else if (answer.kind === 'multi') {
+      // pick a set that differs from the right one
+      const right = answer.indices ?? [];
+      if (right.length === 1 && right[0] === 0) { await page.keyboard.press('1'); await page.keyboard.press('2'); }
+      else await page.keyboard.press('1');
+    }
     else await fillText(page, ex.kind, 'xyz qqq');
   } else if (answer.kind === 'choice') await page.keyboard.press(String((answer.index ?? 0) + 1));
   else if (answer.kind === 'multi') for (const i of answer.indices ?? []) await page.keyboard.press(String(i + 1));
   else if (answer.kind === 'text') await fillText(page, ex.kind, answer.text ?? '');
   await page.waitForTimeout(80);
   await shoot('b');
-  await page.keyboard.press('Enter'); // check
-  await page.waitForTimeout(150);
-  const after = await page.evaluate(() => (window as unknown as { __pontisLesson?: Hook }).__pontisLesson ?? null) as Hook | null;
+  await enter(page, 'check');
+  let after = await hook(page);
+  if (after?.almost) {
+    if (!wrong) fail(`${tag}: canonical answer got "almost there" (${ex.id})`);
+    await enter(page, 'check again as is');
+    after = await hook(page);
+  }
   if (!wrong && after?.checked && !after.checked.correct) fail(`${tag}: correct answer marked wrong (${ex.id}: ${JSON.stringify(answer)} → ${after.checked.best})`);
   if (wrong && after?.checked?.correct) fail(`${tag}: wrong answer accepted (${ex.id})`);
   await shoot(wrong ? 'wrong' : 'c');
-  await page.keyboard.press('Enter'); // continue
-  await page.waitForTimeout(150);
+  await enter(page, 'continue');
   return true;
 }
 
@@ -111,11 +181,12 @@ async function fillText(page: Page, kind: string, text: string) {
   else await page.locator('textarea').fill(text);
 }
 
-async function playLesson(page: Page, tag: string, shots: Set<string>, opts: { wrongEvery?: number } = {}) {
+async function playLesson(page: Page, tag: string, shots: Set<string>, opts: { wrongEvery?: number; probe?: boolean } = {}) {
   let n = 0;
   for (let guard = 0; guard < 120; guard++) {
-    const wrong = !!opts.wrongEvery && n > 0 && n % opts.wrongEvery === 0;
-    if (!(await answerOne(page, shots, tag, wrong))) break;
+    const k = opts.wrongEvery ? n % opts.wrongEvery : -1;
+    const mode: Mode = n > 0 && k === 0 ? 'wrong' : opts.probe && k === 1 ? 'almost' : opts.probe && k === 2 ? 'smart' : 'right';
+    if (!(await answerOne(page, shots, tag, mode))) break;
     n++;
   }
   try {
@@ -180,7 +251,7 @@ async function run(base: string) {
     await page.screenshot({ path: path.join(OUT, `${lang}-tree-advanced.png`), fullPage: true });
     await page.locator('.node').first().click();
     await page.getByRole('button', { name: /Practice/ }).first().click();
-    const n = await playLesson(page, `${lang}-practice`, shots, { wrongEvery: 5 });
+    const n = await playLesson(page, `${lang}-practice`, shots, { wrongEvery: 3, probe: true });
     ok(`${lang}: practice lesson, ${n} exercises`);
     await page.keyboard.press('Enter');
     // tips
@@ -231,6 +302,9 @@ async function run(base: string) {
   }
 
   await browser.close();
+  console.log(`  almost-there retries: ${stats.almost} · smart-typed answers: ${stats.smart} (${stats.smartFixed} repaired, ${stats.smartAccepted} accepted)`);
+  if (!stats.almost) fail('no "almost there" case came up in the practice lessons');
+  if (!stats.smartFixed) fail('smart typing never repaired an unaccented answer');
 }
 
 async function playStory(page: Page, lang: string) {

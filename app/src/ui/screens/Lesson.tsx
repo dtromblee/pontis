@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { CompiledSkill } from '../../content/schema';
 import { generateLesson, type LessonKind, type LessonRequest } from '../../engine/lesson';
 import { answer as answerSession, current, progress, startSession, type Session } from '../../engine/session';
-import { answerLang, canonicalResponse, isListening, sameAnswer, type CheckResult, type Exercise, type Response } from '../../engine/exercises';
+import { answerLang, answerPieces, canonicalResponse, checkAnswer, isListening, nearMiss, sameAnswer, type CheckResult, type Exercise, type NearMiss, type NearMissKind, type Response } from '../../engine/exercises';
 import { compileAnswers } from '../../engine/grader';
 import { completeLesson, type CompleteOutput } from '../../engine/complete';
 import { nextLesson, practiceLesson, testOutLesson, type LessonPlan } from '../../engine/plan';
@@ -47,6 +47,9 @@ export function LessonScreen({ route }: { route: Route }) {
   const shownAt = useRef(now());
   const [confirmQuit, setConfirmQuit] = useState(false);
   const [reported, setReported] = useState(false);
+  // "almost there": one more try on a close typed answer before it counts
+  const [almost, setAlmost] = useState<NearMiss | null>(null);
+  const almostUsed = useRef(false);
 
   /* build the lesson once */
   useEffect(() => {
@@ -105,7 +108,14 @@ export function LessonScreen({ route }: { route: Route }) {
     const resp = respRef.current;
     if (!session || !ex || checked || !resp || !ctx) return;
     const ms = now() - shownAt.current;
-    const { session: next, result } = answerSession(session, resp, { lang, realWords: ctx.realWords, strictAccents: profile.settings.strictAccents }, { hinted: hinted.current, ms });
+    const cctx = { lang, realWords: ctx.realWords, strictAccents: profile.settings.strictAccents };
+    if (resp.kind === 'text' && !almostUsed.current && resp.text.trim()) {
+      const nm = nearMiss(ex, checkAnswer(ex, resp, cctx));
+      if (nm) { almostUsed.current = true; setAlmost(nm); sfx.typo(); buzz(12); return; }
+    }
+    // a fix after "almost there" still counts, but rates as a hard recall
+    const { session: next, result } = answerSession(session, resp, cctx, { hinted: hinted.current || almostUsed.current, ms });
+    setAlmost(null);
     if (ex.kind === 'intro') { advance(next); return; }
     if (ex.kind === 'match') { advance(next); return; }
     const given = resp.kind === 'text' ? resp.text : undefined;
@@ -127,6 +137,8 @@ export function LessonScreen({ route }: { route: Route }) {
     setChecked(null);
     setResp(null);
     setReported(false);
+    setAlmost(null);
+    almostUsed.current = false;
     hinted.current = false;
     shownAt.current = now();
     setSession(next);
@@ -179,14 +191,15 @@ export function LessonScreen({ route }: { route: Route }) {
   // playtest/dev builds: expose the current exercise and an accepted answer to automation
   useEffect(() => {
     if (!import.meta.env.DEV && !import.meta.env.VITE_PLAYTEST) return;
-    (window as unknown as Record<string, unknown>).__pontisLesson = shown ? { ex: shown, answer: canonicalResponse(shown), checked: checked ? { correct: checked.result.correct, verdict: checked.result.verdict, best: checked.result.best } : null, status: session?.status } : null;
-  }, [shown, checked, session]);
+    (window as unknown as Record<string, unknown>).__pontisLesson = shown ? { ex: shown, answer: canonicalResponse(shown), checked: checked ? { correct: checked.result.correct, verdict: checked.result.verdict, best: checked.result.best } : null, status: session?.status, almost: almost?.kind ?? null } : null;
+  }, [shown, checked, session, almost]);
 
   const env: ExEnv | null = useMemo(() => ctx && shown ? ({
     lang, cast: ctx.course.cast, locked: !!checked, result: checked?.result ?? null,
     hintMode: shown.hints, fresh, onHint: () => { hinted.current = true; }, submit,
-    autoplay: profile.settings.listenOffUntil <= now() || !isListening(shown)
-  }) : null, [ctx, shown, checked, lang, fresh, submit, profile.settings.listenOffUntil]);
+    autoplay: profile.settings.listenOffUntil <= now() || !isListening(shown),
+    smart: { on: profile.settings.smartTyping !== false, accents: profile.settings.strictAccents ? undefined : ctx.accents }
+  }) : null, [ctx, shown, checked, lang, fresh, submit, profile.settings.listenOffUntil, profile.settings.smartTyping, profile.settings.strictAccents]);
 
   if (err) {
     return (
@@ -201,7 +214,7 @@ export function LessonScreen({ route }: { route: Route }) {
   if (!session || !shown || !env) return <div className="complete muted" aria-busy>Building your lesson…</div>;
 
   const pct = progress(checked?.next ?? session) * 100;
-  const footClass = checked ? (checked.result.correct ? 'ok' : 'bad') : '';
+  const footClass = checked ? (checked.result.correct ? 'ok' : 'bad') : almost ? 'almost' : '';
   const listening = isListening(shown);
 
   return (
@@ -224,6 +237,16 @@ export function LessonScreen({ route }: { route: Route }) {
                 showToast('Thanks — saved. Reports are listed in Settings and included in exports.');
               }} />
               <button className={`btn ${checked.result.correct ? 'ok' : 'bad'}`} onClick={onContinue} autoFocus>Continue</button>
+            </>
+          ) : almost ? (
+            <>
+              <div className="feedback" role="status" aria-live="polite">
+                <div className="head"><span aria-hidden>↻</span>{ALMOST_HEAD[lang]}</div>
+                <div className="sol">{ALMOST_MSG[almost.kind]}</div>
+                {almost.kind !== 'order' && <div className="sol small"><span className="muted">Your answer: </span><Pieces pieces={almost.pieces} lang={lang} /></div>}
+              </div>
+              <button className="btn" onClick={() => { almostUsed.current = true; check(); }}>Show answer</button>
+              <button className="btn primary" disabled={!resp} onClick={check}>Check again</button>
             </>
           ) : (
             <>
@@ -253,6 +276,27 @@ export function LessonScreen({ route }: { route: Route }) {
         </div>
       )}
     </div>
+  );
+}
+
+const ALMOST_HEAD = { es: '¡Casi!', fr: 'Presque !' };
+const ALMOST_MSG: Record<NearMissKind, string> = {
+  order: 'All the right words. The order needs a tweak.',
+  'one-word': 'So close! One word isn’t right. Fix it and check again.',
+  ending: 'Right word, wrong ending. Look at the highlighted word.',
+  missing: 'Almost! A word is missing where the gap is.',
+  extra: 'Almost! There’s one word too many.',
+  two: 'Nearly there: two words need another look.'
+};
+
+/** The learner's own answer with the words to look at again highlighted (and gaps where a word is missing). */
+function Pieces({ pieces, lang }: { pieces: NearMiss['pieces']; lang: string }) {
+  return (
+    <span lang={lang} className="pieces">
+      {pieces.map((p, i) => p.gap
+        ? <span key={i} className="gap" aria-label="missing word">▁▁</span>
+        : <span key={i} className={p.flag ? 'flag' : undefined}>{p.text}</span>)}
+    </span>
   );
 }
 
@@ -295,8 +339,14 @@ function Feedback({ checked, lang, reported, onReport }: { checked: { result: Ch
     }
   } else {
     head = skipped ? 'Here’s the answer' : pick(SOFT[lang]);
-    label = 'Correct solution:';
+    label = textual && !skipped && result.marks?.length ? 'Closest correct answer:' : 'Correct solution:';
   }
+  // show the learner's answer with the differences only when it was at least half right; for a miss it is noise
+  const marks = result.marks ?? [];
+  const expectedN = marks.filter((m) => m.mark !== 'extra').length;
+  const matched = marks.filter((m) => m.mark === 'ok' || m.mark === 'accent' || m.mark === 'typo').length;
+  const showMine = textual && !skipped && !result.correct && expectedN > 0 && matched / expectedN >= 0.5;
+  if (label === 'Closest correct answer:' && !showMine) label = 'Correct solution:';
   return (
     <div className="feedback" role="status" aria-live="polite">
       <div className="head"><span aria-hidden>{result.correct ? '✓' : '✗'}</span>{head}</div>
@@ -306,6 +356,7 @@ function Feedback({ checked, lang, reported, onReport }: { checked: { result: Ch
           {label === 'Another correct solution:' ? <span lang={lang}>{shownSolution}</span> : <Marked best={shownSolution} result={result} lang={lang} />}
         </div>
       )}
+      {showMine && <div className="sol small"><span className="muted">You wrote: </span><Pieces pieces={answerPieces(result.marks!)} lang={lang} /></div>}
       {why && <div className="why">💡 {why}</div>}
       <div className="tools">
         {textual && !result.correct && !skipped && !reported && <button className="linkish" onClick={onReport}>Report: my answer should be accepted</button>}

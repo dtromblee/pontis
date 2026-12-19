@@ -62,6 +62,8 @@ export interface Settings {
   speakOffUntil: number;
   reminderTime: string | null;
   theme: 'light' | 'dark' | 'system';
+  /** language-aware fixes while typing: accents, ¿ ¡, French spacing and « » */
+  smartTyping: boolean;
 }
 
 export interface Profile {
@@ -85,7 +87,7 @@ export interface Profile {
 export function defaultSettings(): Settings {
   return {
     sound: true, strictAccents: false, hardcore: false, speechRecognition: false, reducedMotion: false,
-    listenOffUntil: 0, speakOffUntil: 0, reminderTime: null, theme: 'system'
+    listenOffUntil: 0, speakOffUntil: 0, reminderTime: null, theme: 'system', smartTyping: true
   };
 }
 

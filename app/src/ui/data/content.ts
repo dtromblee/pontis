@@ -1,3 +1,4 @@
+import { buildAccentIndex, type AccentIndex } from '../../engine/typing';
 /** Loads the compiled course JSON from /content (built by tools/content/build.ts). */
 import type { CompiledCourse, CompiledLexicon, CompiledSkill, Lang } from '../../content/schema';
 import type { CompiledStory } from './storyTypes';
@@ -34,6 +35,8 @@ export interface LangContext {
   lexicon: CompiledLexicon;
   realWords: Set<string>;
   properNouns: Set<string>;
+  /** unaccented spelling → accented word, for smart typing */
+  accents: AccentIndex;
 }
 
 const ctxCache = new Map<Lang, Promise<LangContext>>();
@@ -44,7 +47,8 @@ export function loadLangContext(lang: Lang): Promise<LangContext> {
       const realWords = new Set(Object.keys(lexicon.forms));
       const properNouns = new Set<string>([...course.cast.names, ...course.cast.characters.map((c) => c.shortName)]);
       for (const n of course.cast.names) for (const part of n.split(/[\s-]+/)) properNouns.add(part);
-      return { lang, course, lexicon, realWords, properNouns };
+      const accents = buildAccentIndex(lexicon.forms, lang);
+      return { lang, course, lexicon, realWords, properNouns, accents };
     });
     p.catch(() => ctxCache.delete(lang));
     ctxCache.set(lang, p);

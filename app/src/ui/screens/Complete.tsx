@@ -18,7 +18,9 @@ export function CompleteScreen({ out, session, skillTitle, lang, onDone }: { out
   const goalFrac = Math.min(1, todayXp / profile.dailyGoal);
 
   useEffect(() => {
-    const h = (e: KeyboardEvent) => { if (e.key === 'Enter') { e.preventDefault(); onDone(); } };
+    // ignore the Enter that finished the lesson: React can mount this screen while that key event is still bubbling
+    const armedAt = performance.now();
+    const h = (e: KeyboardEvent) => { if (e.key === 'Enter' && !e.repeat && e.timeStamp > armedAt) { e.preventDefault(); onDone(); } };
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);
   }, [onDone]);

@@ -77,6 +77,7 @@ export function SettingsScreen() {
       <div className="card">
         <h2>Lessons</h2>
         {toggle('sound', 'Sound effects', 'Short chimes for right and wrong answers.')}
+        {toggle('smartTyping', 'Smart typing', 'Fix accents on words that can only be spelled one way (manana → mañana), add ¿ and ¡, and space French punctuation as you type. Backspace undoes a fix.')}
         {toggle('strictAccents', 'Strict accents', 'Count every missing or wrong accent as a mistake, not just a note.')}
         {toggle('hardcore', 'Hardcore mode', 'Three hearts per lesson, like old desktop Duolingo. Off by default; practice is never limited.')}
         <label className="setting">
