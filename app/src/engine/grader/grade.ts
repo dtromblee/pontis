@@ -46,10 +46,22 @@ export function compileAnswers(patterns: string[], lang: GradeLang, cap = 4000):
       exact.add(key);
       display.push(s);
       tokens.push(toks);
+      // spoken French drops the ne of a negation ("je sais pas"): accept it, show the written form
+      if (lang === 'fr') {
+        const casual = dropNe(toks);
+        const ck = casual?.join(' ');
+        if (casual && ck && !exact.has(ck)) { exact.add(ck); display.push(s); tokens.push(casual); }
+      }
       if (display.length >= cap) break;
     }
   }
   return { lang, display, tokens, exact };
+}
+
+const FR_NEG = new Set(['pas', 'jamais', 'rien', 'plus', 'personne', 'guère', 'aucun', 'aucune']);
+function dropNe(toks: string[]): string[] | null {
+  const i = toks.findIndex((t, k) => (t === 'ne' || t === "n'") && toks.slice(k + 1, k + 5).some((x) => FR_NEG.has(x)));
+  return i < 0 ? null : [...toks.slice(0, i), ...toks.slice(i + 1)];
 }
 
 type Op = { kind: 'eq' | 'accent' | 'typo' | 'sub' | 'ins' | 'del'; e?: string; g?: string };

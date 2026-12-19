@@ -6,3 +6,4 @@ playtests/out/
 *.log
 .DS_Store
 app/public/content/
+dist-playtest/

@@ -414,3 +414,15 @@ button { font: inherit; color: inherit; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
 [data-motion='reduced'] *, [data-motion='reduced'] *::before, [data-motion='reduced'] *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+
+.beta-badge {
+  margin-left: .4rem;
+  font: 700 .62rem/1 var(--font-ui, system-ui), sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: .22rem .4rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  color: var(--accent, #c2410c);
+  vertical-align: middle;
+}

@@ -1,15 +1,29 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2023", "DOM"],
+    "lib": [
+      "ES2023",
+      "DOM"
+    ],
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "strict": true,
     "skipLibCheck": true,
     "resolveJsonModule": true,
-    "types": ["node"],
+    "types": [
+      "node"
+    ],
     "allowImportingTsExtensions": true,
-    "noEmit": true
+    "noEmit": true,
+    "paths": {
+      "playwright": [
+        "/opt/node-tools/node_modules/playwright"
+      ]
+    }
   },
-  "include": ["./**/*.ts", "../app/src/engine/**/*.ts", "../app/src/content/**/*.ts"]
+  "include": [
+    "./**/*.ts",
+    "../app/src/engine/**/*.ts",
+    "../app/src/content/**/*.ts"
+  ]
 }

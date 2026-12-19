@@ -215,7 +215,7 @@ items:
     batch: 1
     t: La regadera no tiene agua caliente.
     en: The shower has no hot water.
-    acceptT: ["La regadera no tiene agua caliente.", "No hay agua caliente en la regadera."]
+    acceptT: ["La {regadera|ducha} no tiene agua caliente.", "No hay agua caliente en la {regadera|ducha}."]
     acceptEn: ["The shower {has no|does not have|does not have any} hot water.", "There is no hot water in the shower."]
     minLevel: 1
 
@@ -822,6 +822,7 @@ items:
     batch: 4
     t: Mi abuela duerme la siesta después de comer.
     en: My grandma takes a nap after eating.
+    acceptT: ["Mi {abuela|abuelita} {duerme|toma|hace} {la|una} siesta después de {comer|la comida}."]
     acceptEn: ["My {grandma|grandmother|granny} {takes|has} a {nap|siesta} after {eating|lunch|she eats|the meal}."]
     grammar: ["es:g:present-stem-o-ue"]
     minLevel: 1
@@ -857,8 +858,8 @@ items:
     batch: 4
     t: Me duermo rápido.
     en: I fall asleep quickly.
-    acceptT: ["(Yo) me duermo rápido.", "(Yo) me duermo rápidamente."]
-    acceptEn: ["I fall asleep {quickly|fast|right away}."]
+    acceptT: ["(Yo) {me duermo|me quedo dormido|me quedo dormida} {rápido|rápidamente|enseguida|pronto}."]
+    acceptEn: ["I {fall asleep|go to sleep|get to sleep} {quickly|fast|right away}."]
     grammar: ["es:g:reflexive-meaning"]
     lemmas: [dormirse]
 
@@ -885,7 +886,7 @@ items:
     batch: 4
     t: ¿A qué hora te acuestas?
     en: What time do you go to bed?
-    acceptT: ["¿A qué hora {te acuestas|se acuesta|se acuesta usted|se acuestan|os acostáis}?"]
+    acceptT: ["¿A qué hora {te acuestas|se acuesta|se acuesta usted|se acuestan|os acostáis}?", "¿A qué hora {vas|va|van} a la cama?"]
     acceptEn: ["{What time|At what time|When} do you go to bed?"]
     grammar: ["es:g:reflexive-verbs", "es:g:present-stem-o-ue"]
 
@@ -1188,7 +1189,7 @@ items:
     batch: 6
     t: Esperamos un rato.
     en: We wait for a while.
-    acceptT: ["(Nosotros) esperamos un rato."]
+    acceptT: ["(Nosotros) esperamos un {rato|ratito|momento}."]
     acceptEn: ["We {wait|are waiting|will wait} {for a while|for a bit|for a little while|a while|a bit}.", "Let's wait {for a while|for a bit|a while|a bit}."]
     grammar: ["es:g:time-expressions"]
     why: "Un rato is a while: an unspecified stretch of time. Very common in Mexico."

@@ -1,0 +1,40 @@
+# Answer cases from Inés's review. dir: t = typed into French, en = typed into English.
+- { id: fr-s1u01.b2-10, dir: t, answer: "On prend un café ensemble ?", accept: true }
+- { id: fr-s1u01.b2-10, dir: t, answer: "On prend un café ensemble?", accept: true }
+- { id: fr-s1u01.b2-10, dir: t, answer: "Nous prenons un café ensemble ?", accept: true }
+- { id: fr-s1u01.b2-05, dir: t, answer: "Tu prends un gâteau ou une tarte ?", accept: true }
+- { id: fr-s1u01.b2-05, dir: t, answer: "Vous prenez un gâteau ou une tarte ?", accept: true }
+- { id: fr-s1u01.b2-05, dir: t, answer: "Est-ce que tu prends un gâteau ou une tarte ?", accept: true }
+- { id: fr-s1u01.b2-05, dir: t, answer: "Prends-tu un gâteau ou une tarte ?", accept: true }
+- { id: fr-s1u01.b2-05, dir: t, answer: "Tu prends un gâteau ou un tarte ?", accept: false }
+- { id: fr-s1u01.b5-12, dir: t, answer: "Ils savent où est la librairie.", accept: true }
+- { id: fr-s1u01.b5-12, dir: t, answer: "Ils savent où se trouve la librairie.", accept: true }
+- { id: fr-s1u01.b5-12, dir: t, answer: "Elles savent où est la librairie.", accept: true }
+- { id: fr-s1u01.b5-12, dir: t, answer: "Ils connaissent où est la librairie.", accept: false }
+- { id: fr-s1u01.b5-12, dir: t, answer: "Ils savent ou est la librairie.", accept: true }  # homophone accent: nudge, not fail
+- { id: fr-s1u01.b4-02, dir: t, answer: "Je veux ouvrir à 9 h.", accept: true }
+- { id: fr-s1u01.b4-02, dir: t, answer: "Je veux ouvrir à neuf heures", accept: true }
+- { id: fr-s1u01.b4-02, dir: t, answer: "Je veux ouvrir a neuf heures.", accept: true }  # homophone accent: nudge, not fail
+- { id: fr-s1u01.b4-11, dir: t, answer: "Elles veulent parler à la radio.", accept: true }
+- { id: fr-s1u01.b5-02, dir: t, answer: "Je sais pas.", accept: true }
+- { id: fr-s1u01.b5-02, dir: t, answer: "Je ne sais pas", accept: true }
+- { id: fr-s1u01.b5-02, dir: t, answer: "Je ne connais pas.", accept: false }
+- { id: fr-s1u01.b3-12, dir: t, answer: "La serveuse du café voit tout.", accept: true }
+- { id: fr-s1u02.b6-08, dir: t, answer: "Il est huit heures moins le quart.", accept: true }
+- { id: fr-s1u02.b6-08, dir: t, answer: "Il est sept heures quarante-cinq.", accept: true }
+- { id: fr-s1u02.b6-08, dir: t, answer: "Il est 7 h 45.", accept: true }
+- { id: fr-s1u02.b2-08, dir: t, answer: "Je mets mon pull rouge.", accept: true }
+- { id: fr-s1u02.b2-08, dir: t, answer: "Je mets mon pull rouge", accept: true }
+- { id: fr-s1u02.b2-08, dir: t, answer: "Je mets mon rouge pull.", accept: false }
+- { id: fr-s1u02.b4-18, dir: t, answer: "Théo est encore en pyjama à midi !", accept: true }
+- { id: fr-s1u02.b4-18, dir: t, answer: "Théo est toujours en pyjama à midi !", accept: true }
+- { id: fr-s1u02.b6-09, dir: t, answer: "Gnafron marche lentement.", accept: true }
+- { id: fr-s1u02.b4-03, dir: t, answer: "Je m'endors vite.", accept: true }
+- { id: fr-s1u02.b4-03, dir: t, answer: "Je m’endors rapidement.", accept: true }
+- { id: fr-s1u02.b4-03, dir: t, answer: "Je endors vite.", accept: false }
+- { id: fr-s1u02.b3-08, dir: t, answer: "On prend le funiculaire pour aller à Fourvière.", accept: true }
+- { id: fr-s1u02.b5-13, dir: t, answer: "Mes parents se disputent souvent.", accept: true }
+- { id: fr-s1u02.b5-13, dir: t, answer: "Mes parents disputent souvent.", accept: false }
+- { id: fr-s1u02.b5-13, dir: en, answer: "My parents fight a lot.", accept: true }
+- { id: fr-s1u02.b4-18, dir: en, answer: "Theo is still in his pajamas at noon!", accept: true }
+- { id: fr-s1u01.b2-10, dir: en, answer: "Shall we get a coffee together?", accept: true }

@@ -938,6 +938,7 @@ items:
     batch: 4
     t: Théo est encore en pyjama à midi !
     en: Théo is still in his pajamas at noon!
+    acceptT: ["Théo est {encore|toujours} en pyjama à midi !", "À midi{,|} Théo est {encore|toujours} en pyjama !"]
     acceptEn: ["Théo is still in his $PJS at {noon|midday|12}!", "At {noon|midday|12}{,|} Théo is still in his $PJS!"]
     why: "Être en pyjama: to be in your pajamas. Encore here means still."
 

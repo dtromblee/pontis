@@ -24,7 +24,7 @@ const PRAISE = {
   es: ['¡Muy bien!', '¡Eso!', '¡Perfecto!', '¡Excelente!', '¡Así se dice!', '¡Bien hecho!'],
   fr: ['Très bien !', 'Parfait !', 'Bravo !', 'C’est ça !', 'Impeccable !', 'Bien joué !']
 };
-const SOFT = { es: ['Casi.', 'No pasa nada.', 'Otra vez al rato.'], fr: ['Presque.', 'Pas grave.', 'On y reviendra.'] };
+const SOFT = { es: ['No pasa nada.', 'Otra vez al rato.', '¡Ánimo!'], fr: ['Pas grave.', 'On y reviendra.', 'Courage !'] };
 
 interface Loaded { session: Session; skill?: CompiledSkill; plan: LessonPlan | null }
 

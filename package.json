@@ -12,12 +12,10 @@
     "typecheck": "tsc -p app/tsconfig.json --noEmit && tsc -p tools/tsconfig.json --noEmit",
     "content:check": "tsx tools/content/validate.ts",
     "content:build": "tsx tools/content/build.ts",
-    "content:coverage": "tsx tools/content/coverage.ts",
     "audio:generate": "tsx tools/audio/generate.ts",
     "playtest:simulate": "tsx tools/playtest/simulate.ts",
-    "playtest:cli": "tsx tools/playtest/cli.ts",
-    "playtest:snapshot": "tsx tools/playtest/snapshot.ts",
-    "playtest:gate": "tsx tools/playtest/gate.ts"
+    "e2e": "pnpm content:build && VITE_PLAYTEST=1 PONTIS_OUT=dist-playtest vite build --config app/vite.config.ts && tsx tools/playtest/e2e.ts",
+    "playtest:answers": "tsx tools/playtest/answers.ts"
   },
   "dependencies": {
     "dexie": "^4.4.7",

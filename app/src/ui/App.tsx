@@ -88,7 +88,7 @@ function Shell({ route }: { route: Route }) {
   return (
     <div className="app">
       <header className="topbar">
-        <a href={href('/')} className="brand" style={{ textDecoration: 'none' }}><img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" />Pontis</a>
+        <a href={href('/')} className="brand" style={{ textDecoration: 'none' }}><img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" />Pontis<span className="beta-badge">beta</span></a>
         <span className="spacer" />
         <div className="lang-pick" role="group" aria-label="Course">
           <button aria-pressed={profile.activeLang === 'es'} onClick={() => void setLang('es')} title="Spanish">ES</button>

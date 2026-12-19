@@ -203,3 +203,17 @@ describe('grade (English)', () => {
     expect(grade('Dona Chela makes cafe', a, en).verdict).toBe('correct');
   });
 });
+
+describe('spoken French negation', () => {
+  const set = compileAnswers(["Je ne sais pas.", "Il n'aime jamais ça."], 'fr');
+  it('accepts a dropped ne and shows the written form', () => {
+    const r = grade('Je sais pas', set, fr);
+    expect(r.verdict).toBe('correct');
+    expect(r.best).toBe('Je ne sais pas.');
+    expect(grade("Il aime jamais ça", set, fr).verdict).toBe('correct');
+  });
+  it('still needs the negation word itself', () => {
+    expect(grade('Je ne sais', set, fr).verdict).toBe('wrong');
+    expect(grade('Je sais', set, fr).verdict).toBe('wrong');
+  });
+});

@@ -11,6 +11,41 @@ export function SettingsScreen() {
   const [reports, setReports] = useState<Report[]>([]);
   useEffect(() => { void listReports().then(setReports); }, []);
   const listenOff = s.listenOffUntil > now();
+  const [notes, setNotes] = useState(() => localStorage.getItem('pontis-beta-notes') ?? '');
+  useEffect(() => { localStorage.setItem('pontis-beta-notes', notes); }, [notes]);
+
+  const feedbackText = () => {
+    const langs = Object.values(progress).filter(Boolean).map((lp) => {
+      const skills = Object.entries(lp!.skills).map(([id, sp]) => `${id}:${sp.level}${sp.mastered ? '★' : ''}`).join(' ');
+      return `${lp!.lang}: ${lp!.xp} XP, stories ${Object.keys(lp!.storiesDone).length}, skills ${skills || 'none'}`;
+    });
+    return [
+      '# Pontis beta feedback',
+      `build: ${__PONTIS_BUILD__} · content ${useApp.getState().ctx?.course.version ?? '?'}`,
+      `device: ${navigator.userAgent}`,
+      `screen: ${window.innerWidth}×${window.innerHeight} @${window.devicePixelRatio}x · ${matchMedia('(display-mode: standalone)').matches ? 'installed app' : 'browser tab'}`,
+      `voices: ${typeof speechSynthesis !== 'undefined' ? speechSynthesis.getVoices().filter((v) => /^(es|fr)/.test(v.lang)).length : 0} es/fr system voices`,
+      `streak: ${profile.streak.count} · goal ${profile.dailyGoal}`,
+      ...langs,
+      '',
+      '## Notes',
+      notes.trim() || '(none)',
+      '',
+      `## Answer reports (${reports.length})`,
+      ...reports.map((r) => `- [${r.lang} ${r.source} ${r.kind}] ${r.prompt} — wrote "${r.given}"${r.expected ? ` (expected "${r.expected}")` : ''}`)
+    ].join('\n');
+  };
+  const copyFeedback = async () => {
+    const text = feedbackText();
+    try { await navigator.clipboard.writeText(text); showToast('Feedback copied. Paste it into an email or message to the developer.'); }
+    catch {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain' }));
+      a.download = 'pontis-feedback.txt';
+      a.click();
+      showToast('Saved pontis-feedback.txt. Send that file to the developer.');
+    }
+  };
 
   const toggle = (key: keyof Settings, title: string, desc: string) => (
     <label className="setting">
@@ -83,7 +118,16 @@ export function SettingsScreen() {
         )}
       </div>
 
-      <p className="muted small center" style={{ marginTop: '1.5rem' }}>Pontis · content version {useApp.getState().ctx?.course.version}</p>
+      <div className="card" style={{ marginTop: '1rem' }} id="feedback">
+        <h2>Beta feedback</h2>
+        <p className="small muted">Jot down anything odd: wrong translations, answers that should count, confusing screens, things you loved. Notes stay on this device until you copy them. Nothing is sent anywhere automatically.</p>
+        <textarea className="textbox" rows={5} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="e.g. Lesson 3 of La rutina: “me baño” wasn’t accepted for “I take a bath”." aria-label="Feedback notes" />
+        <div className="row" style={{ marginTop: '.6rem' }}>
+          <button className="btn sm primary" onClick={() => void copyFeedback()}>Copy feedback for the developer</button>
+        </div>
+      </div>
+
+      <p className="muted small center" style={{ marginTop: '1.5rem' }}>Pontis beta · build {__PONTIS_BUILD__} · content version {useApp.getState().ctx?.course.version}</p>
     </div>
   );
 }

@@ -1,0 +1,44 @@
+# Answer cases from Inés's review. dir: t = typed into Spanish, en = typed into English.
+# Each runs through the real grader against the item's accepted answers (pnpm playtest:answers).
+- { id: es-s1u01.b2-15, dir: t, answer: "Pruebo la sopa y está deliciosa.", accept: true }
+- { id: es-s1u01.b2-15, dir: t, answer: "Yo pruebo la sopa y está rica", accept: true }
+- { id: es-s1u01.b2-15, dir: t, answer: "Pruebo la sopa y es rica.", accept: false }
+- { id: es-s1u01.b5-12, dir: t, answer: "Sé cómo hacer tortillas.", accept: true }
+- { id: es-s1u01.b5-12, dir: t, answer: "Yo sé hacer tortillas", accept: true }
+- { id: es-s1u01.b5-12, dir: t, answer: "Conozco hacer tortillas.", accept: false }
+- { id: es-s1u01.b5-06, dir: t, answer: "Veo un limón sobre la mesa.", accept: true }
+- { id: es-s1u01.b5-06, dir: t, answer: "veo un limon en la mesa", accept: true }
+- { id: es-s1u01.b4-13, dir: t, answer: "¿A qué hora sale usted?", accept: true }
+- { id: es-s1u01.b4-13, dir: t, answer: "A que hora sales", accept: true }
+- { id: es-s1u01.b4-13, dir: t, answer: "¿A qué hora salen?", accept: true }
+- { id: es-s1u01.b6-01, dir: t, answer: "Caliento las tortillas.", accept: true }
+- { id: es-s1u01.b6-01, dir: t, answer: "Estoy calentando las tortillas.", accept: true }
+- { id: es-s1u01.b5-14, dir: t, answer: "Agradezco la propina.", accept: true }
+- { id: es-s1u01.b3-16, dir: t, answer: "No sirven café después de las seis.", accept: true }
+- { id: es-s1u01.b3-16, dir: t, answer: "No se sirve café después de las seis.", accept: true }
+- { id: es-s1u02.b4-13, dir: t, answer: "Me duermo rápidamente.", accept: true }
+- { id: es-s1u02.b4-13, dir: t, answer: "Me quedo dormido rápido.", accept: true }
+- { id: es-s1u02.b4-13, dir: t, answer: "Duermo rápido.", accept: false }
+- { id: es-s1u02.b1-09, dir: t, answer: "La ducha no tiene agua caliente.", accept: true }
+- { id: es-s1u02.b1-09, dir: t, answer: "No hay agua caliente en la regadera.", accept: true }
+- { id: es-s1u02.b4-16, dir: t, answer: "¿A qué hora se acuesta?", accept: true }
+- { id: es-s1u02.b4-16, dir: t, answer: "¿A qué hora vas a la cama?", accept: true }
+- { id: es-s1u02.b4-16, dir: t, answer: "¿A qué hora acuestas?", accept: false }
+- { id: es-s1u02.b1-02, dir: t, answer: "Mateo no se levanta.", accept: true }
+- { id: es-s1u02.b1-02, dir: t, answer: "Mateo no levanta.", accept: false }
+- { id: es-s1u02.b2-10, dir: t, answer: "Primero me lavo las manos.", accept: true }
+- { id: es-s1u02.b2-10, dir: t, answer: "Me lavo las manos primero.", accept: true }
+- { id: es-s1u02.b2-10, dir: t, answer: "Primero lavo mis manos.", accept: false }
+- { id: es-s1u02.b3-18, dir: t, answer: "Nos damos prisa porque hay tráfico.", accept: true }
+- { id: es-s1u02.b3-18, dir: t, answer: "Nos apuramos porque hay trafico", accept: true }
+- { id: es-s1u02.b4-09, dir: t, answer: "Mi abuela toma una siesta después de comer.", accept: true }
+- { id: es-s1u02.b4-09, dir: t, answer: "Mi abuelita duerme la siesta después de comer.", accept: true }
+- { id: es-s1u02.b6-06, dir: t, answer: "Esperamos un rato.", accept: true }
+- { id: es-s1u02.b6-06, dir: t, answer: "Esperamos un ratito.", accept: true }
+- { id: es-s1u02.b6-15, dir: t, answer: "Pasado mañana es sábado.", accept: true }
+- { id: es-s1u02.b6-15, dir: t, answer: "pasado manana es sabado", accept: true }
+- { id: es-s1u02.b4-13, dir: en, answer: "I fall asleep fast", accept: true }
+- { id: es-s1u02.b4-13, dir: en, answer: "I go to sleep quickly.", accept: true }
+- { id: es-s1u02.b1-02, dir: en, answer: "Mateo won't get up.", accept: true }
+- { id: es-s1u01.b4-13, dir: en, answer: "What time are you leaving?", accept: true }
+- { id: es-s1u01.b5-12, dir: en, answer: "I know to make tortillas.", accept: false }

@@ -458,7 +458,7 @@ items:
     batch: 2
     t: Pruebo la sopa y está rica.
     en: I taste the soup and it's delicious.
-    acceptT: ["(Yo) pruebo la sopa y está rica."]
+    acceptT: ["(Yo) pruebo la sopa y está {rica|deliciosa|sabrosa|buena|riquísima}."]
     acceptEn: ["I {taste|try} the soup and it {is|tastes} {delicious|good|tasty|great|yummy}."]
     grammar: ["es:g:present-stem-o-ue"]
     lemmas: [rico]
@@ -632,6 +632,7 @@ items:
     batch: 3
     t: No sirven café después de las seis.
     en: They don't serve coffee after six.
+    acceptT: ["(Ellos) no sirven café después de las seis.", "No se sirve café después de las seis."]
     acceptEn: ["They {do not|don't} serve coffee after {six|six o'clock|6:00|6 pm|6 p.m.}.", "{No coffee is served|Coffee is not served} after {six|six o'clock|6:00|6 pm|6 p.m.}."]
     grammar: ["es:g:present-stem-e-i"]
     why: "The ellos form with no subject is the impersonal 'they', as in English 'they don't serve…'."
@@ -861,7 +862,7 @@ items:
     batch: 5
     t: Veo un limón en la mesa.
     en: I see a lime on the table.
-    acceptT: ["(Yo) veo un limón en la mesa."]
+    acceptT: ["(Yo) veo un limón {en|sobre} la mesa."]
     acceptEn: ["I {see|can see} a {lime|lemon} on the table."]
     grammar: ["es:g:present-yo-irregular"]
     cloze: Veo
@@ -921,7 +922,7 @@ items:
     batch: 5
     t: Sé hacer tortillas.
     en: I know how to make tortillas.
-    acceptT: ["(Yo) sé hacer tortillas."]
+    acceptT: ["(Yo) sé (cómo) hacer tortillas."]
     acceptEn: ["I know how to make tortillas.", "I can make tortillas."]
     grammar: ["es:g:present-yo-irregular"]
     cloze: Sé
@@ -975,7 +976,7 @@ items:
     batch: 6
     t: Caliento las tortillas.
     en: I heat up the tortillas.
-    acceptT: ["(Yo) caliento las tortillas."]
+    acceptT: ["(Yo) {caliento|estoy calentando} las tortillas."]
     acceptEn: ["I {heat|warm|heat up|warm up|am heating|am warming|am heating up|am warming up} the tortillas.", "I {heat|warm|am heating|am warming} the tortillas up."]
     grammar: ["es:g:present-stem-e-ie"]
     cloze: Caliento
