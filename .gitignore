@@ -7,3 +7,4 @@ playtests/out/
 .DS_Store
 app/public/content/
 dist-playtest/
+__pycache__/

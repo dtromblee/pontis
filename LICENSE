@@ -1,0 +1,48 @@
+Pontis is made of three parts, each under its own terms.
+
+1. Software: MIT License (below)
+   Everything under app/src/, tools/, .github/ and .claude/, plus the build
+   configuration files at the root of the repository.
+
+2. Course content: all rights reserved
+   Everything under content/skills/, content/stories/, content/cast/ and
+   content/curriculum/: sentences, accepted answers, Tips & notes, stories,
+   characters, the story world and the curriculum design. Also docs/ and
+   playtests/. You may read it here and use it in your own study, but you may
+   not copy, republish or adapt it, in whole or in substantial part, without
+   written permission.
+   Copyright (c) 2026 the Pontis authors.
+
+3. Word lists: CC-BY-SA 4.0
+   The generated lexicon files in content/lexicon/ derive from CC-BY-SA data
+   (Wiktionary, OpenSubtitles frequency lists, wordfreq) and are distributed
+   under the Creative Commons Attribution-ShareAlike 4.0 International License,
+   https://creativecommons.org/licenses/by-sa/4.0/ . Their sources and licences
+   are listed in docs/data-sources.md.
+
+Generated audio, icons and other assets in app/public/ fall under part 2 unless
+a file says otherwise.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 the Pontis authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

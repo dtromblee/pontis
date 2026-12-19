@@ -43,3 +43,11 @@ pnpm dev                  # http://localhost:5173
 
 On each push to `main`, `.github/workflows/deploy.yml` runs the checks and publishes to GitHub Pages. In the repo
 settings, set **Pages → Source: GitHub Actions** once.
+
+## Licence
+
+Three parts, each under its own terms (see [`LICENSE`](LICENSE)):
+
+- **Software** (`app/src/`, `tools/`, build config): MIT.
+- **Course content** (sentences, Tips, stories, characters, curriculum; `content/skills|stories|cast|curriculum`, `docs/`, `playtests/`): all rights reserved. You may read it and study with it, but not republish or adapt it.
+- **Word lists** (`content/lexicon/`): CC-BY-SA 4.0, derived from the open sources credited in [`docs/data-sources.md`](docs/data-sources.md).
